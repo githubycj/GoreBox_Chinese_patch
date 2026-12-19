@@ -82,4 +82,6 @@ GoreBox_CN_Patch/
 - 游戏本体及相关素材版权归原作者所有，不包含在本仓库授权范围内；请勿用于商业用途
 - 本仓库代码与文档采用 [Apache License 2.0](LICENSE)
 
-![star](https://www.star-history.com/?repos=githubycj%2Fgorebox_chinese_patch&type=date&legend=bottom-right)
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=githubycj/gorebox_chinese_patch&type=date&legend=bottom-right)](https://www.star-history.com/?repos=githubycj%2Fgorebox_chinese_patch&type=date&legend=bottom-right)
