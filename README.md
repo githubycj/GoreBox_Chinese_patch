@@ -18,9 +18,9 @@ GoreBox 非官方简体中文汉化补丁（Unity 6000.3.8f1 / IL2CPP），覆�
 
 ## 下载与安装
 
-1. 前往 [Releases](../../releases) 下载 `GoreBox_CN_Patch_v1.3.zip`，解压到游戏根目录（与 `GoreBox.exe` 同级）
-2. 双击 `GoreBox_CN_Patch/一键安装汉化.bat`
-3. 还原原版：双击 `一键还原原版.bat`；查看状态：`查看汉化状态.bat`
+1. 前往 [Releases](../../releases) 下载 `GoreBox_CN_Patch_v1.3.zip`
+2. 将补丁解压到游戏根目录下的 `GoreBox_CN_Patch` 文件夹（即 `<Steam 库>\steamapps\common\GoreBox\GoreBox_CN_Patch`，与 `GoreBox.exe` 同级）
+3. 双击 `GoreBox_CN_Patch/一键安装汉化.bat`；还原原版：双击 `一键还原原版.bat`；查看状态：`查看汉化状态.bat`
 
 命令行（在 `GoreBox_CN_Patch` 目录内执行，需 Python 3）：
 
