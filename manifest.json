@@ -1,0 +1,299 @@
+{
+  "patch_version": "1.3",
+  "engine": "unity-il2cpp (Unity 6000.3.8f1)",
+  "game": "GoreBox",
+  "created_at": "2026-12-18 23:08:55",
+  "source_game": "D:\\SteamLibrary\\steamapps\\common\\GoreBox",
+  "target_file": "GoreBox_Data/data.unity3d",
+  "entries_total": 2298,
+  "entries_translated": 2131,
+  "entries_unchanged": 167,
+  "occurrences_total": 15822,
+  "occurrences_modified": 14001,
+  "distinct_entries_written": 2131,
+  "nodes_modified": 22,
+  "files": [
+    {
+      "path": "GoreBox_Data/data.unity3d",
+      "size_orig": 756673754,
+      "size_new": 757021148,
+      "sha256_orig": "df1deb8e0c4df43ecfdf349b8c19d8100910729128d6a01034f538584c03c253",
+      "sha256_new": "bb3b679868b53f317cd3203d3ee57b0f4f80c40f61520bbfc518055dcf109439"
+    }
+  ],
+  "node_stats": [
+    {
+      "node": "level0",
+      "objects_modified": 33,
+      "occurrences_modified": 33,
+      "orig_size": 78408,
+      "new_serialized_size": 76736,
+      "padding": 1672
+    },
+    {
+      "node": "level1",
+      "objects_modified": 1917,
+      "occurrences_modified": 1930,
+      "orig_size": 40953808,
+      "new_serialized_size": 40232904,
+      "padding": 720904
+    },
+    {
+      "node": "level10",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 5841852,
+      "new_serialized_size": 5706648,
+      "padding": 135204
+    },
+    {
+      "node": "level11",
+      "objects_modified": 689,
+      "occurrences_modified": 714,
+      "orig_size": 17666196,
+      "new_serialized_size": 17078016,
+      "padding": 588180
+    },
+    {
+      "node": "level12",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 9969252,
+      "new_serialized_size": 9678416,
+      "padding": 290836
+    },
+    {
+      "node": "level13",
+      "objects_modified": 695,
+      "occurrences_modified": 720,
+      "orig_size": 8235560,
+      "new_serialized_size": 8038656,
+      "padding": 196904
+    },
+    {
+      "node": "level14",
+      "objects_modified": 689,
+      "occurrences_modified": 714,
+      "orig_size": 17683148,
+      "new_serialized_size": 17404984,
+      "padding": 278164
+    },
+    {
+      "node": "level15",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 3679236,
+      "new_serialized_size": 3620928,
+      "padding": 58308
+    },
+    {
+      "node": "level16",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 45485796,
+      "new_serialized_size": 43481048,
+      "padding": 2004748
+    },
+    {
+      "node": "level2",
+      "objects_modified": 806,
+      "occurrences_modified": 847,
+      "orig_size": 4948692,
+      "new_serialized_size": 4895760,
+      "padding": 52932
+    },
+    {
+      "node": "level3",
+      "objects_modified": 695,
+      "occurrences_modified": 720,
+      "orig_size": 3319684,
+      "new_serialized_size": 3277392,
+      "padding": 42292
+    },
+    {
+      "node": "level4",
+      "objects_modified": 689,
+      "occurrences_modified": 714,
+      "orig_size": 43669492,
+      "new_serialized_size": 41872544,
+      "padding": 1796948
+    },
+    {
+      "node": "level5",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 3305940,
+      "new_serialized_size": 3263688,
+      "padding": 42252
+    },
+    {
+      "node": "level6",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 7637684,
+      "new_serialized_size": 7535472,
+      "padding": 102212
+    },
+    {
+      "node": "level7",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 4713992,
+      "new_serialized_size": 4653416,
+      "padding": 60576
+    },
+    {
+      "node": "level8",
+      "objects_modified": 705,
+      "occurrences_modified": 730,
+      "orig_size": 57324612,
+      "new_serialized_size": 54683672,
+      "padding": 2640940
+    },
+    {
+      "node": "level9",
+      "objects_modified": 688,
+      "occurrences_modified": 713,
+      "orig_size": 11136644,
+      "new_serialized_size": 10953800,
+      "padding": 182844
+    },
+    {
+      "node": "resources.assets",
+      "objects_modified": 249,
+      "occurrences_modified": 249,
+      "orig_size": 429231668,
+      "new_serialized_size": 423765504,
+      "padding": 5466164
+    },
+    {
+      "node": "sharedassets0.assets",
+      "objects_modified": 144,
+      "occurrences_modified": 144,
+      "orig_size": 95959404,
+      "new_serialized_size": 95526640,
+      "padding": 432764
+    },
+    {
+      "node": "sharedassets1.assets",
+      "objects_modified": 740,
+      "occurrences_modified": 765,
+      "orig_size": 39170052,
+      "new_serialized_size": 38872712,
+      "padding": 297340
+    },
+    {
+      "node": "sharedassets15.assets",
+      "objects_modified": 1,
+      "occurrences_modified": 1,
+      "orig_size": 10321336,
+      "new_serialized_size": 10320056,
+      "padding": 1280
+    },
+    {
+      "node": "sharedassets2.assets",
+      "objects_modified": 16,
+      "occurrences_modified": 16,
+      "orig_size": 7484424,
+      "new_serialized_size": 7481728,
+      "padding": 2696
+    }
+  ],
+  "extra_asset_fixes": {
+    "font_multi_atlas": {
+      "node": "sharedassets0.assets",
+      "path_id": 79978,
+      "field": "TMP_FontAsset.m_IsMultiAtlasTexturesEnabled",
+      "offset": 9088,
+      "from": 0,
+      "to": 1,
+      "reason": "DroidSansFallback SDF 是动态字体但单图集已满，开启多图集后才能动态生成未预烘焙汉字"
+    },
+    "localizer_neutralized": {
+      "node": "level1",
+      "count": 53,
+      "field": "MonoBehaviour.m_Script PPtr",
+      "reason": "Localizer 在 Awake 中按英文键表覆盖 TMP 文本（Return/Language/Reset/Apply 等），置空脚本引用后保留静态中文译文"
+    },
+    "weapon_tab_wording": {
+      "uids": {
+        "u1238": "Light 光源→轻型",
+        "u1060": "Heavy & Powerful 重型且强力→重型与强力",
+        "u1346": "Misc. 杂项。→杂项"
+      }
+    }
+  },
+  "localization": {
+    "unique_entries": 2298,
+    "translated_entries": 2131,
+    "unchanged_entries": 167,
+    "occurrences_total": 15822,
+    "occurrences_by_carrier": {
+      "TextMeshProUGUI": 13181,
+      "Text": 1341,
+      "TextMeshPro": 33,
+      "TooltipTip": 722,
+      "GamepadNotifier": 90,
+      "TMP_Dropdown": 455
+    }
+  },
+  "verification": {
+    "performed_at": "2026-12-19 22:19:03",
+    "readback_occurrences_checked": 15822,
+    "readback_matched": 15822,
+    "readback_mismatch": 0,
+    "in_game_screenshot_settings_verified": true,
+    "restore_drill": {
+      "restored_sha256": "df1deb8e0c4df43ecfdf349b8c19d8100910729128d6a01034f538584c03c253",
+      "byte_identical_to_backup": true,
+      "note": "v1.1 已实测逐字节还原；v1.2 复用同一备份与还原逻辑，最终再次演练"
+    },
+    "applied_sha256_final": "bb3b679868b53f317cd3203d3ee57b0f4f80c40f61520bbfc518055dcf109439",
+    "spawnable_names_verified": {
+      "entries_checked": 1637,
+      "modified_matched": 1623,
+      "unchanged_kept": 14,
+      "mismatch": 0
+    },
+    "in_game_screenshot_object_names_verified": true
+  },
+  "redlines": {
+    "coverage": {
+      "valid": 2297,
+      "total": 2298,
+      "note": "u0001 仅为换行符"
+    },
+    "untranslated": {
+      "count": 1,
+      "items": [
+        "u0001"
+      ]
+    },
+    "placeholder_loss": {
+      "count": 0
+    },
+    "overflow": {
+      "count": 13,
+      "limit": 120
+    },
+    "mojibake": {
+      "count": 1,
+      "items": [
+        "u0089"
+      ],
+      "note": "©/² 符号启发式误报"
+    },
+    "missing_glyph": {
+      "count": 0,
+      "note": "DroidSansFallback TTF cmap 覆盖全部 1433 个非 ASCII 译文字符"
+    }
+  },
+  "spawnable_names": {
+    "categories": 34,
+    "entries_total": 1637,
+    "unique_display_names": 1622,
+    "unique_translated": 1608,
+    "objects_modified": 34,
+    "occurrences_modified": 1623
+  }
+}

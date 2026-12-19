@@ -1,0 +1,1623 @@
+﻿id,物体名(英文),物体名(简体中文),来源
+1,Police Vest,警用防弹背心,SpawnableCategorySO displayName
+2,RIOT Helmet,防暴头盔,SpawnableCategorySO displayName
+3,Light Vest,轻型防弹背心,SpawnableCategorySO displayName
+4,Light Arm Armor,轻型臂甲,SpawnableCategorySO displayName
+5,Light Leg Armor,轻型腿甲,SpawnableCategorySO displayName
+6,Medium Vest,中型防弹背心,SpawnableCategorySO displayName
+7,Medium Arm Armor,中型臂甲,SpawnableCategorySO displayName
+8,Medium Leg Armor,中型腿甲,SpawnableCategorySO displayName
+9,Helmet,头盔,SpawnableCategorySO displayName
+10,Gas Helmet,防毒头盔,SpawnableCategorySO displayName
+11,Heavy Vest,重型防弹背心,SpawnableCategorySO displayName
+12,Heavy Arm Armor,重型臂甲,SpawnableCategorySO displayName
+13,Heavy Leg Armor,重型腿甲,SpawnableCategorySO displayName
+14,Altyn Helmet,阿尔金头盔,SpawnableCategorySO displayName
+15,Desert Vest,沙漠防弹背心,SpawnableCategorySO displayName
+16,Desert Arm Armor,沙漠臂甲,SpawnableCategorySO displayName
+17,Desert Leg Armor,沙漠腿甲,SpawnableCategorySO displayName
+18,Desert Neck Armor,沙漠护颈,SpawnableCategorySO displayName
+19,Desert Helmet,沙漠头盔,SpawnableCategorySO displayName
+20,Desert Gas Helmet,沙漠防毒头盔,SpawnableCategorySO displayName
+21,Polar Vest,极地防弹背心,SpawnableCategorySO displayName
+22,Polar Arm Armor,极地臂甲,SpawnableCategorySO displayName
+23,Polar Leg Armor,极地腿甲,SpawnableCategorySO displayName
+24,Snow Neck Armor,雪地护颈,SpawnableCategorySO displayName
+25,Snow Helmet,雪地头盔,SpawnableCategorySO displayName
+26,Steele Vest,斯蒂尔防弹背心,SpawnableCategorySO displayName
+27,Steele Arm Armor,斯蒂尔臂甲,SpawnableCategorySO displayName
+28,Steele Leg Armor,斯蒂尔腿甲,SpawnableCategorySO displayName
+29,Steele Neck Armor,斯蒂尔护颈,SpawnableCategorySO displayName
+30,Steele Gas Helmet,斯蒂尔防毒头盔,SpawnableCategorySO displayName
+31,Chaos Vest,混沌防弹背心,SpawnableCategorySO displayName
+32,Chaos Arm Armor,混沌臂甲,SpawnableCategorySO displayName
+33,Chaos Leg Armor,混沌腿甲,SpawnableCategorySO displayName
+34,Chaos Neck Armor,混沌护颈,SpawnableCategorySO displayName
+35,Chaos Helmet,混沌头盔,SpawnableCategorySO displayName
+36,Chaos Gas Helmet,混沌防毒头盔,SpawnableCategorySO displayName
+37,Chaos Power Armor Vest,混沌动力装甲背心,SpawnableCategorySO displayName
+38,Chaos Power Armor Arms,混沌动力装甲臂甲,SpawnableCategorySO displayName
+39,Chaos Power Armor Legs,混沌动力装甲腿甲,SpawnableCategorySO displayName
+40,Chaos Power Armor Neck Guard,混沌动力装甲护颈,SpawnableCategorySO displayName
+41,Chaos Power Armor Helmet,混沌动力装甲头盔,SpawnableCategorySO displayName
+42,Futuristic Space Helmet,未来太空头盔,SpawnableCategorySO displayName
+43,Sparta Helmet,斯巴达头盔,SpawnableCategorySO displayName
+44,Affirmative,收到,SpawnableCategorySO displayName
+45,Animosity,憎恨,SpawnableCategorySO displayName
+46,BackAtU,BackAtU,SpawnableCategorySO displayName
+47,Bloodlust,嗜血,SpawnableCategorySO displayName
+48,Crypt Horder,墓穴囤积者,SpawnableCategorySO displayName
+49,Cursed,诅咒,SpawnableCategorySO displayName
+50,Disaster Island,灾难岛,SpawnableCategorySO displayName
+51,Dojo Valh,Dojo Valh,SpawnableCategorySO displayName
+52,Draw Your Weapon,亮出你的武器,SpawnableCategorySO displayName
+53,Europa II,欧罗巴 II,SpawnableCategorySO displayName
+54,GoreBass,血腥贝斯,SpawnableCategorySO displayName
+55,Lament,悲歌,SpawnableCategorySO displayName
+56,Las Traes,拉斯·特雷斯,SpawnableCategorySO displayName
+57,Lost Theme,失落主题,SpawnableCategorySO displayName
+58,Lush Waves,葱郁波浪,SpawnableCategorySO displayName
+59,Repent (Remastered),忏悔（重制版）,SpawnableCategorySO displayName
+60,Old Organ,旧风琴,SpawnableCategorySO displayName
+61,Salvation,救赎,SpawnableCategorySO displayName
+62,Scarletforest,猩红森林,SpawnableCategorySO displayName
+63,Sentinels,哨兵,SpawnableCategorySO displayName
+64,Shadows,阴影,SpawnableCategorySO displayName
+65,Zoundtrax,Zoundtrax,SpawnableCategorySO displayName
+66,Radio - Animosity,电台 - 憎恨,SpawnableCategorySO displayName
+67,Radio - Bloodbath,电台 - 血浴,SpawnableCategorySO displayName
+68,Radio - Carnage Party,电台 - 杀戮派对,SpawnableCategorySO displayName
+69,Radio - Chase,电台 - 追逐,SpawnableCategorySO displayName
+70,Radio - Fire Trails,电台 - 火焰轨迹,SpawnableCategorySO displayName
+71,Radio - Large Tension,电台 - 高度紧张,SpawnableCategorySO displayName
+72,Radio - Menace,电台 - 威胁,SpawnableCategorySO displayName
+73,Gas Can,汽油桶,SpawnableCategorySO displayName
+74,Explosive Barrel,爆炸桶,SpawnableCategorySO displayName
+75,Oil Barrel,油桶,SpawnableCategorySO displayName
+76,Propane Tank,丙烷罐,SpawnableCategorySO displayName
+77,Propane Rod,丙烷棒,SpawnableCategorySO displayName
+78,Propane Bomb,丙烷炸弹,SpawnableCategorySO displayName
+79,Landmine,地雷,SpawnableCategorySO displayName
+80,Small Missile,小型导弹,SpawnableCategorySO displayName
+81,Medium Missile,中型导弹,SpawnableCategorySO displayName
+82,Large Missile,大型导弹,SpawnableCategorySO displayName
+83,Plasma Bottle,等离子瓶,SpawnableCategorySO displayName
+84,Neutron Bottle,中子瓶,SpawnableCategorySO displayName
+85,Radioactive Barrel,放射性桶,SpawnableCategorySO displayName
+86,Fatman,胖子核弹,SpawnableCategorySO displayName
+87,Professor Glasses,教授眼镜,SpawnableCategorySO displayName
+88,Regretless Shades,无悔墨镜,SpawnableCategorySO displayName
+89,Sergeant Visor,中士护目镜,SpawnableCategorySO displayName
+90,Welding Goggles,焊接护目镜,SpawnableCategorySO displayName
+91,Anonymous Mask,匿名者面具,SpawnableCategorySO displayName
+92,Aviator Glasses,飞行员眼镜,SpawnableCategorySO displayName
+93,Dealmaker Glasses,交易商眼镜,SpawnableCategorySO displayName
+94,Welding Mask,焊接面罩,SpawnableCategorySO displayName
+95,Gary's Mask,加里面具,SpawnableCategorySO displayName
+96,Smiley Mask,笑脸面具,SpawnableCategorySO displayName
+97,Clown Set,小丑套装,SpawnableCategorySO displayName
+98,"""DED"" Mask","""DED""面具",SpawnableCategorySO displayName
+99,DJ Glasses,DJ 眼镜,SpawnableCategorySO displayName
+100,Eyepatch,眼罩,SpawnableCategorySO displayName
+101,Maniac Mask,疯子面具,SpawnableCategorySO displayName
+102,Pyromaniac Mask,纵火狂面具,SpawnableCategorySO displayName
+103,Misery Mask,痛苦面具,SpawnableCategorySO displayName
+104,VR Headset,VR 头显,SpawnableCategorySO displayName
+105,Balaclava,巴拉克拉法头套,SpawnableCategorySO displayName
+106,Balaclava Open,露脸巴拉克拉法头套,SpawnableCategorySO displayName
+107,Balaclava Mouth,露嘴巴拉克拉法头套,SpawnableCategorySO displayName
+108,Biker Helmet,骑手头盔,SpawnableCategorySO displayName
+109,Bunny Hood,兔耳兜帽,SpawnableCategorySO displayName
+110,Rooster Mask,公鸡面具,SpawnableCategorySO displayName
+111,Gas Mask,防毒面具,SpawnableCategorySO displayName
+112,Hazmat Headgear,防化头罩,SpawnableCategorySO displayName
+113,Pig Mask,猪面具,SpawnableCategorySO displayName
+114,Skull,骷髅,SpawnableCategorySO displayName
+115,Bloody Skull,血骷髅,SpawnableCategorySO displayName
+116,Space Helmet,太空头盔,SpawnableCategorySO displayName
+117,Tiger mask,老虎面具,SpawnableCategorySO displayName
+118,BTV,BTV,SpawnableCategorySO displayName
+119,Fish Hood,鱼头兜帽,SpawnableCategorySO displayName
+120,Facility Gas Mask,设施防毒面具,SpawnableCategorySO displayName
+121,Paperbag,纸袋头套,SpawnableCategorySO displayName
+122,Pilot Helmet,飞行员头盔,SpawnableCategorySO displayName
+123,Plague Mask,瘟疫医生面具,SpawnableCategorySO displayName
+124,Spartan Helm,斯巴达战盔,SpawnableCategorySO displayName
+125,Tangerine Helmet,橘色头盔,SpawnableCategorySO displayName
+126,M.A.G.E. Gas Mask,M.A.G.E. 防毒面具,SpawnableCategorySO displayName
+127,Knight Helmet,骑士头盔,SpawnableCategorySO displayName
+128,Sergeant Helmet,中士头盔,SpawnableCategorySO displayName
+129,Transhuman Helmet,超人类头盔,SpawnableCategorySO displayName
+130,TV,电视,SpawnableCategorySO displayName
+131,Camera,摄像机,SpawnableCategorySO displayName
+132,Horsey,摇摇马,SpawnableCategorySO displayName
+133,Weapon Painter,武器涂装台,SpawnableCategorySO displayName
+134,Weapon Locker,武器柜,SpawnableCategorySO displayName
+135,DJ Booth,DJ 台,SpawnableCategorySO displayName
+136,Door,门,SpawnableCategorySO displayName
+137,Hatch,舱门,SpawnableCategorySO displayName
+138,Ashtray,烟灰缸,SpawnableCategorySO displayName
+139,Clothes Present,服装展示,SpawnableCategorySO displayName
+140,Food Present,食物展示,SpawnableCategorySO displayName
+141,Weapon Present,武器展示,SpawnableCategorySO displayName
+142,Unhinged Present,疯狂礼物,SpawnableCategorySO displayName
+143,Firework,烟花,SpawnableCategorySO displayName
+144,Lucky Present,幸运礼物,SpawnableCategorySO displayName
+145,Call Bell,服务铃,SpawnableCategorySO displayName
+146,Tripod Camera,三脚架摄像机,SpawnableCategorySO displayName
+147,Small Camera,小型摄像机,SpawnableCategorySO displayName
+148,Treadmill,跑步机,SpawnableCategorySO displayName
+149,Boxing Bag,拳击沙袋,SpawnableCategorySO displayName
+150,Fire Extinguisher,灭火器,SpawnableCategorySO displayName
+151,Canvas,画布,SpawnableCategorySO displayName
+152,Spawn Override,生成覆盖器,SpawnableCategorySO displayName
+153,Teleporter,传送器,SpawnableCategorySO displayName
+154,Checkpoint,检查点,SpawnableCategorySO displayName
+155,Checkpoint Warp,检查点传送点,SpawnableCategorySO displayName
+156,Seller Shelf,售货货架,SpawnableCategorySO displayName
+157,Gramophone,留声机,SpawnableCategorySO displayName
+158,Boulder,巨石,SpawnableCategorySO displayName
+159,Plastic Ball,塑料球,SpawnableCategorySO displayName
+160,Bouncy Ball,弹力球,SpawnableCategorySO displayName
+161,Basketball,篮球,SpawnableCategorySO displayName
+162,Soccerball,足球,SpawnableCategorySO displayName
+163,Tennis Ball,网球,SpawnableCategorySO displayName
+164,Football,橄榄球,SpawnableCategorySO displayName
+165,Text Corkboard,文字软木板,SpawnableCategorySO displayName
+166,Text Backing Neon,文字背景霓虹,SpawnableCategorySO displayName
+167,Text Backing,文字背板,SpawnableCategorySO displayName
+168,Text Backing Wood,木质文字背板,SpawnableCategorySO displayName
+169,Text Bag,文字袋,SpawnableCategorySO displayName
+170,Text Blackboard,文字黑板,SpawnableCategorySO displayName
+171,Text Cafe Sign,文字咖啡馆招牌,SpawnableCategorySO displayName
+172,Text NamePlate,文字铭牌,SpawnableCategorySO displayName
+173,Text Poster,文字海报,SpawnableCategorySO displayName
+174,Text Presentation Chart,文字演示图表,SpawnableCategorySO displayName
+175,Text TV,文字电视,SpawnableCategorySO displayName
+176,Plasma Field,等离子场,SpawnableCategorySO displayName
+177,Blurred Plasma Field,模糊等离子场,SpawnableCategorySO displayName
+178,Bandana,头巾,SpawnableCategorySO displayName
+179,Surgery Mask,手术口罩,SpawnableCategorySO displayName
+180,Tight Bandana,紧身头巾,SpawnableCategorySO displayName
+181,Tight Bandana (Skull),紧身头巾（骷髅）,SpawnableCategorySO displayName
+182,Respirator,呼吸器,SpawnableCategorySO displayName
+183,Cigarettes,香烟,SpawnableCategorySO displayName
+184,Chemical,化学品,SpawnableCategorySO displayName
+185,Bandage,绷带,SpawnableCategorySO displayName
+186,Medical Box,医疗箱,SpawnableCategorySO displayName
+187,Pills Large,大药片,SpawnableCategorySO displayName
+188,Pills,药片,SpawnableCategorySO displayName
+189,Adrenaline,肾上腺素,SpawnableCategorySO displayName
+190,Antidote,解毒剂,SpawnableCategorySO displayName
+191,Blood,血液,SpawnableCategorySO displayName
+192,Mesh Electronics,网状电子设备,SpawnableCategorySO displayName
+193,Morphine,吗啡,SpawnableCategorySO displayName
+194,Poison,中毒,SpawnableCategorySO displayName
+195,Potassium Chloride,氯化钾,SpawnableCategorySO displayName
+196,Propofol,丙泊酚,SpawnableCategorySO displayName
+197,Gastrodin,天麻素,SpawnableCategorySO displayName
+198,Endotoxins,内毒素,SpawnableCategorySO displayName
+199,Uncoha,Uncoha,SpawnableCategorySO displayName
+200,N.A. Syringe,N.A. 注射器,SpawnableCategorySO displayName
+201,Packed Antidote,袋装解毒剂,SpawnableCategorySO displayName
+202,Packed Blood,袋装血液,SpawnableCategorySO displayName
+203,Packed Gastrodin,袋装天麻素,SpawnableCategorySO displayName
+204,Packed Morphine,袋装吗啡,SpawnableCategorySO displayName
+205,Packed Potassium Chloride,袋装氯化钾,SpawnableCategorySO displayName
+206,Packed Propofol,袋装丙泊酚,SpawnableCategorySO displayName
+207,Ammo Crate,弹药箱,SpawnableCategorySO displayName
+208,Small Sniper Ammo,小型狙击弹药,SpawnableCategorySO displayName
+209,Big Sniper Ammo,大型狙击弹药,SpawnableCategorySO displayName
+210,Small SMG Ammo,小型冲锋枪弹药,SpawnableCategorySO displayName
+211,Big SMG Ammo,大型冲锋枪弹药,SpawnableCategorySO displayName
+212,Small Shotgun Ammo,小型霰弹枪弹药,SpawnableCategorySO displayName
+213,Big Shotgun Ammo,大型霰弹枪弹药,SpawnableCategorySO displayName
+214,Rocket Ammo,火箭弹,SpawnableCategorySO displayName
+215,Big Rocket Ammo,大型火箭弹,SpawnableCategorySO displayName
+216,Small Rifle Ammo,小型步枪弹药,SpawnableCategorySO displayName
+217,Big Rifle Ammo,大型步枪弹药,SpawnableCategorySO displayName
+218,Small Pistol Ammo,小型手枪弹药,SpawnableCategorySO displayName
+219,Big Pistol Ammo,大型手枪弹药,SpawnableCategorySO displayName
+220,Flammable Ammo,燃烧弹,SpawnableCategorySO displayName
+221,Big Flammable Ammo,大型燃烧弹,SpawnableCategorySO displayName
+222,Small Energy Ammo,小型能量弹药,SpawnableCategorySO displayName
+223,Big Energy Ammo,大型能量弹药,SpawnableCategorySO displayName
+224,Small Nail Pack,小钉包,SpawnableCategorySO displayName
+225,Big Nail Ammo,大钉弹药,SpawnableCategorySO displayName
+226,GL Ammo,榴弹弹药,SpawnableCategorySO displayName
+227,Bayonet,刺刀,SpawnableCategorySO displayName
+228,Small Laser,小型激光器,SpawnableCategorySO displayName
+229,Large Laser,大型激光器,SpawnableCategorySO displayName
+230,Large Flashlight,大型手电筒,SpawnableCategorySO displayName
+231,Small Grenade Launcher,小型榴弹发射器,SpawnableCategorySO displayName
+232,Small Shotgun,小型霰弹枪,SpawnableCategorySO displayName
+233,Pistol,手枪,SpawnableCategorySO displayName
+234,Taser,电击枪,SpawnableCategorySO displayName
+235,Horn,喇叭,SpawnableCategorySO displayName
+236,SMG,冲锋枪,SpawnableCategorySO displayName
+237,Large Shotgun,大型霰弹枪,SpawnableCategorySO displayName
+238,Large Grenade Launcher,大型榴弹发射器,SpawnableCategorySO displayName
+239,Green-dot Collimator,绿点准直镜,SpawnableCategorySO displayName
+240,Circular Red-dot Collimator,圆形红点准直镜,SpawnableCategorySO displayName
+241,Square Red-dot Collimator,方形红点准直镜,SpawnableCategorySO displayName
+242,Collimator,准直镜,SpawnableCategorySO displayName
+243,Acog,ACOG 瞄准镜,SpawnableCategorySO displayName
+244,2X Scope,2 倍瞄准镜,SpawnableCategorySO displayName
+245,4X Scope,4 倍瞄准镜,SpawnableCategorySO displayName
+246,6X Scope,6 倍瞄准镜,SpawnableCategorySO displayName
+247,Light Shield,轻型护盾,SpawnableCategorySO displayName
+248,Heavy Shield,重型护盾,SpawnableCategorySO displayName
+249,Grap hook,抓钩,SpawnableCategorySO displayName
+250,Adrenacore,肾上腺素核心,SpawnableCategorySO displayName
+251,Lungcoat,肺护膜,SpawnableCategorySO displayName
+252,Mind Mine,心灵地雷,SpawnableCategorySO displayName
+253,Drop-boots,弹跳靴,SpawnableCategorySO displayName
+254,Chaos-Claws,混沌利爪,SpawnableCategorySO displayName
+255,Combat Arms,战斗臂甲,SpawnableCategorySO displayName
+256,Combat Legs,战斗腿甲,SpawnableCategorySO displayName
+257,Combat Spine,战斗脊甲,SpawnableCategorySO displayName
+258,Chaosmine,混沌地雷,SpawnableCategorySO displayName
+259,Reinforced Heart,强化心脏,SpawnableCategorySO displayName
+260,Propulsion Joint,推进关节,SpawnableCategorySO displayName
+261,Viking Helmet,维京头盔,SpawnableCategorySO displayName
+262,Iconic Headphones,标志耳机,SpawnableCategorySO displayName
+263,Demon Horns,恶魔角,SpawnableCategorySO displayName
+264,Fedora,软呢帽,SpawnableCategorySO displayName
+265,Military Beret,军用贝雷帽,SpawnableCategorySO displayName
+266,Military Cap,军用帽,SpawnableCategorySO displayName
+267,Angel Nimbus,天使光环,SpawnableCategorySO displayName
+268,Pirate Hat,海盗帽,SpawnableCategorySO displayName
+269,Sombrero,墨西哥草帽,SpawnableCategorySO displayName
+270,Tophat,礼帽,SpawnableCategorySO displayName
+271,Ushanka,俄罗斯毛帽,SpawnableCategorySO displayName
+272,Wizard Hat,巫师帽,SpawnableCategorySO displayName
+273,Xmas Hat,圣诞帽,SpawnableCategorySO displayName
+274,Fancy Hat,花哨帽子,SpawnableCategorySO displayName
+275,Military Headphones,军用耳机,SpawnableCategorySO displayName
+276,Monk Cap,僧侣帽,SpawnableCategorySO displayName
+277,Cowboy Hat,牛仔帽,SpawnableCategorySO displayName
+278,Dark Cowboy Hat,深色牛仔帽,SpawnableCategorySO displayName
+279,Light Crown,轻型王冠,SpawnableCategorySO displayName
+280,Cappy Hat,鸭舌帽,SpawnableCategorySO displayName
+281,Guardian Tophat,守护者礼帽,SpawnableCategorySO displayName
+282,Bizarre Cap,奇异帽,SpawnableCategorySO displayName
+283,Jester Hat,小丑帽,SpawnableCategorySO displayName
+284,Plague Hat,瘟疫帽,SpawnableCategorySO displayName
+285,Construction Helmet,施工头盔,SpawnableCategorySO displayName
+286,Military Helmet,军用头盔,SpawnableCategorySO displayName
+287,Cat Ears,猫耳,SpawnableCategorySO displayName
+288,Flower Ring,花环,SpawnableCategorySO displayName
+289,Bandana Head,头巾头饰,SpawnableCategorySO displayName
+290,Beanie,毛线帽,SpawnableCategorySO displayName
+291,Birthday Cap,生日帽,SpawnableCategorySO displayName
+292,Cap,帽子,SpawnableCategorySO displayName
+293,Smoker Chef Hat,烟熏厨师帽,SpawnableCategorySO displayName
+294,Crown,皇冠,SpawnableCategorySO displayName
+295,Fisherman Hat,渔夫帽,SpawnableCategorySO displayName
+296,Officer Cap,军官帽,SpawnableCategorySO displayName
+297,Pilotka Cap,船形帽,SpawnableCategorySO displayName
+298,Security Cap,保安帽,SpawnableCategorySO displayName
+299,Steampunk Tophat,蒸汽朋克礼帽,SpawnableCategorySO displayName
+300,Titan Helm,泰坦头盔,SpawnableCategorySO displayName
+301,Strange Nimbus,奇异光环,SpawnableCategorySO displayName
+302,Headphones,耳机,SpawnableCategorySO displayName
+303,Hanging Light,吊灯,SpawnableCategorySO displayName
+304,Wing,翅膀,SpawnableCategorySO displayName
+305,Driver seat,驾驶座,SpawnableCategorySO displayName
+306,Button,按钮,SpawnableCategorySO displayName
+307,Radio-Wire,无线电导线,SpawnableCategorySO displayName
+308,Motion sensor,运动传感器,SpawnableCategorySO displayName
+309,Hit sensor,命中传感器,SpawnableCategorySO displayName
+310,IF,如果,SpawnableCategorySO displayName
+311,Pressure plate,压力板,SpawnableCategorySO displayName
+312,Ticker,计时器,SpawnableCategorySO displayName
+313,Delay,延迟器,SpawnableCategorySO displayName
+314,Delay - 0.1s,延迟 - 0.1 秒,SpawnableCategorySO displayName
+315,Delay - 0.5s,延迟 - 0.5 秒,SpawnableCategorySO displayName
+316,Delay - 2.5s,延迟 - 2.5 秒,SpawnableCategorySO displayName
+317,Delay - 10s,延迟 - 10 秒,SpawnableCategorySO displayName
+318,Delay - 60s,延迟 - 60 秒,SpawnableCategorySO displayName
+319,Splitter,分流器,SpawnableCategorySO displayName
+320,Rotator,旋转器,SpawnableCategorySO displayName
+321,Piston,活塞,SpawnableCategorySO displayName
+322,Thruster,推进器,SpawnableCategorySO displayName
+323,Plasma Thruster,等离子推进器,SpawnableCategorySO displayName
+324,Neutron Thruster,中子推进器,SpawnableCategorySO displayName
+325,Propeller,螺旋桨,SpawnableCategorySO displayName
+326,Stabilizer,稳定器,SpawnableCategorySO displayName
+327,Circular Saw,圆锯,SpawnableCategorySO displayName
+328,Shredder,粉碎机,SpawnableCategorySO displayName
+329,Fire Particles Emitter,火焰粒子发射器,SpawnableCategorySO displayName
+330,Smoke Particles Emitter,烟雾粒子发射器,SpawnableCategorySO displayName
+331,Plasma Particles Emitter,等离子粒子发射器,SpawnableCategorySO displayName
+332,Neutron Particles Emitter,中子粒子发射器,SpawnableCategorySO displayName
+333,Acid Particles Emitter,酸液粒子发射器,SpawnableCategorySO displayName
+334,Shadow Particles Emitter,暗影粒子发射器,SpawnableCategorySO displayName
+335,Heavy Shadow Particles Emitter,重型暗影粒子发射器,SpawnableCategorySO displayName
+336,Metal Detector,金属探测器,SpawnableCategorySO displayName
+337,Modern Monitor,现代显示器,SpawnableCategorySO displayName
+338,Old Monitor,旧显示器,SpawnableCategorySO displayName
+339,Vintage TV,复古电视,SpawnableCategorySO displayName
+340,Old TV,老式电视,SpawnableCategorySO displayName
+341,Widescreen TV,宽屏电视,SpawnableCategorySO displayName
+342,Modern TV,现代电视,SpawnableCategorySO displayName
+343,Vitals Moniter,生命体征监测仪,SpawnableCategorySO displayName
+344,Verse Curse,诗句诅咒,SpawnableCategorySO displayName
+345,Maniac,疯子,SpawnableCategorySO displayName
+346,Prisoner,囚犯,SpawnableCategorySO displayName
+347,Corrupt Officer,腐化警官,SpawnableCategorySO displayName
+348,Corrupt Breacher,腐化破门者,SpawnableCategorySO displayName
+349,Corrupt Forces,腐化部队,SpawnableCategorySO displayName
+350,Chaos Soldier,混沌士兵,SpawnableCategorySO displayName
+351,Chaos Commander,混沌指挥官,SpawnableCategorySO displayName
+352,Mutant,变异体,SpawnableCategorySO displayName
+353,Shadow Mutant,暗影变异体,SpawnableCategorySO displayName
+354,Crash Dummy,撞击测试假人,SpawnableCategorySO displayName
+355,Flamethrower Turret,火焰喷射炮塔,SpawnableCategorySO displayName
+356,Minigun Turret,加特林炮塔,SpawnableCategorySO displayName
+357,Rocket Turret,火箭炮塔,SpawnableCategorySO displayName
+358,Shotgun Turret,霰弹炮塔,SpawnableCategorySO displayName
+359,Sniper Turret,狙击炮塔,SpawnableCategorySO displayName
+360,Kamiflex,卡米弗莱克斯,SpawnableCategorySO displayName
+361,Gift,礼物,SpawnableCategorySO displayName
+362,Gubzor,Gubzor,SpawnableCategorySO displayName
+363,Music Man,音乐人,SpawnableCategorySO displayName
+364,Oboomer,Oboomer,SpawnableCategorySO displayName
+365,Fasnhaim,Fasnhaim,SpawnableCategorySO displayName
+366,Gabochto,Gabochto,SpawnableCategorySO displayName
+367,Falvin,Falvin,SpawnableCategorySO displayName
+368,Nector,Nector,SpawnableCategorySO displayName
+369,Jazff,Jazff,SpawnableCategorySO displayName
+370,Bucky,Bucky,SpawnableCategorySO displayName
+371,Sergeant GD,中士 GD,SpawnableCategorySO displayName
+372,Citizen,市民,SpawnableCategorySO displayName
+373,Officer,警官,SpawnableCategorySO displayName
+374,Breacher,破门者,SpawnableCategorySO displayName
+375,Special Forces,特种部队,SpawnableCategorySO displayName
+376,Desert Breacher,沙漠破门者,SpawnableCategorySO displayName
+377,Desert Forces,沙漠部队,SpawnableCategorySO displayName
+378,Steele Soldier,斯蒂尔士兵,SpawnableCategorySO displayName
+379,Sniper,狙击手,SpawnableCategorySO displayName
+380,Divine Doll,神圣玩偶,SpawnableCategorySO displayName
+381,Flag RACE,旗帜 RACE,SpawnableCategorySO displayName
+382,Flag SL,旗帜 SL,SpawnableCategorySO displayName
+383,Flag OS,旗帜 OS,SpawnableCategorySO displayName
+384,Flag GS,旗帜 GS,SpawnableCategorySO displayName
+385,Flag GB,旗帜 GB,SpawnableCategorySO displayName
+386,Flag PIRATE,旗帜 海盗,SpawnableCategorySO displayName
+387,Flag F 2,旗帜 F 2,SpawnableCategorySO displayName
+388,Flag Chaos,旗帜 混沌,SpawnableCategorySO displayName
+389,Flag White,旗帜 白色,SpawnableCategorySO displayName
+390,Flag Black,旗帜 黑色,SpawnableCategorySO displayName
+391,Flag P,旗帜 P,SpawnableCategorySO displayName
+392,Flag B,旗帜 B,SpawnableCategorySO displayName
+393,Flag G,旗帜 G,SpawnableCategorySO displayName
+394,Flag Y,旗帜 Y,SpawnableCategorySO displayName
+395,Flag R,旗帜 R,SpawnableCategorySO displayName
+396,Flag AS,旗帜 AS,SpawnableCategorySO displayName
+397,Flag AU,旗帜 AU,SpawnableCategorySO displayName
+398,Flag BG,旗帜 BG,SpawnableCategorySO displayName
+399,Flag BR,旗帜 BR,SpawnableCategorySO displayName
+400,Flag CA,旗帜 CA,SpawnableCategorySO displayName
+401,Flag CH,旗帜 CH,SpawnableCategorySO displayName
+402,Flag CN,旗帜 CN,SpawnableCategorySO displayName
+403,Flag CZ,旗帜 CZ,SpawnableCategorySO displayName
+404,Flag DE,旗帜 DE,SpawnableCategorySO displayName
+405,Flag DK,旗帜 DK,SpawnableCategorySO displayName
+406,Flag ES,旗帜 ES,SpawnableCategorySO displayName
+407,Flag FI,旗帜 FI,SpawnableCategorySO displayName
+408,Flag FR,旗帜 FR,SpawnableCategorySO displayName
+409,Flag GE,旗帜 GE,SpawnableCategorySO displayName
+410,Flag GR,旗帜 GR,SpawnableCategorySO displayName
+411,Flag HU,旗帜 HU,SpawnableCategorySO displayName
+412,Flag IE,旗帜 IE,SpawnableCategorySO displayName
+413,Flag IN,旗帜 IN,SpawnableCategorySO displayName
+414,Flag IR,旗帜 IR,SpawnableCategorySO displayName
+415,Flag IT,旗帜 IT,SpawnableCategorySO displayName
+416,Flag JP,旗帜 JP,SpawnableCategorySO displayName
+417,Flag KR,旗帜 KR,SpawnableCategorySO displayName
+418,Flag NL,旗帜 NL,SpawnableCategorySO displayName
+419,Flag NO,旗帜 NO,SpawnableCategorySO displayName
+420,Flag PL,旗帜 PL,SpawnableCategorySO displayName
+421,Flag PT,旗帜 PT,SpawnableCategorySO displayName
+422,Flag RU,旗帜 RU,SpawnableCategorySO displayName
+423,Flag SA,旗帜 SA,SpawnableCategorySO displayName
+424,Flag SE,旗帜 SE,SpawnableCategorySO displayName
+425,Flag TH,旗帜 TH,SpawnableCategorySO displayName
+426,Flag TR,旗帜 TR,SpawnableCategorySO displayName
+427,Flag UA,旗帜 UA,SpawnableCategorySO displayName
+428,Flag US,旗帜 US,SpawnableCategorySO displayName
+429,Flag USSR,旗帜 苏联,SpawnableCategorySO displayName
+430,Flag VN,旗帜 VN,SpawnableCategorySO displayName
+431,Hangout Rules,闲逛规则,SpawnableCategorySO displayName
+432,Fighting Rules,战斗规则,SpawnableCategorySO displayName
+433,Gun Shop Rules,枪店规则,SpawnableCategorySO displayName
+434,Pool Rules,泳池规则,SpawnableCategorySO displayName
+435,Gun Range Rules,靶场规则,SpawnableCategorySO displayName
+436,1st Rule of Fight Club Sign,搏击俱乐部第一规则告示牌,SpawnableCategorySO displayName
+437,PVP Zone Sign,PVP 区域告示牌,SpawnableCategorySO displayName
+438,Staff Only Sign,员工专用告示牌,SpawnableCategorySO displayName
+439,No Cigarettes Sign,禁止吸烟告示牌,SpawnableCategorySO displayName
+440,No Explosives Sign,禁止爆炸物告示牌,SpawnableCategorySO displayName
+441,No Fighting Sign,禁止斗殴告示牌,SpawnableCategorySO displayName
+442,No Firearms Sign,禁止枪支告示牌,SpawnableCategorySO displayName
+443,No Shooting Sign,禁止射击告示牌,SpawnableCategorySO displayName
+444,Get it Together Sign,振作起来告示牌,SpawnableCategorySO displayName
+445,Lets Drink to us Sign,为我们干杯告示牌,SpawnableCategorySO displayName
+446,Mind Your Step Sign,小心台阶告示牌,SpawnableCategorySO displayName
+447,Shoot Straight Sign,精准射击告示牌,SpawnableCategorySO displayName
+448,Wear Helmet Sign,佩戴头盔告示牌,SpawnableCategorySO displayName
+449,Barrel,桶,SpawnableCategorySO displayName
+450,Barrier Damaged,破损路障,SpawnableCategorySO displayName
+451,Barrier Heavy,重型路障,SpawnableCategorySO displayName
+452,Barrier Slim,细长路障,SpawnableCategorySO displayName
+453,Barrier,路障,SpawnableCategorySO displayName
+454,Bed Cell,单人床铺,SpawnableCategorySO displayName
+455,Bed Frame,床架,SpawnableCategorySO displayName
+456,Bench Modern,现代长椅,SpawnableCategorySO displayName
+457,Bench,长椅,SpawnableCategorySO displayName
+458,Cabinet,储物柜,SpawnableCategorySO displayName
+459,Chaise,躺椅,SpawnableCategorySO displayName
+460,Deck Chair,折叠躺椅,SpawnableCategorySO displayName
+461,Chair,椅子,SpawnableCategorySO displayName
+462,Armchair,扶手椅,SpawnableCategorySO displayName
+463,Office Chair,办公椅,SpawnableCategorySO displayName
+464,Office Chair 2,办公椅 2,SpawnableCategorySO displayName
+465,Office Chair 3,办公椅 3,SpawnableCategorySO displayName
+466,Chair Luxury,豪华椅,SpawnableCategorySO displayName
+467,Wooden Chair,木椅,SpawnableCategorySO displayName
+468,Wooden Chair 2,木椅 2,SpawnableCategorySO displayName
+469,Old Chair,旧椅子,SpawnableCategorySO displayName
+470,Couch Black,黑色沙发,SpawnableCategorySO displayName
+471,Couch,沙发,SpawnableCategorySO displayName
+472,Luxury Couch,豪华沙发,SpawnableCategorySO displayName
+473,Old Couch,旧沙发,SpawnableCategorySO displayName
+474,Crate,板条箱,SpawnableCategorySO displayName
+475,Big Crate,大板条箱,SpawnableCategorySO displayName
+476,Wide Crate,宽板条箱,SpawnableCategorySO displayName
+477,Desk,书桌,SpawnableCategorySO displayName
+478,Hollow Desk,中空书桌,SpawnableCategorySO displayName
+479,Hollow Corner Desk ,中空转角书桌,SpawnableCategorySO displayName
+480,Drawers,抽屉,SpawnableCategorySO displayName
+481,Fence,围栏,SpawnableCategorySO displayName
+482,Fridge,冰箱,SpawnableCategorySO displayName
+483,Grandfather Clock,落地钟,SpawnableCategorySO displayName
+484,Mailbox,邮箱,SpawnableCategorySO displayName
+485,Outdoor Mailbox,户外邮箱,SpawnableCategorySO displayName
+486,Outdoor Trashbin,户外垃圾桶,SpawnableCategorySO displayName
+487,Pallet,托盘,SpawnableCategorySO displayName
+488,Park Bench,公园长椅,SpawnableCategorySO displayName
+489,Piano,钢琴,SpawnableCategorySO displayName
+490,Indoor Trashbin,室内垃圾桶,SpawnableCategorySO displayName
+491,Short Shelf,短货架,SpawnableCategorySO displayName
+492,Shelf,货架,SpawnableCategorySO displayName
+493,Shelf 2,货架 2,SpawnableCategorySO displayName
+494,Shelf 3,货架 3,SpawnableCategorySO displayName
+495,Medical Shelf,医疗货架,SpawnableCategorySO displayName
+496,Dumpster Open,敞开的垃圾箱,SpawnableCategorySO displayName
+497,Dumpster,垃圾箱,SpawnableCategorySO displayName
+498,Small Bed,小床,SpawnableCategorySO displayName
+499,Table,桌子,SpawnableCategorySO displayName
+500,Bedside Table,床头桌,SpawnableCategorySO displayName
+501,Outdoor Table,户外桌,SpawnableCategorySO displayName
+502,Wooden Table,木桌,SpawnableCategorySO displayName
+503,Deck Table,户外折叠桌,SpawnableCategorySO displayName
+504,Tank Trap,坦克陷阱,SpawnableCategorySO displayName
+505,Vault Trolley,金库手推车,SpawnableCategorySO displayName
+506,Xmas Tree,圣诞树,SpawnableCategorySO displayName
+507,Throne,王座,SpawnableCategorySO displayName
+508,Toilet,马桶,SpawnableCategorySO displayName
+509,Outdoor Light,户外灯,SpawnableCategorySO displayName
+510,Spherical Outdoor Light,球形户外灯,SpawnableCategorySO displayName
+511,Ceiling Lamp,吊灯,SpawnableCategorySO displayName
+512,Barbeque,烧烤架,SpawnableCategorySO displayName
+513,Spotlight,聚光灯,SpawnableCategorySO displayName
+514,Bar,吧台,SpawnableCategorySO displayName
+515,Bar 2,吧台 2,SpawnableCategorySO displayName
+516,Bar 3,吧台 3,SpawnableCategorySO displayName
+517,Bin,垃圾桶,SpawnableCategorySO displayName
+518,Bin 2,垃圾桶 2,SpawnableCategorySO displayName
+519,Blender,搅拌机,SpawnableCategorySO displayName
+520,Boxing Glove,拳击手套,SpawnableCategorySO displayName
+521,Briefcase 2,公文包 2,SpawnableCategorySO displayName
+522,Briefcase,公文包,SpawnableCategorySO displayName
+523,Cafe Sign,咖啡馆招牌,SpawnableCategorySO displayName
+524,Calculator,计算器,SpawnableCategorySO displayName
+525,Cardboard Box 2,纸板箱 2,SpawnableCategorySO displayName
+526,Cardboard Box 3,纸板箱 3,SpawnableCategorySO displayName
+527,Cardboard Box Slim,细长纸板箱,SpawnableCategorySO displayName
+528,Cardboard Box Small,小纸板箱,SpawnableCategorySO displayName
+529,Cardboard Box,纸板箱,SpawnableCategorySO displayName
+530,Door Mailbox,门边邮箱,SpawnableCategorySO displayName
+531,Cash Register 2,收银机 2,SpawnableCategorySO displayName
+532,Cash Register,收银机,SpawnableCategorySO displayName
+533,Cellphone Old,老式手机,SpawnableCategorySO displayName
+534,Cellphone,手机,SpawnableCategorySO displayName
+535,Certificate,证书,SpawnableCategorySO displayName
+536,Chopping Board 2,砧板 2,SpawnableCategorySO displayName
+537,Chopping Board,砧板,SpawnableCategorySO displayName
+538,Clipboard,剪贴板,SpawnableCategorySO displayName
+539,Clock Big,大时钟,SpawnableCategorySO displayName
+540,Clock,时钟,SpawnableCategorySO displayName
+541,Computer Keyboard 2,电脑键盘 2,SpawnableCategorySO displayName
+542,Computer Keyboard,电脑键盘,SpawnableCategorySO displayName
+543,Computer Mouse,电脑鼠标,SpawnableCategorySO displayName
+544,Computer,电脑,SpawnableCategorySO displayName
+545,Computer Black,黑色电脑,SpawnableCategorySO displayName
+546,Computer Modern,现代电脑,SpawnableCategorySO displayName
+547,Desk Lamp,台灯,SpawnableCategorySO displayName
+548,Desk Lamp 2,台灯 2,SpawnableCategorySO displayName
+549,Desk Toy,桌面玩具,SpawnableCategorySO displayName
+550,Dumbbell,哑铃,SpawnableCategorySO displayName
+551,Dumbbell 2,哑铃 2,SpawnableCategorySO displayName
+552,Fan,风扇,SpawnableCategorySO displayName
+553,Flash Drive,U 盘,SpawnableCategorySO displayName
+554,Folded Paper,折叠纸张,SpawnableCategorySO displayName
+555,Folder,文件夹,SpawnableCategorySO displayName
+556,Folder Holder,文件架,SpawnableCategorySO displayName
+557,Gaming Console,游戏主机,SpawnableCategorySO displayName
+558,Gaming Console 2,游戏主机 2,SpawnableCategorySO displayName
+559,Greenscreen,绿幕,SpawnableCategorySO displayName
+560,Hacksaw,钢锯,SpawnableCategorySO displayName
+561,Hammer,锤子,SpawnableCategorySO displayName
+562,Jug,壶,SpawnableCategorySO displayName
+563,Knife Holder,刀架,SpawnableCategorySO displayName
+564,Laptop,笔记本电脑,SpawnableCategorySO displayName
+565,Letter &,字母 &,SpawnableCategorySO displayName
+566,Letter A,字母 A,SpawnableCategorySO displayName
+567,Letter B,字母 B,SpawnableCategorySO displayName
+568,Letter C,字母 C,SpawnableCategorySO displayName
+569,Letter D,字母 D,SpawnableCategorySO displayName
+570,Letter E,字母 E,SpawnableCategorySO displayName
+571,Letter F,字母 F,SpawnableCategorySO displayName
+572,Letter G,字母 G,SpawnableCategorySO displayName
+573,Letter H,字母 H,SpawnableCategorySO displayName
+574,Letter I,字母 I,SpawnableCategorySO displayName
+575,Letter J,字母 J,SpawnableCategorySO displayName
+576,Letter K,字母 K,SpawnableCategorySO displayName
+577,Letter L,字母 L,SpawnableCategorySO displayName
+578,Letter M,字母 M,SpawnableCategorySO displayName
+579,Letter N,字母 N,SpawnableCategorySO displayName
+580,Letter O,字母 O,SpawnableCategorySO displayName
+581,Letter P,字母 P,SpawnableCategorySO displayName
+582,Letter Q,字母 Q,SpawnableCategorySO displayName
+583,Letter R,字母 R,SpawnableCategorySO displayName
+584,Letter S,字母 S,SpawnableCategorySO displayName
+585,Letter T,字母 T,SpawnableCategorySO displayName
+586,Letter U,字母 U,SpawnableCategorySO displayName
+587,Letter V,字母 V,SpawnableCategorySO displayName
+588,Letter W,字母 W,SpawnableCategorySO displayName
+589,Letter X,字母 X,SpawnableCategorySO displayName
+590,Letter Y,字母 Y,SpawnableCategorySO displayName
+591,Letter Z,字母 Z,SpawnableCategorySO displayName
+592,Matress,床垫,SpawnableCategorySO displayName
+593,Menu Card,菜单卡片,SpawnableCategorySO displayName
+594,Military Crate,军用板条箱,SpawnableCategorySO displayName
+595,Military Laptop,军用笔记本,SpawnableCategorySO displayName
+596,Military Radio,军用无线电,SpawnableCategorySO displayName
+597,Military Table,军用桌,SpawnableCategorySO displayName
+598,Neon Cactus,霓虹仙人掌,SpawnableCategorySO displayName
+599,Newspaper 1,报纸 1,SpawnableCategorySO displayName
+600,Newspaper 2,报纸 2,SpawnableCategorySO displayName
+601,Notepad,记事本,SpawnableCategorySO displayName
+602,Orbiter,轨道飞行器,SpawnableCategorySO displayName
+603,Pen Cup,笔筒,SpawnableCategorySO displayName
+604,Pencil,铅笔,SpawnableCategorySO displayName
+605,Plant,植物,SpawnableCategorySO displayName
+606,Planter Plant,花盆植物,SpawnableCategorySO displayName
+607,Planter,花盆,SpawnableCategorySO displayName
+608,Pot Plant 2,盆栽 2,SpawnableCategorySO displayName
+609,Pot Plant,盆栽,SpawnableCategorySO displayName
+610,Window Pot Plant 1,窗台盆栽 1,SpawnableCategorySO displayName
+611,Window Pot Plant 2,窗台盆栽 2,SpawnableCategorySO displayName
+612,Window Pot Plant 3,窗台盆栽 3,SpawnableCategorySO displayName
+613,Window Pot Plant 4,窗台盆栽 4,SpawnableCategorySO displayName
+614,Puzzle Cube,解谜方块,SpawnableCategorySO displayName
+615,Radio,收音机,SpawnableCategorySO displayName
+616,Rusted Barrel,锈蚀桶,SpawnableCategorySO displayName
+617,Shoe Box,鞋盒,SpawnableCategorySO displayName
+618,Slatbox,板条箱,SpawnableCategorySO displayName
+619,Snowman,雪人,SpawnableCategorySO displayName
+620,Tablet,平板电脑,SpawnableCategorySO displayName
+621,Toilet Paper,卫生纸,SpawnableCategorySO displayName
+622,Traffic Cone,交通锥,SpawnableCategorySO displayName
+623,Trash Bag Big,大垃圾袋,SpawnableCategorySO displayName
+624,Trash Bag,垃圾袋,SpawnableCategorySO displayName
+625,Tree,树,SpawnableCategorySO displayName
+626,Trophy,奖杯,SpawnableCategorySO displayName
+627,Walkie Talkie,对讲机,SpawnableCategorySO displayName
+628,Water Cooler,饮水机,SpawnableCategorySO displayName
+629,Wet Floor Sign,小心地滑警示牌,SpawnableCategorySO displayName
+630,Wirecutter,剪线钳,SpawnableCategorySO displayName
+631,Wrench,扳手,SpawnableCategorySO displayName
+632,Blue Sugar,蓝糖,SpawnableCategorySO displayName
+633,Bag of Herbs,草药袋,SpawnableCategorySO displayName
+634,Craze Powder,狂热粉末,SpawnableCategorySO displayName
+635,Welcome Rag,迎宾地垫,SpawnableCategorySO displayName
+636,Sedan Wreck Wheel 1,轿车残骸车轮 1,SpawnableCategorySO displayName
+637,Sedan Wreck Wheel 2,轿车残骸车轮 2,SpawnableCategorySO displayName
+638,Sedan Wreck Wheel 3,轿车残骸车轮 3,SpawnableCategorySO displayName
+639,Sedan Wreck Wheel 4,轿车残骸车轮 4,SpawnableCategorySO displayName
+640,Bus Wreck Wheel 1,公交车残骸车轮 1,SpawnableCategorySO displayName
+641,Bus Wreck Wheel 2,公交车残骸车轮 2,SpawnableCategorySO displayName
+642,Water Bottle,水瓶,SpawnableCategorySO displayName
+643,Soda,汽水,SpawnableCategorySO displayName
+644,Energy Drink,能量饮料,SpawnableCategorySO displayName
+645,Beer,啤酒,SpawnableCategorySO displayName
+646,Alcohol Bottle,酒精瓶,SpawnableCategorySO displayName
+647,Milk,牛奶,SpawnableCategorySO displayName
+648,Croissant,牛角包,SpawnableCategorySO displayName
+649,Fish,鱼,SpawnableCategorySO displayName
+650,Fish Skinned,处理过的鱼,SpawnableCategorySO displayName
+651,Icecream,冰淇淋,SpawnableCategorySO displayName
+652,Kebab,烤肉串,SpawnableCategorySO displayName
+653,Sandwich,三明治,SpawnableCategorySO displayName
+654,Sandwich Big,大三明治,SpawnableCategorySO displayName
+655,Sandwich Half,半份三明治,SpawnableCategorySO displayName
+656,Apple,苹果,SpawnableCategorySO displayName
+657,Avocado,牛油果,SpawnableCategorySO displayName
+658,Bacon,培根,SpawnableCategorySO displayName
+659,Banana,香蕉,SpawnableCategorySO displayName
+660,Burger Box,盒装汉堡,SpawnableCategorySO displayName
+661,Burger Wrapped,包装汉堡,SpawnableCategorySO displayName
+662,Burger,汉堡,SpawnableCategorySO displayName
+663,Cake,蛋糕,SpawnableCategorySO displayName
+664,Chicken,鸡,SpawnableCategorySO displayName
+665,Chicken Cooked,熟鸡,SpawnableCategorySO displayName
+666,Chicken Leg,鸡腿,SpawnableCategorySO displayName
+667,Chicken Wing,鸡翅,SpawnableCategorySO displayName
+668,Chicken Breast,鸡胸肉,SpawnableCategorySO displayName
+669,Coffee Cup,咖啡杯,SpawnableCategorySO displayName
+670,Coffee Cup Open,敞口咖啡杯,SpawnableCategorySO displayName
+671,Coffee Tray,咖啡托盘,SpawnableCategorySO displayName
+672,Coffee Jug,咖啡壶,SpawnableCategorySO displayName
+673,Mushroom,蘑菇,SpawnableCategorySO displayName
+674,Cookie,曲奇,SpawnableCategorySO displayName
+675,Egg,鸡蛋,SpawnableCategorySO displayName
+676,Fries,薯条,SpawnableCategorySO displayName
+677,Hotdog,热狗,SpawnableCategorySO displayName
+678,Kiwi,猕猴桃,SpawnableCategorySO displayName
+679,Cupcake,纸杯蛋糕,SpawnableCategorySO displayName
+680,Pear,梨,SpawnableCategorySO displayName
+681,Pickle,腌黄瓜,SpawnableCategorySO displayName
+682,Pie,派,SpawnableCategorySO displayName
+683,Pineapple,菠萝,SpawnableCategorySO displayName
+684,Pizza,披萨,SpawnableCategorySO displayName
+685,Sausage,香肠,SpawnableCategorySO displayName
+686,Toast,吐司,SpawnableCategorySO displayName
+687,Apartment,公寓,SpawnableCategorySO displayName
+688,Apartment 2,公寓 2,SpawnableCategorySO displayName
+689,Apartment 3,公寓 3,SpawnableCategorySO displayName
+690,Apartment Corner 2,公寓转角 2,SpawnableCategorySO displayName
+691,Apartment Corner 3,公寓转角 3,SpawnableCategorySO displayName
+692,Apartment Corner,公寓转角,SpawnableCategorySO displayName
+693,Apartment Door 2,公寓门 2,SpawnableCategorySO displayName
+694,Apartment Door Corner 2,公寓转角门 2,SpawnableCategorySO displayName
+695,Apartment Door Corner,公寓转角门,SpawnableCategorySO displayName
+696,Apartment Door,公寓门,SpawnableCategorySO displayName
+697,Apartment Roof 2,公寓屋顶 2,SpawnableCategorySO displayName
+698,Apartment Roof 3,公寓屋顶 3,SpawnableCategorySO displayName
+699,Apartment Roof Corner 2,公寓转角屋顶 2,SpawnableCategorySO displayName
+700,Apartment Roof Corner 3,公寓转角屋顶 3,SpawnableCategorySO displayName
+701,Apartment Roof Corner,公寓转角屋顶,SpawnableCategorySO displayName
+702,Apartment Roof,公寓屋顶,SpawnableCategorySO displayName
+703,Apartment Stack 2,公寓楼堆叠 2,SpawnableCategorySO displayName
+704,Apartment Stack 3,公寓楼堆叠 3,SpawnableCategorySO displayName
+705,Apartment Stack,公寓楼堆叠,SpawnableCategorySO displayName
+706,Apartment Stairs 2,公寓楼梯 2,SpawnableCategorySO displayName
+707,Apartment Stairs 3,公寓楼梯 3,SpawnableCategorySO displayName
+708,Apartment Stairs Planter 2,公寓楼梯花坛 2,SpawnableCategorySO displayName
+709,Apartment Stairs Planter,公寓楼梯花坛,SpawnableCategorySO displayName
+710,Apartment Stairs,公寓楼梯,SpawnableCategorySO displayName
+711,Barracks,兵营,SpawnableCategorySO displayName
+712,Bridge 2,桥梁 2,SpawnableCategorySO displayName
+713,Bridge Broken,断桥,SpawnableCategorySO displayName
+714,Bridge Damaged Middle,损毁桥面中段,SpawnableCategorySO displayName
+715,Bridge Damaged Ramp,损毁桥面坡道,SpawnableCategorySO displayName
+716,Bridge Edge,桥梁边缘,SpawnableCategorySO displayName
+717,Bridge Middle,桥面中段,SpawnableCategorySO displayName
+718,Bridge Pillar,桥墩,SpawnableCategorySO displayName
+719,Bridge Ramp,桥面坡道,SpawnableCategorySO displayName
+720,Bridge Support 1,桥梁支撑 1,SpawnableCategorySO displayName
+721,Bridge Support,桥梁支撑,SpawnableCategorySO displayName
+722,Bridge Underside,桥梁底面,SpawnableCategorySO displayName
+723,Bridge Wall,桥梁护墙,SpawnableCategorySO displayName
+724,Bridge,桥梁,SpawnableCategorySO displayName
+725,Office Octagon Base,八角办公楼基座,SpawnableCategorySO displayName
+726,Office Octagon Floor,八角办公楼地板,SpawnableCategorySO displayName
+727,Office Octagon Roof,八角办公楼屋顶,SpawnableCategorySO displayName
+728,Office Octagon,八角办公楼,SpawnableCategorySO displayName
+729,Office Old Large 2,旧大型办公楼 2,SpawnableCategorySO displayName
+730,Office Old Large Base,旧大型办公楼基座,SpawnableCategorySO displayName
+731,Office Old Large Floor,旧大型办公楼地板,SpawnableCategorySO displayName
+732,Office Old Large Roof,旧大型办公楼屋顶,SpawnableCategorySO displayName
+733,Office Old Large,旧大型办公楼,SpawnableCategorySO displayName
+734,Office Old Small 2,旧小型办公楼 2,SpawnableCategorySO displayName
+735,Office Old Small Base,旧小型办公楼基座,SpawnableCategorySO displayName
+736,Office Old Small Floor,旧小型办公楼地板,SpawnableCategorySO displayName
+737,Office Old Small Roof,旧小型办公楼屋顶,SpawnableCategorySO displayName
+738,Office Old Small,旧小型办公楼,SpawnableCategorySO displayName
+739,Office Round 2,圆形办公楼 2,SpawnableCategorySO displayName
+740,Office Round 3,圆形办公楼 3,SpawnableCategorySO displayName
+741,Office Round 4,圆形办公楼 4,SpawnableCategorySO displayName
+742,Office Round Base,圆形办公楼基座,SpawnableCategorySO displayName
+743,Office Round Roof,圆形办公楼屋顶,SpawnableCategorySO displayName
+744,Office Round,圆形办公楼,SpawnableCategorySO displayName
+745,Office Square 2,方形办公楼 2,SpawnableCategorySO displayName
+746,Office Square 3,方形办公楼 3,SpawnableCategorySO displayName
+747,Office Square 4,方形办公楼 4,SpawnableCategorySO displayName
+748,Office Square Base,方形办公楼基座,SpawnableCategorySO displayName
+749,Office Square Roof,方形办公楼屋顶,SpawnableCategorySO displayName
+750,Office Square,方形办公楼,SpawnableCategorySO displayName
+751,Oil Tower,石油塔,SpawnableCategorySO displayName
+752,Plywood Shed Destroyed,被摧毁的胶合板棚,SpawnableCategorySO displayName
+753,Plywood Shed Small,小型胶合板棚,SpawnableCategorySO displayName
+754,Plywood Shed,胶合板棚,SpawnableCategorySO displayName
+755,Radio Tower 2,无线电塔 2,SpawnableCategorySO displayName
+756,Radio Tower,无线电塔,SpawnableCategorySO displayName
+757,Roof Access,屋顶通道,SpawnableCategorySO displayName
+758,Shack 2,棚屋 2,SpawnableCategorySO displayName
+759,Shack,棚屋,SpawnableCategorySO displayName
+760,Shed 2,棚屋 2,SpawnableCategorySO displayName
+761,Shed,棚屋,SpawnableCategorySO displayName
+762,Shop 01 Destroyed,被摧毁的商店 01,SpawnableCategorySO displayName
+763,Shop 2,商店 2,SpawnableCategorySO displayName
+764,Shop 3,商店 3,SpawnableCategorySO displayName
+765,Shop 4,商店 4,SpawnableCategorySO displayName
+766,Shop 5,商店 5,SpawnableCategorySO displayName
+767,Shop 6,商店 6,SpawnableCategorySO displayName
+768,Shop 7,商店 7,SpawnableCategorySO displayName
+769,Shop 8,商店 8,SpawnableCategorySO displayName
+770,Shop 9,商店 9,SpawnableCategorySO displayName
+771,Shop 10,商店 10,SpawnableCategorySO displayName
+772,Shop 11,商店 11,SpawnableCategorySO displayName
+773,Shop 12,商店 12,SpawnableCategorySO displayName
+774,Shop 13,商店 13,SpawnableCategorySO displayName
+775,Shop 14,商店 14,SpawnableCategorySO displayName
+776,Shop Corner 2,商店转角 2,SpawnableCategorySO displayName
+777,Shop Corner,商店转角,SpawnableCategorySO displayName
+778,Shop Cover 2,商店掩体 2,SpawnableCategorySO displayName
+779,Shop Cover 3,商店掩体 3,SpawnableCategorySO displayName
+780,Shop Cover 4,商店掩体 4,SpawnableCategorySO displayName
+781,Shop Cover 5,商店掩体 5,SpawnableCategorySO displayName
+782,Shop Cover,商店掩体,SpawnableCategorySO displayName
+783,Shop,商店,SpawnableCategorySO displayName
+784,Silo Grain 2,谷物筒仓 2,SpawnableCategorySO displayName
+785,Silo Grain,谷物筒仓,SpawnableCategorySO displayName
+786,Stairs 2,楼梯 2,SpawnableCategorySO displayName
+787,Stairs 3,楼梯 3,SpawnableCategorySO displayName
+788,Stairs,楼梯,SpawnableCategorySO displayName
+789,Station 2,车站 2,SpawnableCategorySO displayName
+790,Station 3,车站 3,SpawnableCategorySO displayName
+791,Tent 1,帐篷 1,SpawnableCategorySO displayName
+792,Tent 2,帐篷 2,SpawnableCategorySO displayName
+793,Tent Cover,帐篷篷布,SpawnableCategorySO displayName
+794,Tent Desert,沙漠帐篷,SpawnableCategorySO displayName
+795,Tent Entrance,帐篷入口,SpawnableCategorySO displayName
+796,Tent Refugee Damaged,破损难民帐篷,SpawnableCategorySO displayName
+797,Tent Refugee,难民帐篷,SpawnableCategorySO displayName
+798,Tent Shelter Destroyed,被摧毁的避难帐篷,SpawnableCategorySO displayName
+799,Tent Shelter,避难帐篷,SpawnableCategorySO displayName
+800,Tent,帐篷,SpawnableCategorySO displayName
+801,Village House 2,村庄房屋 2,SpawnableCategorySO displayName
+802,Village House 3,村庄房屋 3,SpawnableCategorySO displayName
+803,Village House 4,村庄房屋 4,SpawnableCategorySO displayName
+804,Village House 5,村庄房屋 5,SpawnableCategorySO displayName
+805,Village House 6,村庄房屋 6,SpawnableCategorySO displayName
+806,Village House 7,村庄房屋 7,SpawnableCategorySO displayName
+807,Village House Stairs,村庄房屋楼梯,SpawnableCategorySO displayName
+808,Village House,村庄房屋,SpawnableCategorySO displayName
+809,Wooden Shack,木棚,SpawnableCategorySO displayName
+810,Clock Tower,钟楼,SpawnableCategorySO displayName
+811,Control Tower,控制塔,SpawnableCategorySO displayName
+812,Fountain 2,喷泉 2,SpawnableCategorySO displayName
+813,Fountain Spring 2,泉水喷泉 2,SpawnableCategorySO displayName
+814,Fountain,喷泉,SpawnableCategorySO displayName
+815,Gas Station,加油站,SpawnableCategorySO displayName
+816,Gas Tower 2,储气塔 2,SpawnableCategorySO displayName
+817,Gas Tower,储气塔,SpawnableCategorySO displayName
+818,Guard Tower 2,瞭望塔 2,SpawnableCategorySO displayName
+819,Guard Tower Destroyed,被摧毁的瞭望塔,SpawnableCategorySO displayName
+820,Guard Tower,瞭望塔,SpawnableCategorySO displayName
+821,Hall,大厅,SpawnableCategorySO displayName
+822,House Red Balcony,红色房屋阳台,SpawnableCategorySO displayName
+823,House Red Ladder,红色房屋梯子,SpawnableCategorySO displayName
+824,House Red Low,红色房屋低矮段,SpawnableCategorySO displayName
+825,House Red Slim,红色房屋细长段,SpawnableCategorySO displayName
+826,Prop Water Tower,水塔道具,SpawnableCategorySO displayName
+827,Village Village House Tower,村庄房屋塔楼,SpawnableCategorySO displayName
+828,Warehouse,仓库,SpawnableCategorySO displayName
+829,Water Tank,水箱,SpawnableCategorySO displayName
+830,Watertower 2,水塔 2,SpawnableCategorySO displayName
+831,Watertower,水塔,SpawnableCategorySO displayName
+832,Trailer Shop,拖车商店,SpawnableCategorySO displayName
+833,Small Shop,小商店,SpawnableCategorySO displayName
+834,Safe Room,安全屋,SpawnableCategorySO displayName
+835,Alarm Pole,警报杆,SpawnableCategorySO displayName
+836,Atm,自动取款机,SpawnableCategorySO displayName
+837,Awning 2,遮阳篷 2,SpawnableCategorySO displayName
+838,Awning Small,小遮阳篷,SpawnableCategorySO displayName
+839,Awning,遮阳篷,SpawnableCategorySO displayName
+840,Balcony Railing,阳台栏杆,SpawnableCategorySO displayName
+841,Barrel Pile 2,桶堆 2,SpawnableCategorySO displayName
+842,Barrel Pile Scatter 2,散落桶堆 2,SpawnableCategorySO displayName
+843,Barrel Pile Scatter,散落桶堆,SpawnableCategorySO displayName
+844,Barrel Pile,桶堆,SpawnableCategorySO displayName
+845,Barrel Stack,桶堆叠,SpawnableCategorySO displayName
+846,Barrier Booth,收费亭路障,SpawnableCategorySO displayName
+847,Bench Concrete 2,混凝土长椅 2,SpawnableCategorySO displayName
+848,Bench Concrete 3,混凝土长椅 3,SpawnableCategorySO displayName
+849,Bench Concrete,混凝土长椅,SpawnableCategorySO displayName
+850,Box Stack 2,箱子堆 2,SpawnableCategorySO displayName
+851,Box Stack 3,箱子堆 3,SpawnableCategorySO displayName
+852,Box Stack 4,箱子堆 4,SpawnableCategorySO displayName
+853,Box Stack 5,箱子堆 5,SpawnableCategorySO displayName
+854,Box Stack,箱子堆,SpawnableCategorySO displayName
+855,Brick Stack 2,砖块堆 2,SpawnableCategorySO displayName
+856,Brick Stack 3,砖块堆 3,SpawnableCategorySO displayName
+857,Brick Stack,砖块堆,SpawnableCategorySO displayName
+858,Buoy,浮标,SpawnableCategorySO displayName
+859,Bus Stop,公交车站,SpawnableCategorySO displayName
+860,Chimney,烟囱,SpawnableCategorySO displayName
+861,Compressor,压缩机,SpawnableCategorySO displayName
+862,Construction Blocks,建筑积木,SpawnableCategorySO displayName
+863,Container 2,集装箱 2,SpawnableCategorySO displayName
+864,Container Stack 2,集装箱堆 2,SpawnableCategorySO displayName
+865,Container Stack 3,集装箱堆 3,SpawnableCategorySO displayName
+866,Container Stack 4,集装箱堆 4,SpawnableCategorySO displayName
+867,Container Stack 5,集装箱堆 5,SpawnableCategorySO displayName
+868,Container Stack 6,集装箱堆 6,SpawnableCategorySO displayName
+869,Container Stack 7,集装箱堆 7,SpawnableCategorySO displayName
+870,Container Stack 8,集装箱堆 8,SpawnableCategorySO displayName
+871,Container Stack,集装箱堆,SpawnableCategorySO displayName
+872,Container,集装箱,SpawnableCategorySO displayName
+873,Container1small,小型集装箱,SpawnableCategorySO displayName
+874,Cover 2,掩体 2,SpawnableCategorySO displayName
+875,Cover,掩体,SpawnableCategorySO displayName
+876,Crate Pile 2,板条箱堆 2,SpawnableCategorySO displayName
+877,Crate Pile,板条箱堆,SpawnableCategorySO displayName
+878,Curb Straight 2,直路缘石 2,SpawnableCategorySO displayName
+879,Curb Straight,直路缘石,SpawnableCategorySO displayName
+880,Drive Thru Menu 2,得来速菜单 2,SpawnableCategorySO displayName
+881,Drive Thru Menu,得来速菜单,SpawnableCategorySO displayName
+882,Fire Escape 2,消防梯 2,SpawnableCategorySO displayName
+883,Fire Escape 3,消防梯 3,SpawnableCategorySO displayName
+884,Fire Escape,消防梯,SpawnableCategorySO displayName
+885,Food Trailer,餐车,SpawnableCategorySO displayName
+886,Gantry Round,圆形龙门架,SpawnableCategorySO displayName
+887,Gantry Support,龙门架支撑,SpawnableCategorySO displayName
+888,Gas Tower Pipe 2,储气塔管道 2,SpawnableCategorySO displayName
+889,Gas Tower Pipe 3,储气塔管道 3,SpawnableCategorySO displayName
+890,Gas Tower Pipe,储气塔管道,SpawnableCategorySO displayName
+891,Gaspump 2,加油泵 2,SpawnableCategorySO displayName
+892,Gaspump,加油泵,SpawnableCategorySO displayName
+893,Gastank,储气罐,SpawnableCategorySO displayName
+894,Gazebo,凉亭,SpawnableCategorySO displayName
+895,Kiosk,售货亭,SpawnableCategorySO displayName
+896,Log Pile 2,原木堆 2,SpawnableCategorySO displayName
+897,Log Pile,原木堆,SpawnableCategorySO displayName
+898,Pallet Loaded 2,载货托盘 2,SpawnableCategorySO displayName
+899,Pallet Loaded 3,载货托盘 3,SpawnableCategorySO displayName
+900,Pallet Loaded,载货托盘,SpawnableCategorySO displayName
+901,Parking Meter,停车计时器,SpawnableCategorySO displayName
+902,Phones,手机,SpawnableCategorySO displayName
+903,Picnic Table,野餐桌,SpawnableCategorySO displayName
+904,Plastic Linked,塑料连接件,SpawnableCategorySO displayName
+905,Port Edge Barrier,港口边缘护栏,SpawnableCategorySO displayName
+906,Portaloo,移动厕所,SpawnableCategorySO displayName
+907,Power Pole Thin,细电线杆,SpawnableCategorySO displayName
+908,Powerpole,电线杆,SpawnableCategorySO displayName
+909,Rail Straight,直轨,SpawnableCategorySO displayName
+910,Range,射击场,SpawnableCategorySO displayName
+911,Rebar,钢筋,SpawnableCategorySO displayName
+912,Sat Dish,卫星天线,SpawnableCategorySO displayName
+913,Scaffold 2,脚手架 2,SpawnableCategorySO displayName
+914,Scaffold 3,脚手架 3,SpawnableCategorySO displayName
+915,Scaffold,脚手架,SpawnableCategorySO displayName
+916,Sculpture 2,雕塑 2,SpawnableCategorySO displayName
+917,Sculpture,雕塑,SpawnableCategorySO displayName
+918,Searchlight,探照灯,SpawnableCategorySO displayName
+919,Sidewalk Post,人行道立柱,SpawnableCategorySO displayName
+920,Skylight,天窗,SpawnableCategorySO displayName
+921,Slab Pile 2,石板堆 2,SpawnableCategorySO displayName
+922,Slab Pile,石板堆,SpawnableCategorySO displayName
+923,Spotlight 1,聚光灯 1,SpawnableCategorySO displayName
+924,Stack Pipes,管子堆,SpawnableCategorySO displayName
+925,Stack Planks,木板堆,SpawnableCategorySO displayName
+926,Stone Wall,石墙,SpawnableCategorySO displayName
+927,Table Tennis,乒乓球桌,SpawnableCategorySO displayName
+928,Target,目标,SpawnableCategorySO displayName
+929,Transformer,变压器,SpawnableCategorySO displayName
+930,Turret,炮塔,SpawnableCategorySO displayName
+931,Tyre Bend,轮胎弯道,SpawnableCategorySO displayName
+932,Tyre Ring,轮胎阵,SpawnableCategorySO displayName
+933,Tyre Stack 2,轮胎堆 2,SpawnableCategorySO displayName
+934,Tyre Stack,轮胎堆,SpawnableCategorySO displayName
+935,Vending Machine,自动售货机,SpawnableCategorySO displayName
+936,Village Cloth Cover 2,村庄布篷 2,SpawnableCategorySO displayName
+937,Village Cloth Cover 3,村庄布篷 3,SpawnableCategorySO displayName
+938,Village Cloth Cover Large 2,大型村庄布篷 2,SpawnableCategorySO displayName
+939,Village Cloth Cover Large,大型村庄布篷,SpawnableCategorySO displayName
+940,Village Cloth Cover Slope 2,村庄布篷斜坡 2,SpawnableCategorySO displayName
+941,Village Cloth Cover Slope,村庄布篷斜坡,SpawnableCategorySO displayName
+942,Village Cloth Cover,村庄布篷,SpawnableCategorySO displayName
+943,Village Stairs 2,村庄楼梯 2,SpawnableCategorySO displayName
+944,Village Stairs 3,村庄楼梯 3,SpawnableCategorySO displayName
+945,Village Stairs Large,大型村庄楼梯,SpawnableCategorySO displayName
+946,Village Stairs Small 2,小型村庄楼梯 2,SpawnableCategorySO displayName
+947,Village Well,村庄水井,SpawnableCategorySO displayName
+948,Wall Atm,壁挂自动取款机,SpawnableCategorySO displayName
+949,Washing Line 2,晾衣绳 2,SpawnableCategorySO displayName
+950,Washing Line 3,晾衣绳 3,SpawnableCategorySO displayName
+951,Washing Line,晾衣绳,SpawnableCategorySO displayName
+952,Wire 2,电线 2,SpawnableCategorySO displayName
+953,Wire,电线,SpawnableCategorySO displayName
+954,Aisle 2,货架通道 2,SpawnableCategorySO displayName
+955,Aisle 3,货架通道 3,SpawnableCategorySO displayName
+956,Aisle 4,货架通道 4,SpawnableCategorySO displayName
+957,Aisle 5,货架通道 5,SpawnableCategorySO displayName
+958,Aisle 6,货架通道 6,SpawnableCategorySO displayName
+959,Aisle 7,货架通道 7,SpawnableCategorySO displayName
+960,Aisle 8,货架通道 8,SpawnableCategorySO displayName
+961,Aisle 9,货架通道 9,SpawnableCategorySO displayName
+962,Aisle,货架通道,SpawnableCategorySO displayName
+963,Arcade Claw,抓娃娃机,SpawnableCategorySO displayName
+964,Arcade Dance,跳舞机,SpawnableCategorySO displayName
+965,Arcade Hoops,篮球机,SpawnableCategorySO displayName
+966,Arcade Machine,街机,SpawnableCategorySO displayName
+967,Barber Backwash Chair,理发店洗头椅,SpawnableCategorySO displayName
+968,Barber Chair,理发椅,SpawnableCategorySO displayName
+969,Barber Mirror,理发镜,SpawnableCategorySO displayName
+970,Bar Bench 2,吧台长凳 2,SpawnableCategorySO displayName
+971,Bar Bench Corner,吧台转角长凳,SpawnableCategorySO displayName
+972,Bar Bench,吧台长凳,SpawnableCategorySO displayName
+973,Bar Shelf,吧台置物架,SpawnableCategorySO displayName
+974,Bench 2,长椅 2,SpawnableCategorySO displayName
+975,Bench 3,长椅 3,SpawnableCategorySO displayName
+976,Bench 4,长椅 4,SpawnableCategorySO displayName
+977,Bench Press,卧推架,SpawnableCategorySO displayName
+978,Bollard,防撞柱,SpawnableCategorySO displayName
+979,Booth Seat,卡座座椅,SpawnableCategorySO displayName
+980,Booth Seat 2,卡座座椅 2,SpawnableCategorySO displayName
+981,Booth Wall Seat Double,卡座靠墙双人座椅,SpawnableCategorySO displayName
+982,Booth Wall Seat,卡座靠墙座椅,SpawnableCategorySO displayName
+983,Cafe Machine,咖啡机,SpawnableCategorySO displayName
+984,Ceiling Bar 2,天花板横梁 2,SpawnableCategorySO displayName
+985,Ceiling Bar 3,天花板横梁 3,SpawnableCategorySO displayName
+986,Ceiling Bar 4,天花板横梁 4,SpawnableCategorySO displayName
+987,Ceiling Bar 6,天花板横梁 6,SpawnableCategorySO displayName
+988,Ceiling Bar 5,天花板横梁 5,SpawnableCategorySO displayName
+989,Ceiling Bar,天花板横梁,SpawnableCategorySO displayName
+990,Ceiling Light 2,天花板灯 2,SpawnableCategorySO displayName
+991,Ceiling Light,天花板灯,SpawnableCategorySO displayName
+992,Checkout Shelf 2,收银台货架 2,SpawnableCategorySO displayName
+993,Checkout Shelf 3,收银台货架 3,SpawnableCategorySO displayName
+994,Checkout Shelf 4,收银台货架 4,SpawnableCategorySO displayName
+995,Checkout Shelf 5,收银台货架 5,SpawnableCategorySO displayName
+996,Checkout Shelf 6,收银台货架 6,SpawnableCategorySO displayName
+997,Checkout Shelf 7,收银台货架 7,SpawnableCategorySO displayName
+998,Checkout Shelf,收银台货架,SpawnableCategorySO displayName
+999,Counter 2,柜台 2,SpawnableCategorySO displayName
+1000,Counter,柜台,SpawnableCategorySO displayName
+1001,Cross Trainer,椭圆机,SpawnableCategorySO displayName
+1002,Deep Fryer,油炸锅,SpawnableCategorySO displayName
+1003,Deli Fridge 2,熟食冷柜 2,SpawnableCategorySO displayName
+1004,Deli Fridge 3,熟食冷柜 3,SpawnableCategorySO displayName
+1005,Deli Fridge 4,熟食冷柜 4,SpawnableCategorySO displayName
+1006,Deli Fridge,熟食冷柜,SpawnableCategorySO displayName
+1007,Desk Rounded,圆角书桌,SpawnableCategorySO displayName
+1008,Drinks Machine,饮料机,SpawnableCategorySO displayName
+1009,Drums Kit,架子鼓,SpawnableCategorySO displayName
+1010,Dumbbell Rack,哑铃架,SpawnableCategorySO displayName
+1011,Electronics Shelf 2,电子产品货架 2,SpawnableCategorySO displayName
+1012,Electronics Shelf,电子产品货架,SpawnableCategorySO displayName
+1013,Fishing Rod Rack,鱼竿架,SpawnableCategorySO displayName
+1014,Flat Pack Cardboard Boxes,平板包装纸板箱,SpawnableCategorySO displayName
+1015,Framed Record,装框唱片,SpawnableCategorySO displayName
+1016,Fries Station,薯条台,SpawnableCategorySO displayName
+1017,Guns Wall,枪械墙,SpawnableCategorySO displayName
+1018,Hunting Shelf 2,狩猎架 2,SpawnableCategorySO displayName
+1019,Hunting Shelf,狩猎架,SpawnableCategorySO displayName
+1020,Ice Cream Machine,冰淇淋机,SpawnableCategorySO displayName
+1021,Kebab Rotisserie,旋转烤肉架,SpawnableCategorySO displayName
+1022,Kitchen Cabinet 2,厨房橱柜 2,SpawnableCategorySO displayName
+1023,Kitchen Cabinet,厨房橱柜,SpawnableCategorySO displayName
+1024,Kitchen Counter 2,厨房台面 2,SpawnableCategorySO displayName
+1025,Kitchen Counter 3,厨房台面 3,SpawnableCategorySO displayName
+1026,Kitchen Counter 4,厨房台面 4,SpawnableCategorySO displayName
+1027,Kitchen Counter 5,厨房台面 5,SpawnableCategorySO displayName
+1028,Kitchen Counter,厨房台面,SpawnableCategorySO displayName
+1029,Kitchen Grill,厨房烤架,SpawnableCategorySO displayName
+1030,Kitchen Monitor,厨房显示器,SpawnableCategorySO displayName
+1031,Kitchen Screen,厨房屏幕,SpawnableCategorySO displayName
+1032,Kitchen Sink - Copy,厨房水槽 - 副本,SpawnableCategorySO displayName
+1033,Kitchen Sink,厨房水槽,SpawnableCategorySO displayName
+1034,Kiosk Desk,售货亭柜台,SpawnableCategorySO displayName
+1035,Lab Machine Panel 2,实验室机器面板 2,SpawnableCategorySO displayName
+1036,Lab Machine Panel 3,实验室机器面板 3,SpawnableCategorySO displayName
+1037,Lab Machine Panel,实验室机器面板,SpawnableCategorySO displayName
+1038,Lab Tank 2,实验室罐体 2,SpawnableCategorySO displayName
+1039,Lab Tank 3,实验室罐体 3,SpawnableCategorySO displayName
+1040,Lab Tank,实验室罐体,SpawnableCategorySO displayName
+1041,Leg Press,腿举,SpawnableCategorySO displayName
+1042,Leg Curl,腿弯举,SpawnableCategorySO displayName
+1043,Light Portable,便携灯,SpawnableCategorySO displayName
+1044,Mall Cabinet,商场柜子,SpawnableCategorySO displayName
+1045,Military Table 3,军用桌 3,SpawnableCategorySO displayName
+1046,Military Table 2,军用桌 2,SpawnableCategorySO displayName
+1047,Music Key Board,音乐键盘,SpawnableCategorySO displayName
+1048,Music Speaker,音箱,SpawnableCategorySO displayName
+1049,Music Turntable,音乐唱机,SpawnableCategorySO displayName
+1050,Packages 2,包裹 2,SpawnableCategorySO displayName
+1051,Packages,包裹,SpawnableCategorySO displayName
+1052,Packet Stack,包裹堆,SpawnableCategorySO displayName
+1053,Peck Deck,蝴蝶机,SpawnableCategorySO displayName
+1054,Pedicure Chair,美甲椅,SpawnableCategorySO displayName
+1055,Pizza Oven 2,披萨烤炉 2,SpawnableCategorySO displayName
+1056,Pizza Oven,披萨烤炉,SpawnableCategorySO displayName
+1057,Pool Table,台球桌,SpawnableCategorySO displayName
+1058,Prep Table 2,备餐台 2,SpawnableCategorySO displayName
+1059,Prep Table 3,备餐台 3,SpawnableCategorySO displayName
+1060,Prep Table 4,备餐台 4,SpawnableCategorySO displayName
+1061,Prep Table,备餐台,SpawnableCategorySO displayName
+1062,Security Monitors,监控显示器,SpawnableCategorySO displayName
+1063,Self Serve Machine 2,自助售货机 2,SpawnableCategorySO displayName
+1064,Self Serve Machine 3,自助售货机 3,SpawnableCategorySO displayName
+1065,Self Serve Machine,自助售货机,SpawnableCategorySO displayName
+1066,Server Cabinet 2,服务器机柜 2,SpawnableCategorySO displayName
+1067,Server Cabinet,服务器机柜,SpawnableCategorySO displayName
+1068,Serving Shelf,供餐架,SpawnableCategorySO displayName
+1069,Shelf Full,满载货架,SpawnableCategorySO displayName
+1070,Shelves,货架组,SpawnableCategorySO displayName
+1071,Shop Desk 2,商店柜台 2,SpawnableCategorySO displayName
+1072,Shop Desk 3,商店柜台 3,SpawnableCategorySO displayName
+1073,Shop Desk 4,商店柜台 4,SpawnableCategorySO displayName
+1074,Shop Desk 5,商店柜台 5,SpawnableCategorySO displayName
+1075,Shop Desk,商店柜台,SpawnableCategorySO displayName
+1076,Shop Interior Cafe,商店室内咖啡馆,SpawnableCategorySO displayName
+1077,Shop Interior Shelf 2,商店室内货架 2,SpawnableCategorySO displayName
+1078,Shop Interior Shelf 3,商店室内货架 3,SpawnableCategorySO displayName
+1079,Shop Interior Shelf 4,商店室内货架 4,SpawnableCategorySO displayName
+1080,Shop Interior Shelf,商店室内货架,SpawnableCategorySO displayName
+1081,Shop Shelf Basic 2,商店货架基础款 2,SpawnableCategorySO displayName
+1082,Shop Shelf Basic,商店货架基础款,SpawnableCategorySO displayName
+1083,Shop Shelf Square,商店方形货架,SpawnableCategorySO displayName
+1084,Shop Table 2,商店桌子 2,SpawnableCategorySO displayName
+1085,Shop Table 3,商店桌子 3,SpawnableCategorySO displayName
+1086,Shop Table 4,商店桌子 4,SpawnableCategorySO displayName
+1087,Shop Table 5,商店桌子 5,SpawnableCategorySO displayName
+1088,Shop Table 6,商店桌子 6,SpawnableCategorySO displayName
+1089,Shop Table,商店桌子,SpawnableCategorySO displayName
+1090,Sink Modern,现代水槽,SpawnableCategorySO displayName
+1091,Sink Simple,简易水槽,SpawnableCategorySO displayName
+1092,Sink,水槽,SpawnableCategorySO displayName
+1093,Spotlight 2,聚光灯 2,SpawnableCategorySO displayName
+1094,Spire,尖塔,SpawnableCategorySO displayName
+1095,Spin Bike,动感单车,SpawnableCategorySO displayName
+1096,Station,车站,SpawnableCategorySO displayName
+1097,Stove Oven,炉灶烤箱,SpawnableCategorySO displayName
+1098,Table Chem 2,化学桌 2,SpawnableCategorySO displayName
+1099,Table Chem 3,化学桌 3,SpawnableCategorySO displayName
+1100,Table Chem 4,化学桌 4,SpawnableCategorySO displayName
+1101,Table Chem 5,化学桌 5,SpawnableCategorySO displayName
+1102,Table Chem 6,化学桌 6,SpawnableCategorySO displayName
+1103,Table Chem,化学桌,SpawnableCategorySO displayName
+1104,Casino Table,赌桌,SpawnableCategorySO displayName
+1105,Table Football,桌上足球,SpawnableCategorySO displayName
+1106,Trampoline,蹦床,SpawnableCategorySO displayName
+1107,Urinal,小便池,SpawnableCategorySO displayName
+1108,Urinal 2,小便池 2,SpawnableCategorySO displayName
+1109,Wall Fridge 2,壁挂冰箱 2,SpawnableCategorySO displayName
+1110,Wall Fridge 3,壁挂冰箱 3,SpawnableCategorySO displayName
+1111,Wall Fridge,壁挂冰箱,SpawnableCategorySO displayName
+1112,Wall Vent,墙面通风口,SpawnableCategorySO displayName
+1113,Water Edge Corner 2,水岸转角 2,SpawnableCategorySO displayName
+1114,Water Edge Corner,水岸转角,SpawnableCategorySO displayName
+1115,Water Edge Pipe,水岸管道,SpawnableCategorySO displayName
+1116,Water Edge Rock,水岸岩石,SpawnableCategorySO displayName
+1117,Water Edge Straight 2,水岸直段 2,SpawnableCategorySO displayName
+1118,Water Edge Straight 3,水岸直段 3,SpawnableCategorySO displayName
+1119,Water Edge Straight,水岸直段,SpawnableCategorySO displayName
+1120,Pool,泳池,SpawnableCategorySO displayName
+1121,Blueprint,蓝图,SpawnableCategorySO displayName
+1122,Bone Ribcage,骨骼胸腔,SpawnableCategorySO displayName
+1123,Bone Vertebrae,骨骼脊椎,SpawnableCategorySO displayName
+1124,Flak,高射炮,SpawnableCategorySO displayName
+1125,Ladder,梯子,SpawnableCategorySO displayName
+1126,Money Stack,钞票堆,SpawnableCategorySO displayName
+1127,Mop Bucket,拖把桶,SpawnableCategorySO displayName
+1128,Mini Fridge,小冰箱,SpawnableCategorySO displayName
+1129,Microphone Stand,麦克风支架,SpawnableCategorySO displayName
+1130,Poster,海报,SpawnableCategorySO displayName
+1131,Poster 2,海报 2,SpawnableCategorySO displayName
+1132,Security Camera 2,监控摄像头 2,SpawnableCategorySO displayName
+1133,Security Camera,监控摄像头,SpawnableCategorySO displayName
+1134,Sign Arcade,招牌-街机,SpawnableCategorySO displayName
+1135,Sign Arrow,招牌-箭头,SpawnableCategorySO displayName
+1136,Sign Backing,招牌-背板,SpawnableCategorySO displayName
+1137,Sign Bank,招牌-银行,SpawnableCategorySO displayName
+1138,Sign Burger,招牌-汉堡,SpawnableCategorySO displayName
+1139,Sign Bustop,招牌-公交站,SpawnableCategorySO displayName
+1140,Sign Cafe,招牌-咖啡馆,SpawnableCategorySO displayName
+1141,Sign Clothing,招牌-服装,SpawnableCategorySO displayName
+1142,Sign Exit 2,招牌-出口 2,SpawnableCategorySO displayName
+1143,Sign Exit,招牌-出口,SpawnableCategorySO displayName
+1144,Sign Game,招牌-游戏,SpawnableCategorySO displayName
+1145,Sign Give Way 2,招牌-让行 2,SpawnableCategorySO displayName
+1146,Sign Give Way 3,招牌-让行 3,SpawnableCategorySO displayName
+1147,Sign Give Way,招牌-让行,SpawnableCategorySO displayName
+1148,Sign Gym,招牌-健身房,SpawnableCategorySO displayName
+1149,Sign Hotel,招牌-酒店,SpawnableCategorySO displayName
+1150,Sign Hunting,招牌-狩猎,SpawnableCategorySO displayName
+1151,Sign Mall,招牌-商场,SpawnableCategorySO displayName
+1152,Sign Market,招牌-市场,SpawnableCategorySO displayName
+1153,Sign Music,招牌-音乐,SpawnableCategorySO displayName
+1154,Sign No Smoking,招牌-禁烟,SpawnableCategorySO displayName
+1155,Sign Pacific,招牌-太平洋,SpawnableCategorySO displayName
+1156,Sign Palm,招牌-棕榈,SpawnableCategorySO displayName
+1157,Sign Parking,招牌-停车,SpawnableCategorySO displayName
+1158,Sign Pay,招牌-付款,SpawnableCategorySO displayName
+1159,Sign Queue,招牌-排队,SpawnableCategorySO displayName
+1160,Sign Repair,招牌-维修,SpawnableCategorySO displayName
+1161,Sign Rhythm,招牌-节奏,SpawnableCategorySO displayName
+1162,Sign Stop,招牌-停止,SpawnableCategorySO displayName
+1163,Sign Style,招牌-风格,SpawnableCategorySO displayName
+1164,Sign Supermarket,招牌-超市,SpawnableCategorySO displayName
+1165,Sign Tech,招牌-科技,SpawnableCategorySO displayName
+1166,Sign Zone,招牌-区域,SpawnableCategorySO displayName
+1167,Bus Wreck,公交车残骸,SpawnableCategorySO displayName
+1168,Humvee Wreck,悍马残骸,SpawnableCategorySO displayName
+1169,Military Truck Wreck,军用卡车残骸,SpawnableCategorySO displayName
+1170,Oldschool Car Wreck,老式汽车残骸,SpawnableCategorySO displayName
+1171,Plane Wreck,飞机残骸,SpawnableCategorySO displayName
+1172,Sedan Wreck 1,轿车残骸 1,SpawnableCategorySO displayName
+1173,Sedan Wreck 2,轿车残骸 2,SpawnableCategorySO displayName
+1174,Sedan Wreck 3,轿车残骸 3,SpawnableCategorySO displayName
+1175,Sedan Wreck 4,轿车残骸 4,SpawnableCategorySO displayName
+1176,Sedan Wreck Stack,轿车残骸堆,SpawnableCategorySO displayName
+1177,SUV Wreck,SUV 残骸,SpawnableCategorySO displayName
+1178,Van Wreck,面包车残骸,SpawnableCategorySO displayName
+1179,Snowpile 1,雪堆 1,SpawnableCategorySO displayName
+1180,Snowpile 2,雪堆 2,SpawnableCategorySO displayName
+1181,Snowpile 3,雪堆 3,SpawnableCategorySO displayName
+1182,Stone Pebble Path Triangle,鹅卵石小径三角形,SpawnableCategorySO displayName
+1183,Stone Pebble Path Curved,鹅卵石小径弯道,SpawnableCategorySO displayName
+1184,Stone Pebble Path Square,鹅卵石小径方形,SpawnableCategorySO displayName
+1185,Stone Pebble Path Circle,鹅卵石小径圆形,SpawnableCategorySO displayName
+1186,Beach Staight 2,笔直海滩 2,SpawnableCategorySO displayName
+1187,Beach Staight,笔直海滩,SpawnableCategorySO displayName
+1188,Beach,海滩,SpawnableCategorySO displayName
+1189,Bushy Tree 2,茂密树 2,SpawnableCategorySO displayName
+1190,Bushy Tree,茂密树,SpawnableCategorySO displayName
+1191,Cactus 2,仙人掌 2,SpawnableCategorySO displayName
+1192,Cactus 3,仙人掌 3,SpawnableCategorySO displayName
+1193,Cactus,仙人掌,SpawnableCategorySO displayName
+1194,Cafe Parasol 2,咖啡遮阳伞 2,SpawnableCategorySO displayName
+1195,Cafe Parasol 3,咖啡遮阳伞 3,SpawnableCategorySO displayName
+1196,Cafe Parasol,咖啡遮阳伞,SpawnableCategorySO displayName
+1197,Camo Net Tent 2,伪装网帐篷 2,SpawnableCategorySO displayName
+1198,Camo Net Tent 4,伪装网帐篷 4,SpawnableCategorySO displayName
+1199,Camo Net Tent 5,伪装网帐篷 5,SpawnableCategorySO displayName
+1200,Camo Net Tent,伪装网帐篷,SpawnableCategorySO displayName
+1201,Cart Metal,金属推车,SpawnableCategorySO displayName
+1202,Cart Stall,摊位推车,SpawnableCategorySO displayName
+1203,Cart Tray,托盘推车,SpawnableCategorySO displayName
+1204,City Road,城市道路,SpawnableCategorySO displayName
+1205,City Road Damaged,损毁城市道路,SpawnableCategorySO displayName
+1206,City Road Damaged 2,损毁城市道路 2,SpawnableCategorySO displayName
+1207,Cliff Path,悬崖小径,SpawnableCategorySO displayName
+1208,Cliff Section,悬崖段,SpawnableCategorySO displayName
+1209,Cliff Small,小悬崖,SpawnableCategorySO displayName
+1210,Cliff,悬崖,SpawnableCategorySO displayName
+1211,Cliffs Background 2,背景悬崖 2,SpawnableCategorySO displayName
+1212,Cliffs Background,背景悬崖,SpawnableCategorySO displayName
+1213,Chicken Coop,鸡舍,SpawnableCategorySO displayName
+1214,Cloud 2,云朵 2,SpawnableCategorySO displayName
+1215,Cloud 3,云朵 3,SpawnableCategorySO displayName
+1216,Cloud,云朵,SpawnableCategorySO displayName
+1217,Dirt Dust,尘土,SpawnableCategorySO displayName
+1218,Dirt Edge Corner 2,泥地转角 2,SpawnableCategorySO displayName
+1219,Dirt Edge Ramp Road,泥地边缘坡道,SpawnableCategorySO displayName
+1220,Dirt Edge Ramp,泥地边缘坡道,SpawnableCategorySO displayName
+1221,Dirt Edge Straight,泥地边缘直段,SpawnableCategorySO displayName
+1222,Dirt Pile 3,土堆 3,SpawnableCategorySO displayName
+1223,Dirt Pile,土堆,SpawnableCategorySO displayName
+1224,Dirt Road Corner,土路转角,SpawnableCategorySO displayName
+1225,Dirt Road End 1,土路尽头 1,SpawnableCategorySO displayName
+1226,Dirt Road End,土路尽头,SpawnableCategorySO displayName
+1227,Dirt Road Straight 1,土路直段 1,SpawnableCategorySO displayName
+1228,Dirt Road Straight,土路直段,SpawnableCategorySO displayName
+1229,Dirt Rocks 2,泥土石块 2,SpawnableCategorySO displayName
+1230,Dirt Rocks 3,泥土石块 3,SpawnableCategorySO displayName
+1231,Dirt Rocks,泥土石块,SpawnableCategorySO displayName
+1232,Dirt Round 2,圆形泥地 2,SpawnableCategorySO displayName
+1233,Dirt Round,圆形泥地,SpawnableCategorySO displayName
+1234,Dirt Slope Straight,泥地直坡,SpawnableCategorySO displayName
+1235,Dirt Slope Corner,泥地转角坡,SpawnableCategorySO displayName
+1236,Dirt Square 2,方形泥地 2,SpawnableCategorySO displayName
+1237,Dirt Square,方形泥地,SpawnableCategorySO displayName
+1238,Farm Rows 2,农田垄行 2,SpawnableCategorySO displayName
+1239,Farm Rows 3,农田垄行 3,SpawnableCategorySO displayName
+1240,Farm Rows,农田垄行,SpawnableCategorySO displayName
+1241,Fence Sheet 3,铁皮围栏 3,SpawnableCategorySO displayName
+1242,Fence Sheet 2,铁皮围栏 2,SpawnableCategorySO displayName
+1243,Fence Sheet,铁皮围栏,SpawnableCategorySO displayName
+1244,Fern 2,蕨类植物 2,SpawnableCategorySO displayName
+1245,Fern,蕨类植物,SpawnableCategorySO displayName
+1246,Flowers,花丛,SpawnableCategorySO displayName
+1247,Flowers 5,花丛 5,SpawnableCategorySO displayName
+1248,Flowers 4,花丛 4,SpawnableCategorySO displayName
+1249,Flowers 3,花丛 3,SpawnableCategorySO displayName
+1250,Flowers 2,花丛 2,SpawnableCategorySO displayName
+1251,Grass Mound Large 2,大型草丘 2,SpawnableCategorySO displayName
+1252,Grass Mound Ramp,草丘坡道,SpawnableCategorySO displayName
+1253,Grass Path Corner,草地小径转角,SpawnableCategorySO displayName
+1254,Grass Path Junction,草地小径交叉口,SpawnableCategorySO displayName
+1255,Grass Path Straight,草地小径直段,SpawnableCategorySO displayName
+1256,Grass Path T,草地小径 T 形口,SpawnableCategorySO displayName
+1257,Grass,草地,SpawnableCategorySO displayName
+1258,Ground Barrier,地面护栏,SpawnableCategorySO displayName
+1259,Ground Hill 2,地面山丘 2,SpawnableCategorySO displayName
+1260,Ground Hill Flat 2,平地山丘 2,SpawnableCategorySO displayName
+1261,Ground Hill Flat 3,平地山丘 3,SpawnableCategorySO displayName
+1262,Ground Hill Flat Square,方形平地山丘,SpawnableCategorySO displayName
+1263,Ground Hill Flat,平地山丘,SpawnableCategorySO displayName
+1264,Ground Hill Slope,山坡地面,SpawnableCategorySO displayName
+1265,Ground Hill,地面山丘,SpawnableCategorySO displayName
+1266,Ground Lines 2,地面标线 2,SpawnableCategorySO displayName
+1267,Ground Lines 3,地面标线 3,SpawnableCategorySO displayName
+1268,Ground Lines 5,地面标线 5,SpawnableCategorySO displayName
+1269,Ground Lines Corner,地面标线转角,SpawnableCategorySO displayName
+1270,Ground Lines,地面标线,SpawnableCategorySO displayName
+1271,Ground Loading Zone,地面装卸区,SpawnableCategorySO displayName
+1272,Ground Manhole,地面井盖,SpawnableCategorySO displayName
+1273,Ground Oasis,地面绿洲,SpawnableCategorySO displayName
+1274,Ground Parking Lines 2,地面停车线 2,SpawnableCategorySO displayName
+1275,Ground Parking Lines Single,单组地面停车线,SpawnableCategorySO displayName
+1276,Ground Parking Lines,地面停车线,SpawnableCategorySO displayName
+1277,Ground Patch,地面补丁,SpawnableCategorySO displayName
+1278,Ground Round 2,圆形地面 2,SpawnableCategorySO displayName
+1279,Ground Round 3,圆形地面 3,SpawnableCategorySO displayName
+1280,Ground Round,圆形地面,SpawnableCategorySO displayName
+1281,Ground Small Crossing,小型人行横道,SpawnableCategorySO displayName
+1282,Ground Small No Parking,小型禁停标记,SpawnableCategorySO displayName
+1283,Ground Square 2,方形地面 2,SpawnableCategorySO displayName
+1284,Ground Square,方形地面,SpawnableCategorySO displayName
+1285,Ground White,白色地面,SpawnableCategorySO displayName
+1286,Hedge Bush,树篱灌木,SpawnableCategorySO displayName
+1287,Helipad,直升机停机坪,SpawnableCategorySO displayName
+1288,Mountain 2,山 2,SpawnableCategorySO displayName
+1289,Mountain 3,山 3,SpawnableCategorySO displayName
+1290,Mountain 4,山 4,SpawnableCategorySO displayName
+1291,Mountain 5,山 5,SpawnableCategorySO displayName
+1292,Mountain 6,山 6,SpawnableCategorySO displayName
+1293,Mountain 7,山 7,SpawnableCategorySO displayName
+1294,Mountain Background,背景山,SpawnableCategorySO displayName
+1295,Mountain,山,SpawnableCategorySO displayName
+1296,Mountains Grass 2,青草山脉 2,SpawnableCategorySO displayName
+1297,Mountains Grass 3,青草山脉 3,SpawnableCategorySO displayName
+1298,Mountains Grass,青草山脉,SpawnableCategorySO displayName
+1299,Mountains Snow 2,雪山 2,SpawnableCategorySO displayName
+1300,Mountains Snow 3,雪山 3,SpawnableCategorySO displayName
+1301,Mountains Snow,雪山,SpawnableCategorySO displayName
+1302,Palm 2,棕榈树 2,SpawnableCategorySO displayName
+1303,Palm 3,棕榈树 3,SpawnableCategorySO displayName
+1304,Palm Small 2,小棕榈树 2,SpawnableCategorySO displayName
+1305,Palm Small,小棕榈树,SpawnableCategorySO displayName
+1306,Palm,棕榈树,SpawnableCategorySO displayName
+1307,Path Corner,小径转角,SpawnableCategorySO displayName
+1308,Path Junction,小径交叉口,SpawnableCategorySO displayName
+1309,Path Straight,小径直段,SpawnableCategorySO displayName
+1310,Path T,小径 T 形口,SpawnableCategorySO displayName
+1311,Plant 2,植物 2,SpawnableCategorySO displayName
+1312,Plant Bed 01 Large,01 号大型种植床,SpawnableCategorySO displayName
+1313,Plant Bed 01 Medium,01 号中型种植床,SpawnableCategorySO displayName
+1314,Plant Bed 01 Small,01 号小型种植床,SpawnableCategorySO displayName
+1315,Planter Box Wood 2,木质种植箱 2,SpawnableCategorySO displayName
+1316,Planter Box Wood,木质种植箱,SpawnableCategorySO displayName
+1317,River Side Corner,河岸转角,SpawnableCategorySO displayName
+1318,River Side,河岸,SpawnableCategorySO displayName
+1319,Road 1,道路 1,SpawnableCategorySO displayName
+1320,Road 2,道路 2,SpawnableCategorySO displayName
+1321,Road 3,道路 3,SpawnableCategorySO displayName
+1322,Road Arrow 2,路面箭头 2,SpawnableCategorySO displayName
+1323,Road Arrow,路面箭头,SpawnableCategorySO displayName
+1324,Road Bare,光秃道路,SpawnableCategorySO displayName
+1325,Road Corner 2,道路转角 2,SpawnableCategorySO displayName
+1326,Road Corner,道路转角,SpawnableCategorySO displayName
+1327,Road Cross,十字路口,SpawnableCategorySO displayName
+1328,Road Crossing,人行横道,SpawnableCategorySO displayName
+1329,Road Dirt Corner 2,土路转角 2,SpawnableCategorySO displayName
+1330,Road Dirt Corner,土路转角,SpawnableCategorySO displayName
+1331,Road Dirt Intersection,土路交叉口,SpawnableCategorySO displayName
+1332,Road Dirt Straight,土路直段,SpawnableCategorySO displayName
+1333,Road Dirt Swerve 2,土路弯道 2,SpawnableCategorySO displayName
+1334,Road Dirt Swerve,土路弯道,SpawnableCategorySO displayName
+1335,Road Dirt T Section,土路 T 形路口,SpawnableCategorySO displayName
+1336,Road Lines 2,道路标线 2,SpawnableCategorySO displayName
+1337,Road Lines,道路标线,SpawnableCategorySO displayName
+1338,Road Median 2,道路中央隔离带 2,SpawnableCategorySO displayName
+1339,Road Median,道路中央隔离带,SpawnableCategorySO displayName
+1340,Road Parking Lines,道路停车线,SpawnableCategorySO displayName
+1341,Road Patch,路面补丁,SpawnableCategorySO displayName
+1342,Road Straight 2,直路 2,SpawnableCategorySO displayName
+1343,Road Straight 3,直路 3,SpawnableCategorySO displayName
+1344,Road Straight Damaged 2,损毁直路 2,SpawnableCategorySO displayName
+1345,Road Straight Damaged 3,损毁直路 3,SpawnableCategorySO displayName
+1346,Road Straight Damaged,损毁直路,SpawnableCategorySO displayName
+1347,Road Straight End,直路尽头,SpawnableCategorySO displayName
+1348,Road Straight,直路,SpawnableCategorySO displayName
+1349,Road T,T 形路口,SpawnableCategorySO displayName
+1350,Road Yellow Lines 2,道路黄线 2,SpawnableCategorySO displayName
+1351,Road Yellow Lines,道路黄线,SpawnableCategorySO displayName
+1352,Road,道路,SpawnableCategorySO displayName
+1353,Rock 1,岩石 1,SpawnableCategorySO displayName
+1354,Rock 2,岩石 2,SpawnableCategorySO displayName
+1355,Rock 3,岩石 3,SpawnableCategorySO displayName
+1356,Rock 4,岩石 4,SpawnableCategorySO displayName
+1357,Rock 5,岩石 5,SpawnableCategorySO displayName
+1358,Rock 6,岩石 6,SpawnableCategorySO displayName
+1359,Rock 7,岩石 7,SpawnableCategorySO displayName
+1360,Rock Archway,岩石拱门,SpawnableCategorySO displayName
+1361,Rock Flat 2,平坦岩石 2,SpawnableCategorySO displayName
+1362,Rock Flat,平坦岩石,SpawnableCategorySO displayName
+1363,Rock,岩石,SpawnableCategorySO displayName
+1364,Rubble Pebbles 2,碎石 2,SpawnableCategorySO displayName
+1365,Rubble Pebbles 3,碎石 3,SpawnableCategorySO displayName
+1366,Rubble Pebbles,碎石,SpawnableCategorySO displayName
+1367,Rubble Pile 1,瓦砾堆 1,SpawnableCategorySO displayName
+1368,Rubble Pile 2,瓦砾堆 2,SpawnableCategorySO displayName
+1369,Rubble Pile Big,大瓦砾堆,SpawnableCategorySO displayName
+1370,Rubble Pile Corner,瓦砾堆转角,SpawnableCategorySO displayName
+1371,Rubble Pile Small,小瓦砾堆,SpawnableCategorySO displayName
+1372,Rubble Pile,瓦砾堆,SpawnableCategorySO displayName
+1373,Rubble Plank 2,残骸木板 2,SpawnableCategorySO displayName
+1374,Rubble Plank 3,残骸木板 3,SpawnableCategorySO displayName
+1375,Rubble Plank,残骸木板,SpawnableCategorySO displayName
+1376,Ruin 2,废墟 2,SpawnableCategorySO displayName
+1377,Ruin 3,废墟 3,SpawnableCategorySO displayName
+1378,Ruin 4,废墟 4,SpawnableCategorySO displayName
+1379,Ruin,废墟,SpawnableCategorySO displayName
+1380,Sand Dunes 2,沙丘 2,SpawnableCategorySO displayName
+1381,Sand Dunes 3,沙丘 3,SpawnableCategorySO displayName
+1382,Sand Dunes,沙丘,SpawnableCategorySO displayName
+1383,Sand Edge 2,沙地边缘 2,SpawnableCategorySO displayName
+1384,Sand Edge 3,沙地边缘 3,SpawnableCategorySO displayName
+1385,Sand Edge 4,沙地边缘 4,SpawnableCategorySO displayName
+1386,Sand Edge 5,沙地边缘 5,SpawnableCategorySO displayName
+1387,Sand Edge 6,沙地边缘 6,SpawnableCategorySO displayName
+1388,Sand Edge,沙地边缘,SpawnableCategorySO displayName
+1389,Sidewalk Construction,施工人行道,SpawnableCategorySO displayName
+1390,Sidewalk Corner 2,人行道转角 2,SpawnableCategorySO displayName
+1391,Sidewalk Corner,人行道转角,SpawnableCategorySO displayName
+1392,Sidewalk Dip Corner,下凹人行道转角,SpawnableCategorySO displayName
+1393,Sidewalk Dip,下凹人行道,SpawnableCategorySO displayName
+1394,Sidewalk Grate 2,人行道排水格栅 2,SpawnableCategorySO displayName
+1395,Sidewalk Grate,人行道排水格栅,SpawnableCategorySO displayName
+1396,Sidewalk Gutter,人行道排水沟,SpawnableCategorySO displayName
+1397,Sidewalk Merger,人行道汇合段,SpawnableCategorySO displayName
+1398,Sidewalk Panel 2,人行道面板 2,SpawnableCategorySO displayName
+1399,Sidewalk Panel,人行道面板,SpawnableCategorySO displayName
+1400,Sidewalk Straight 2,人行道直段 2,SpawnableCategorySO displayName
+1401,Sidewalk Straight,人行道直段,SpawnableCategorySO displayName
+1402,Sidewalk,人行道,SpawnableCategorySO displayName
+1403,Small Tree,小树,SpawnableCategorySO displayName
+1404,Street Divider 2,街道隔离带 2,SpawnableCategorySO displayName
+1405,Street Divider,街道隔离带,SpawnableCategorySO displayName
+1406,Tree 2,树 2,SpawnableCategorySO displayName
+1407,Tree 3,树 3,SpawnableCategorySO displayName
+1408,Tree Dead 2,枯树 2,SpawnableCategorySO displayName
+1409,Tree Dead 3,枯树 3,SpawnableCategorySO displayName
+1410,Tree Dead 4,枯树 4,SpawnableCategorySO displayName
+1411,Tree Destroyed 2,被摧毁的树 2,SpawnableCategorySO displayName
+1412,Tree Dead,枯树,SpawnableCategorySO displayName
+1413,Tree Destroyed 3,被摧毁的树 3,SpawnableCategorySO displayName
+1414,Tree Destroyed,被摧毁的树,SpawnableCategorySO displayName
+1415,Tree Large,大树,SpawnableCategorySO displayName
+1416,Tree Snow 2,雪树 2,SpawnableCategorySO displayName
+1417,Tree Snow,雪树,SpawnableCategorySO displayName
+1418,Tree Snow 3,雪树 3,SpawnableCategorySO displayName
+1419,Trench Bridge,战壕桥,SpawnableCategorySO displayName
+1420,Trench Corner,战壕转角,SpawnableCategorySO displayName
+1421,Trench End,战壕尽头,SpawnableCategorySO displayName
+1422,Trench Intersection 2,战壕交叉口 2,SpawnableCategorySO displayName
+1423,Trench Intersection,战壕交叉口,SpawnableCategorySO displayName
+1424,Trench Pit,战壕坑,SpawnableCategorySO displayName
+1425,Trench Planks 2,战壕木板 2,SpawnableCategorySO displayName
+1426,Trench Planks 4,战壕木板 4,SpawnableCategorySO displayName
+1427,Trench Planks 3,战壕木板 3,SpawnableCategorySO displayName
+1428,Trench Planks 5,战壕木板 5,SpawnableCategorySO displayName
+1429,Trench Planks,战壕木板,SpawnableCategorySO displayName
+1430,Trench Shallow Corner,浅战壕转角,SpawnableCategorySO displayName
+1431,Trench Shallow End,浅战壕尽头,SpawnableCategorySO displayName
+1432,Trench Shallow Intersection 2,浅战壕交叉口 2,SpawnableCategorySO displayName
+1433,Trench Shallow Intersection,浅战壕交叉口,SpawnableCategorySO displayName
+1434,Trench Shallow Steps,浅战壕台阶,SpawnableCategorySO displayName
+1435,Trench Shallow Straight 2,浅战壕直段 2,SpawnableCategorySO displayName
+1436,Trench Shallow Straight 3,浅战壕直段 3,SpawnableCategorySO displayName
+1437,Trench Shallow Straight,浅战壕直段,SpawnableCategorySO displayName
+1438,Trench Side 2,战壕侧壁 2,SpawnableCategorySO displayName
+1439,Trench Side Corner,战壕侧壁转角,SpawnableCategorySO displayName
+1440,Trench Side Steps,战壕侧壁台阶,SpawnableCategorySO displayName
+1441,Trench Side,战壕侧壁,SpawnableCategorySO displayName
+1442,Trench Steps,战壕台阶,SpawnableCategorySO displayName
+1443,Trench Straight 2,战壕直段 2,SpawnableCategorySO displayName
+1444,Trench Straight 3,战壕直段 3,SpawnableCategorySO displayName
+1445,Trench Straight,战壕直段,SpawnableCategorySO displayName
+1446,Base Wall Broken,破损基础墙,SpawnableCategorySO displayName
+1447,Base Wall Destroyed,摧毁的基础墙,SpawnableCategorySO displayName
+1448,Base Wall Post,基础墙立柱,SpawnableCategorySO displayName
+1449,Base Wall,基础墙,SpawnableCategorySO displayName
+1450,Ceiling,天花板,SpawnableCategorySO displayName
+1451,Concrete Base,混凝土基座,SpawnableCategorySO displayName
+1452,Concrete Mixer,混凝土搅拌机,SpawnableCategorySO displayName
+1453,Concrete Pillar Big,大混凝土柱,SpawnableCategorySO displayName
+1454,Concrete Pillar Small,小混凝土柱,SpawnableCategorySO displayName
+1455,Concrete Pillar,混凝土柱,SpawnableCategorySO displayName
+1456,Concrete Plate Big,大混凝土板,SpawnableCategorySO displayName
+1457,Concrete Plate Wide,宽混凝土板,SpawnableCategorySO displayName
+1458,Concrete Plate,混凝土板,SpawnableCategorySO displayName
+1459,Concrete Wall,混凝土墙,SpawnableCategorySO displayName
+1460,Cinderblock Wall,煤渣砖墙,SpawnableCategorySO displayName
+1461,Fence 1,围栏 1,SpawnableCategorySO displayName
+1462,Fence 2,围栏 2,SpawnableCategorySO displayName
+1463,Fence Concrete Pillar,混凝土围栏柱,SpawnableCategorySO displayName
+1464,Fence Concrete,混凝土围栏,SpawnableCategorySO displayName
+1465,Fence End,围栏端头,SpawnableCategorySO displayName
+1466,Fence Gate,围栏门,SpawnableCategorySO displayName
+1467,Fence Ornate 2,华丽围栏 2,SpawnableCategorySO displayName
+1468,Fence Ornate,华丽围栏,SpawnableCategorySO displayName
+1469,Double Wired Fence,双层铁丝网围栏,SpawnableCategorySO displayName
+1470,Wired Fence,铁丝网围栏,SpawnableCategorySO displayName
+1471,Deformed Wired Fence,变形铁丝网围栏,SpawnableCategorySO displayName
+1472,Concrete Wired Fence,混凝土铁丝网围栏,SpawnableCategorySO displayName
+1473,Deformed Concrete Wired Fence,变形混凝土铁丝网围栏,SpawnableCategorySO displayName
+1474,Fence Wood 2,木围栏 2,SpawnableCategorySO displayName
+1475,Fence Wood 3,木围栏 3,SpawnableCategorySO displayName
+1476,Fence Wood 4,木围栏 4,SpawnableCategorySO displayName
+1477,Fence Wood,木围栏,SpawnableCategorySO displayName
+1478,Floor Carpet,地毯地板,SpawnableCategorySO displayName
+1479,Floor Concrete,混凝土地板,SpawnableCategorySO displayName
+1480,Floor Tiles,瓷砖地板,SpawnableCategorySO displayName
+1481,Floor Wood,木地板,SpawnableCategorySO displayName
+1482,Range Door,射击场门,SpawnableCategorySO displayName
+1483,Range Wall 2,射击场墙 2,SpawnableCategorySO displayName
+1484,Range Wall 3,射击场墙 3,SpawnableCategorySO displayName
+1485,Range Wall Half,半高射击场墙,SpawnableCategorySO displayName
+1486,Range Wall Post,射击场墙柱,SpawnableCategorySO displayName
+1487,Range Wall Window,射击场墙窗,SpawnableCategorySO displayName
+1488,Range Wall,射击场墙,SpawnableCategorySO displayName
+1489,Wall 2,墙 2,SpawnableCategorySO displayName
+1490,Wall 3,墙 3,SpawnableCategorySO displayName
+1491,Wall,墙,SpawnableCategorySO displayName
+1492,Window 2,窗户 2,SpawnableCategorySO displayName
+1493,Window,窗户,SpawnableCategorySO displayName
+1494,Doorway,门口,SpawnableCategorySO displayName
+1495,Metal Fence 2,金属围栏 2,SpawnableCategorySO displayName
+1496,Metal Fence,金属围栏,SpawnableCategorySO displayName
+1497,Picket Fence,尖桩篱笆,SpawnableCategorySO displayName
+1498,Road Barrier,道路护栏,SpawnableCategorySO displayName
+1499,Roadblock,路障,SpawnableCategorySO displayName
+1500,Lawn Fence,草坪围栏,SpawnableCategorySO displayName
+1501,Lawn Fence Destroyed,被摧毁的草坪围栏,SpawnableCategorySO displayName
+1502,Lawn Fence Short,矮草坪围栏,SpawnableCategorySO displayName
+1503,Lawn Fence Short Destroyed,被摧毁的矮草坪围栏,SpawnableCategorySO displayName
+1504,Helicopter,直升机,SpawnableCategorySO displayName
+1505,Transporter Helicopter,运输直升机,SpawnableCategorySO displayName
+1506,Police Helicopter,警用直升机,SpawnableCategorySO displayName
+1507,Attack Helicopter,攻击直升机,SpawnableCategorySO displayName
+1508,Slim Car,细长汽车,SpawnableCategorySO displayName
+1509,Van,面包车,SpawnableCategorySO displayName
+1510,Sus Van,可疑面包车,SpawnableCategorySO displayName
+1511,Classic Car,老爷车,SpawnableCategorySO displayName
+1512,Muscle Car,肌肉车,SpawnableCategorySO displayName
+1513,Sports Car,跑车,SpawnableCategorySO displayName
+1514,Ambulance,救护车,SpawnableCategorySO displayName
+1515,Taxi,出租车,SpawnableCategorySO displayName
+1516,Police Car,警车,SpawnableCategorySO displayName
+1517,Limbmower,肢体切割器,SpawnableCategorySO displayName
+1518,Sofa Car,沙发车,SpawnableCategorySO displayName
+1519,Shithouse,厕所车,SpawnableCategorySO displayName
+1520,Bumper Car,碰碰车,SpawnableCategorySO displayName
+1521,Minicar,微型车,SpawnableCategorySO displayName
+1522,Duckster,鸭子车,SpawnableCategorySO displayName
+1523,Ballroller,滚球车,SpawnableCategorySO displayName
+1524,Swat Van,特警面包车,SpawnableCategorySO displayName
+1525,Pickup,皮卡,SpawnableCategorySO displayName
+1526,SUV,SUV,SpawnableCategorySO displayName
+1527,Humvee,悍马,SpawnableCategorySO displayName
+1528,Military Truck,军用卡车,SpawnableCategorySO displayName
+1529,Light Muscle Car,轻型肌肉车,SpawnableCategorySO displayName
+1530,Quadbike,四轮摩托,SpawnableCategorySO displayName
+1531,Lowrider,低底盘车,SpawnableCategorySO displayName
+1532,Road Roller,压路机,SpawnableCategorySO displayName
+1533,Hatchback,两厢车,SpawnableCategorySO displayName
+1534,Offroader,越野车,SpawnableCategorySO displayName
+1535,Minivan,小型面包车,SpawnableCategorySO displayName
+1536,Dune Buggy,沙地越野车,SpawnableCategorySO displayName
+1537,Tank,坦克,SpawnableCategorySO displayName
+1538,Forklift,叉车,SpawnableCategorySO displayName
+1539,Tractor,拖拉机,SpawnableCategorySO displayName
+1540,Big Rig,重型卡车,SpawnableCategorySO displayName
+1541,Sport Bike,运动摩托,SpawnableCategorySO displayName
+1542,Dirt Bike,越野摩托,SpawnableCategorySO displayName
+1543,Wheelchair,轮椅,SpawnableCategorySO displayName
+1544,Flatbed Trailer,平板拖车,SpawnableCategorySO displayName
+1545,Tanker Trailer,罐式拖车,SpawnableCategorySO displayName
+1546,Wood Trailer,木材拖车,SpawnableCategorySO displayName
+1547,Boat,快艇,SpawnableCategorySO displayName
+1548,Pool Tube,游泳圈,SpawnableCategorySO displayName
+1549,M249,M249 轻机枪,SpawnableCategorySO displayName
+1550,PKM,PKM 通用机枪,SpawnableCategorySO displayName
+1551,Barrett M82,巴雷特 M82,SpawnableCategorySO displayName
+1552,Grenade,手雷,SpawnableCategorySO displayName
+1553,Molotov,燃烧瓶,SpawnableCategorySO displayName
+1554,Thumper,雷锤榴弹发射器,SpawnableCategorySO displayName
+1555,RGP-40,RGP-40 榴弹发射器,SpawnableCategorySO displayName
+1556,RPG,RPG 火箭筒,SpawnableCategorySO displayName
+1557,Minigun,加特林机枪,SpawnableCategorySO displayName
+1558,M202A1,M202A1 火箭发射器,SpawnableCategorySO displayName
+1559,Flamethrower,火焰喷射器,SpawnableCategorySO displayName
+1560,C4,C4 炸药,SpawnableCategorySO displayName
+1561,Makarov,马卡洛夫手枪,SpawnableCategorySO displayName
+1562,Beretta FS 92,贝雷塔 FS 92,SpawnableCategorySO displayName
+1563,Beretta 93R,贝雷塔 93R,SpawnableCategorySO displayName
+1564,USP Match,USP Match 手枪,SpawnableCategorySO displayName
+1565,M1911,M1911 手枪,SpawnableCategorySO displayName
+1566,Model 627,627 型左轮,SpawnableCategorySO displayName
+1567,Nagant,纳甘左轮,SpawnableCategorySO displayName
+1568,Tec-9,Tec-9 冲锋手枪,SpawnableCategorySO displayName
+1569,Glock 18,格洛克 18,SpawnableCategorySO displayName
+1570,Mac-10,MAC-10 冲锋枪,SpawnableCategorySO displayName
+1571,MP5,MP5 冲锋枪,SpawnableCategorySO displayName
+1572,MP7,MP7 冲锋枪,SpawnableCategorySO displayName
+1573,UMP45,UMP45 冲锋枪,SpawnableCategorySO displayName
+1574,PP-19 Bizon,PP-19 野牛冲锋枪,SpawnableCategorySO displayName
+1575,P90,P90 冲锋枪,SpawnableCategorySO displayName
+1576,Sawn-Off,短管霰弹枪,SpawnableCategorySO displayName
+1577,Deagle,沙漠之鹰,SpawnableCategorySO displayName
+1578,.500 Magnum,.500 马格南,SpawnableCategorySO displayName
+1579,Thompson,汤普森冲锋枪,SpawnableCategorySO displayName
+1580,PPSh-41,波波沙-41,SpawnableCategorySO displayName
+1581,FAMAS,法玛斯,SpawnableCategorySO displayName
+1582,AR-15,AR-15 步枪,SpawnableCategorySO displayName
+1583,AK-47,AK-47 突击步枪,SpawnableCategorySO displayName
+1584,AUG,AUG 步枪,SpawnableCategorySO displayName
+1585,M16,M16 步枪,SpawnableCategorySO displayName
+1586,G36E,G36E 步枪,SpawnableCategorySO displayName
+1587,SCAR,SCAR 步枪,SpawnableCategorySO displayName
+1588,G3,G3 步枪,SpawnableCategorySO displayName
+1589,Model 11,11 型霰弹枪,SpawnableCategorySO displayName
+1590,Mossberg 500,莫斯伯格 500,SpawnableCategorySO displayName
+1591,SPAS-12,SPAS-12 霰弹枪,SpawnableCategorySO displayName
+1592,MP-27,MP-27 霰弹枪,SpawnableCategorySO displayName
+1593,AA-12,AA-12 霰弹枪,SpawnableCategorySO displayName
+1594,DP-12,DP-12 霰弹枪,SpawnableCategorySO displayName
+1595,Winchester,温彻斯特霰弹枪,SpawnableCategorySO displayName
+1596,VSS Vintorez,VSS 微声狙击枪,SpawnableCategorySO displayName
+1597,Remington 700,雷明顿 700,SpawnableCategorySO displayName
+1598,Dragunov SVD,德拉贡诺夫 SVD,SpawnableCategorySO displayName
+1599,L115A3,L115A3 狙击步枪,SpawnableCategorySO displayName
+1600,VSSK,VSSK 微声狙击枪,SpawnableCategorySO displayName
+1601,Energy Cannon,能量炮,SpawnableCategorySO displayName
+1602,Saw Launcher,锯片发射器,SpawnableCategorySO displayName
+1603,Nail Crossbow,钉枪弩,SpawnableCategorySO displayName
+1604,Kitchen Knife,厨房刀,SpawnableCategorySO displayName
+1605,Combat Knife,战斗刀,SpawnableCategorySO displayName
+1606,Machete,砍刀,SpawnableCategorySO displayName
+1607,Fire Axe,消防斧,SpawnableCategorySO displayName
+1608,Bat,球棒,SpawnableCategorySO displayName
+1609,Spiked Bat,钉刺球棒,SpawnableCategorySO displayName
+1610,Pickaxe,镐,SpawnableCategorySO displayName
+1611,Crowbar,撬棍,SpawnableCategorySO displayName
+1612,Axe,斧头,SpawnableCategorySO displayName
+1613,Spear,长矛,SpawnableCategorySO displayName
+1614,Verse Fists,诗句之拳,SpawnableCategorySO displayName
+1615,Flaregun,信号枪,SpawnableCategorySO displayName
+1616,Pulse-Jumper,脉冲跳跃器,SpawnableCategorySO displayName
+1617,Flashlight,手电筒,SpawnableCategorySO displayName
+1618,Fishing Rod,鱼竿,SpawnableCategorySO displayName
+1619,Snowball,雪球,SpawnableCategorySO displayName
+1620,Brush,刷子,SpawnableCategorySO displayName
+1621,G36C,G36C 步枪,SpawnableCategorySO displayName
+1622,SV-98,SV-98 狙击步枪,SpawnableCategorySO displayName

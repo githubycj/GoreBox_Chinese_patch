@@ -1,0 +1,17 @@
+# 大体积二进制（通过 Releases 分发）
+files/
+backup/
+*.zip
+*.7z
+
+# 本地运行状态
+applied_state.json
+
+# 编辑器 / 工具临时文件
+*.miora
+.workbuddy/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db

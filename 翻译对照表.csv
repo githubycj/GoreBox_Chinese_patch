@@ -1,0 +1,2545 @@
+﻿id,源文(英文),译文(简体中文)
+u0001,"
+","
+"
+u0002,!=,!=
+u0003,"""Decreased"" Singleplayer Weapon Inventory space to just 12 slots",“减少了”单人模式武器背包空间至仅 12 格
+u0004,#FF0000,#FF0000
+u0005,(Hold) Take item,(按住) 拾取物品
+u0006,(Hold) Voice Chat,(按住) 语音聊天
+u0007,(Press) Pick Up / (Hold) Interact,(按下) 拾取 / (按住) 交互
+u0008,(Press) Spawn / (Scroll + Selected) Distance,(按下) 生成 / (滚轮 + 已选中) 距离
+u0009,(Scroll) Change Item,(滚轮) 切换物品
+u0010,*,*
+u0011,*enter server name,*输入服务器名称
+u0012,*what is this server for & what are the rules?,*这个服务器是做什么的 & 有什么规则？
+u0013,+,+
+u0014,+1 Round-In-Chamber bonus for firearms (where applicable),枪械 +1 发膛内子弹加成（如适用）
+u0015,-,-
+u0016,- No Arm Protection -,- 无手臂防护 -
+u0017,- No Leg Protection -,- 无腿部防护 -
+u0018,- No Torso Protection -,- 无躯干防护 -
+u0019,--/--/----,--/--/----
+u0020,-XX% SPEED REDUCTION FROM: ARM ARMOR,-XX% 速度降低，来源：手臂护甲
+u0021,-XX% SPEED REDUCTION FROM: HELD WEAPON,-XX% 速度降低，来源：手持武器
+u0022,-XX% SPEED REDUCTION FROM: LEG ARMOR,-XX% 速度降低，来源：腿部护甲
+u0023,-XX% SPEED REDUCTION FROM: VEST,-XX% 速度降低，来源：防弹背心
+u0024,...,...
+u0025,...chat message feed...,...聊天消息记录...
+u0026,...Validating Game...,...正在验证游戏...
+u0027,/,/
+u0028,0,0
+u0029,"0
+","0
+"
+u0030,"0 %
+","0 %
+"
+u0031,0 GB$,0 GB$
+u0032,"0,0,0","0,0,0"
+u0033,"0.000
+","0.000
+"
+u0034,0.1s,0.1s
+u0035,0.5s,0.5s
+u0036,0/16,0/16
+u0037,04:35,04:35
+u0038,0mb,0mb
+u0039,0​,0​
+u0040,1,1
+u0041,100%,100%
+u0042,100% Gravity,100% 重力
+u0043,100/100,100/100
+u0044,100/100 <sprite=1>,100/100 <sprite=1>
+u0045,100GB,100GB
+u0046,100k pixels ps,10 万像素/秒
+u0047,10s,10s
+u0048,12:00,12:00
+u0049,14:09,14:09
+u0050,16 Likes,16 个赞
+u0051,1920x1080,1920x1080
+u0052,1s,1s
+u0053,2.5s,2.5s
+u0054,25%  Volume,25%  音量
+u0055,25% Speed,25% 速度
+u0056,256 Followers,256 位关注者
+u0057,2x,2x
+u0058,3/4 round RPG Reload animation to fix a logic error,修正了 RPG 四分之三装填动画的逻辑错误
+u0059,3D Sound,3D 音效
+u0060,4 Dislikes,4 个踩
+u0061,45u,45u
+u0062,500,500
+u0063,500s,500s
+u0064,5x,5x
+u0065,60s,60s
+u0066,90,90
+u0067,<,<
+u0068,< 0 >,< 0 >
+u0069,<<<,<<<
+u0070,<=,<=
+u0071,"<b>Animations:</b>
+<color=#FF3B6F>Renarder, BART, GDev, Gubzor</color> & <color=#FF3B6F>_RussianDED_</color>","<b>动画：</b>
+<color=#FF3B6F>Renarder, BART, GDev, Gubzor</color> & <color=#FF3B6F>_RussianDED_</color>"
+u0072,"<b>Coding and Development:</b>
+<color=#00E0FF>GDev, Gubzor, Vandy, samllea1</color> & <color=#00E0FF>vabish_</color>","<b>程序与开发：</b>
+<color=#00E0FF>GDev, Gubzor, Vandy, samllea1</color> & <color=#00E0FF>vabish_</color>"
+u0073,"<b>Credits & Special Thanks</b>
+","<b>制作人员与特别鸣谢</b>
+"
+u0074,"<b>Emoji Artwork:</b>
+<color=#FFB000>XiaBit</color>","<b>Emoji 美术：</b>
+<color=#FFB000>XiaBit</color>"
+u0075,"<b>Gore Design:</b>
+<color=#D6001C>GDev, Doomerjack</color> & <color=#D6001C>Sergeant GD</color>","<b>血腥效果设计：</b>
+<color=#D6001C>GDev, Doomerjack</color> & <color=#D6001C>Sergeant GD</color>"
+u0076,"<b>Internal Beta Testers:</b>
+<color=#FFD700>Gabochto, Gift, Rinswent, RussianDED, Jazff, Bucky, TurboBTV, Vultonized, Nector, Falvin, Sergeant GD, maiminiku","<b>内部测试人员：</b>
+<color=#FFD700>Gabochto, Gift, Rinswent, RussianDED, Jazff, Bucky, TurboBTV, Vultonized, Nector, Falvin, Sergeant GD, maiminiku"
+u0077,"<b>Level and Background Design:</b>
+<color=#6AFF00>GDev, Sergerado, Doomerjack</color> & <color=#6AFF00>Bong</color>","<b>关卡与背景设计：</b>
+<color=#6AFF00>GDev, Sergerado, Doomerjack</color> & <color=#6AFF00>Bong</color>"
+u0078,"<b>Modding Support</b>
+<color=#FFDB3A>samllea1</color> & <color=#FFDB3A>vabish_</color>","<b>模组支持</b>
+<color=#FFDB3A>samllea1</color> & <color=#FFDB3A>vabish_</color>"
+u0079,"<b>Nextbot Artwork:</b>
+<color=#FF0055>Serrano</color>","<b>Nextbot 美术：</b>
+<color=#FF0055>Serrano</color>"
+u0080,"<b>Original Models:</b>
+<color=#B36BFF>GDev, Sergerado, RussianDED, Nector, Renarder, ED-91, Bong</color> & <color=#B36BFF>Sergeant GD</color>","<b>原始模型：</b>
+<color=#B36BFF>GDev, Sergerado, RussianDED, Nector, Renarder, ED-91, Bong</color> & <color=#B36BFF>Sergeant GD</color>"
+u0081,"<b>Original Soundtrack:</b>
+<color=#9B2CFF>TheForrestKnightt, Kupta, Agente Shuffle, Vandy, Gabochto</color> & <color=#9B2CFF>Nector</color>","<b>原声音乐：</b>
+<color=#9B2CFF>TheForrestKnightt, Kupta, Agente Shuffle, Vandy, Gabochto</color> & <color=#9B2CFF>Nector</color>"
+u0082,"<b>Shaders & Visual Compatibility:</b>
+<color=#00FF9C>Saniel</color>","<b>着色器与视觉兼容：</b>
+<color=#00FF9C>Saniel</color>"
+u0083,"<b>Sprite & UI Design:</b>
+<color=#FF00FF>Nector </color>& <color=#FF00FF>CodeOrange","<b>精灵图与界面设计：</b>
+<color=#FF00FF>Nector </color>& <color=#FF00FF>CodeOrange"
+u0084,"<b>TV Channels:</b>
+<color=#00B3FF>BryleXcore Gaming</color>","<b>电视频道：</b>
+<color=#00B3FF>BryleXcore Gaming</color>"
+u0085,"<b>Voice Acting:</b>
+<color=#FF6A00>GDev, Loud Mouth, Music Man</color> & <color=#FF6A00>Adam Asenko</color>","<b>配音：</b>
+<color=#FF6A00>GDev, Loud Mouth, Music Man</color> & <color=#FF6A00>Adam Asenko</color>"
+u0086,"<b>Workshop Management:</b>
+<color=#FF7D05>RedBelka</color>","<b>创意工坊管理：</b>
+<color=#FF7D05>RedBelka</color>"
+u0087,<shake>ACCEPT YOUR FATE</shake>,<shake>接受你的命运</shake>
+u0088,<shake>R U N</shake>,<shake>快 跑</shake>
+u0089,"<size=20><color=grey>Copyright © F²Games 2022 - 2026. All rights reserved.</color></size>
+","<size=20><color=grey>版权所有 © F²Games 2022 - 2026。保留所有权利。</color></size>
+"
+u0090,"<size=30>Notice</size>
+
+GoreBox 2027, a brand new game from the GoreBox Universe has released as a demo; Due to which, this game is no longer the team's focus. You are playing the last major version of this game. 
+This means that it will no longer receive content updates and instead only receive sporadic bug patches. 
+
+You can learn more about GoreBox 2027 in our Discord server.
+","<size=30>通知</size>
+
+GoreBox 宇宙的全新作品《GoreBox 2027》已发布试玩版；因此，本游戏不再是团队的工作重心。你正在游玩的是本游戏的最后一个大型版本。
+这意味着本游戏将不再推出内容更新，只会偶尔发布错误修复补丁。
+
+你可以在我们的 Discord 服务器中了解更多关于 GoreBox 2027 的信息。
+"
+u0091,<sprite=0>0   |    <sprite=1>0   |    <sprite=2>0   |    <sprite=3>0   |    <sprite=4>0   |    <sprite=5>0   |    <sprite=6>0,<sprite=0>0   |    <sprite=1>0   |    <sprite=2>0   |    <sprite=3>0   |    <sprite=4>0   |    <sprite=5>0   |    <sprite=6>0
+u0092,==,==
+u0093,>,>
+u0094,>=,>=
+u0095,>>>,>>>
+u0096,?,?
+u0097,?? Deaths,?? 次死亡
+u0098,?? Dolls Killed,?? 个玩偶击杀
+u0099,?? Minutes Played,?? 分钟游玩
+u0100,?? Players Killed,?? 名玩家击杀
+u0101,??/?? Achievements unlocked,??/?? 项成就已解锁
+u0102,[Enter: ON]  [Exit: ON],[进入: 开]  [退出: 开]
+u0103,A,A
+u0104,"a bug that caused Size 2 fish to be uncat- wait, wrong game",曾导致 2 号大小的鱼无法…等等，串游戏了
+u0105,a bunch more naming screen easter eggs,命名界面新增了更多彩蛋
+u0106,"A bunch of internal names of guns renamed in V16 (for example, G36E was still called G36C)",V16 中重命名了一批枪械的内部名称（例如 G36E 之前仍叫 G36C）
+u0107,"A bunch of new weapons: Combat Knife, Saw Launcher, Flaregun, Thumper, Model 11, Nail Crossbow, Handmade Handgun, Handmade SMG",新增大量新武器：战斗刀、锯片发射器、信号枪、Thumper、Model 11、钉枪弩、自制手枪、自制冲锋枪
+u0108,AA-12,AA-12
+u0109,aaaaa,aaaaa
+u0110,aaaaaa,aaaaaa
+u0111,aaaaaaa,aaaaaaa
+u0112,Ability to change GoreDoll voicelines to classic ones (following the aforementioned addition),可将 GoreDoll 语音切换为经典语音（继上述新增内容之后）
+u0113,Ability to change Kick + Jump action from Dropkick to a Regular Kick,可将踢 + 跳动作从飞踢改为普通踢
+u0114,Ability to Clear Dropped Weapons & Player Inventory,可清除掉落的武器与玩家背包
+u0115,Ability to collapse sub-categories in the Spawn Menu,可在生成菜单中折叠子分类
+u0116,Ability to favorite Spawnables in the Spawn Menu,可在生成菜单中收藏可生成物品
+u0117,Ability to hold weapon drop button to launch the weapon with greater force,可按住丢武器按钮，以更大力度将武器掷出
+u0118,"Ability to load Player outfits onto GoreDolls via Poser mode (this also replaces ""Spawn as Player Replica"" toggle)",可在摆姿模式中将玩家套装加载到 GoreDoll 上（这也取代了“以玩家复制体生成”开关）
+u0119,Ability to search for Spawnables in the Spawn Menu,可在生成菜单中搜索可生成物品
+u0120,Abs,腹肌
+u0121,Accept (Y),接受 (Y)
+u0122,Accesories,配饰
+u0123,"Access Multiplayer Mode
+
+
+To support our server costs on mobile, please watch a brief ad before enjoying multiplayer. Thank you for understanding!","进入多人模式
+
+
+为了在移动端维持服务器费用，请在进入多人模式前观看一段简短广告。感谢理解！"
+u0124,Acid Sky,酸雨天空
+u0125,Action Cam,动作镜头
+u0126,Activity Log,活动日志
+u0127,Add-On editor,附加内容编辑器
+u0128,Added,新增
+u0129,Added ability to select more than one object at a time,新增同时选中多个对象的功能
+u0130,Added configurations for mods (with help from Sam),新增模组配置功能（感谢 Sam 协助）
+u0131,Added full prefab support (creation and editing),新增完整的预制体支持（创建与编辑）
+u0132,Added full support for asset bundles,新增对资源包的完整支持
+u0133,Added Keyboard Shortcuts for certain actions (list available in MapCG),为部分操作新增键盘快捷键（列表见 MapCG）
+u0134,"Added local web (communication with the local computer, securely)",新增本地网络功能（与本地计算机安全通信）
+u0135,Added Metatable generation support for UnknownTypes,新增为 UnknownType 生成元表的支持
+u0136,Added OOP manager,新增面向对象管理器
+u0137,Added support for custom Components,新增对自定义组件的支持
+u0138,Added support for DontDestroyOnLoad,新增对 DontDestroyOnLoad 的支持
+u0139,Addon,附加内容
+u0140,Addon  name,附加内容名称
+u0141,Addons,附加内容
+u0142,Adjusted viewmodel positions & equip animations of a few weapons,调整了若干武器的第一人称模型位置与装备动画
+u0143,Adrenaline,肾上腺素
+u0144,Advanced - <color=red> These settings can have major effect on game's performance,高级 - <color=red> 这些设置可能会显著影响游戏性能
+u0145,advanced global illumination,高级全局光照
+u0146,Adventure,冒险
+u0147,Affirmative,收到
+u0148,Afterglow,余晖
+u0149,Aggressive,激进
+u0150,Agree,同意
+u0151,Agressive,好斗
+u0152,AI,AI
+u0153,AI Settings,AI 设置
+u0154,Aim,瞄准
+u0155,Air,空中
+u0156,Air Vehicle Tilt,空中载具倾斜
+u0157,AirTilt,空中倾斜
+u0158,Aisle 1,货架通道 1
+u0159,Aisle 2,货架通道 2
+u0160,Aisle 3,货架通道 3
+u0161,Aisle 4,货架通道 4
+u0162,Aisle 5,货架通道 5
+u0163,Aisle 6,货架通道 6
+u0164,Aisle 7,货架通道 7
+u0165,Aisle 8,货架通道 8
+u0166,Aisle 9,货架通道 9
+u0167,AK-47,AK-47
+u0168,Alarm Pole,警报杆
+u0169,Alcohol Bottle,酒精瓶
+u0170,Alive,存活
+u0171,All Logs,全部日志
+u0172,Allow Changes by Vice Host,允许副房主修改
+u0173,Allow Permissions,允许权限
+u0174,Allow Players to grab Map,允许玩家抓取地图
+u0175,Allow Save Loading,允许加载存档
+u0176,Allow Vice Host,允许副房主
+u0177,Allows for the player to move while Freecam is enabled,允许玩家在自由视角启用时移动
+u0178,Ally Ammount (0 Default),盟友数量（默认 0）
+u0179,Ally Strength,盟友强度
+u0180,Alright,好吧
+u0181,Always Playing,持续播放
+u0182,Amber,琥珀
+u0183,Ambience,环境氛围
+u0184,ambient occlusion,环境光遮蔽
+u0185,Ambulance,救护车
+u0186,An amazing map where basically you do cool shit and its fun.,一张超棒的地图，基本上就是做点酷炫的事，玩得开心。
+u0187,Angry,愤怒
+u0188,Animated Blood,动态血液
+u0189,Animations,动画
+u0190,Announcements,公告
+u0191,Annoying weapon slide bug with it being stuck in firing position permanently when an empty gun was re-equipped / picked up,修复了空枪重新装备/拾取后武器卡在射击姿势的烦人滑片 bug
+u0192,anti-aliasing,抗锯齿
+u0193,Anticheat;,反作弊；
+u0194,Antidote,解毒剂
+u0195,Any Map,任意地图
+u0196,Any sort of leftover online systems from the game which should help fix some issues regarding things like UserID not found,清理了游戏中残留的各类在线系统，有助于修复诸如找不到 UserID 等问题
+u0197,Apocalypse,天启
+u0198,Append Save,追加存档
+u0199,Apple,苹果
+u0200,Apply,应用
+u0201,Apply Color: ,应用颜色： 
+u0202,AR-15,AR-15
+u0203,Arcade Claw,抓娃娃机
+u0204,Arcade Dance,跳舞机
+u0205,Arcade Hoops,篮球机
+u0206,Arcade Machine,街机
+u0207,Are You Sure you want to quit?,确定要退出吗？
+u0208,Are you sure you want to reload the level?,确定要重新加载关卡吗？
+u0209,Are you sure you want to return to the menu?,确定要返回主菜单吗？
+u0210,Argue,争吵
+u0211,Arm Armor,手臂护甲
+u0212,Armchair,扶手椅
+u0213,Armor,护甲
+u0214,Armored Collar,装甲护颈
+u0215,ArmorHP,护甲值
+u0216,Ashtray,烟灰缸
+u0217,asssss,asssss
+u0218,ATM,ATM
+u0219,Attachment support inconsistencies/issues on weapons,武器配件支持不一致/异常问题
+u0220,Attack,攻击
+u0221,Attacks,攻击
+u0222,Audio,音频
+u0223,Audio Settings,音频设置
+u0224,AUG,AUG
+u0225,Author,作者
+u0226,Author : Message,作者 : 消息
+u0227,Auto Crouch-Jump,自动蹲跳
+u0228,Auto Sprint,自动冲刺
+u0229,Auto Sprint toggle in Controls (PC Only),在控制设置中新增自动冲刺开关（仅 PC）
+u0230,Avocado,牛油果
+u0231,AWFULLY RATED,评价极差
+u0232,Awning 1,遮阳篷 1
+u0233,Awning 2,遮阳篷 2
+u0234,Awning Small,小遮阳篷
+u0235,Axe,斧头
+u0236,B,B
+u0237,Back,返回
+u0238,BackAtU,BackAtU
+u0239,Bacon,培根
+u0240,BADLY RATED,评价很差
+u0241,Bag of Herbs,草药袋
+u0242,Balcony Railing,阳台栏杆
+u0243,Bald,光头
+u0244,Balding,秃顶
+u0245,Balloon,气球
+u0246,Ban,封禁
+u0247,Ban AI GoreDolls,禁止 AI GoreDoll
+u0248,Ban Big Explosives,禁止大型爆炸物
+u0249,Ban Entities,禁止实体
+u0250,Ban Explosive Weapons,禁止爆炸类武器
+u0251,Ban Explosives,禁止爆炸物
+u0252,Ban Food,禁止食物
+u0253,Ban GoreDolls,禁止 GoreDoll
+u0254,Ban Hats and Armor,禁止帽子与护甲
+u0255,Ban Heavy Weapons,禁止重型武器
+u0256,Ban Light Weapons,禁止轻型武器
+u0257,Ban List,封禁列表
+u0258,Ban Medicine,禁止药品
+u0259,Ban Melee Weapons,禁止近战武器
+u0260,Ban Nextbots,禁止 Nextbot
+u0261,Ban Props,禁止道具
+u0262,Ban Reality Crusher,禁止现实粉碎器
+u0263,Ban Vehicles,禁止载具
+u0264,Banana,香蕉
+u0265,Bandage,绷带
+u0266,Bandana,头巾
+u0267,Bandana Top,头巾上衣
+u0268,Banners,横幅
+u0269,Banners & Signs,横幅与标牌
+u0270,Bar,吧台
+u0271,Bar 2,吧台 2
+u0272,Bar 3,吧台 3
+u0273,Bar Bench 1,吧台长凳 1
+u0274,Bar Bench 2,吧台长凳 2
+u0275,Bar Bench Corner,吧台转角长凳
+u0276,Bar Shelf,吧台置物架
+u0277,Barber Backwash Chair,理发店洗头椅
+u0278,Barber Chair,理发椅
+u0279,Barber Mirror,理发镜
+u0280,Barrel,桶
+u0281,Barrel Pile 1,桶堆 1
+u0282,Barrel Pile 2,桶堆 2
+u0283,Barrel Pile Scatter 1,散落桶堆 1
+u0284,Barrel Pile Scatter 2,散落桶堆 2
+u0285,Barrel Stack,桶堆叠
+u0286,Barrett M82,Barrett M82
+u0287,Barrier,路障
+u0288,Barrier Booth,收费亭路障
+u0289,Barrier Damaged,破损路障
+u0290,Barrier Heavy,重型路障
+u0291,Barrier Slim,细长路障
+u0292,Bartend,调酒
+u0293,Base Wall,基础墙
+u0294,Base Wall Broken,破损基础墙
+u0295,Base Wall Destroyed,摧毁的基础墙
+u0296,Base Wall Post,基础墙立柱
+u0297,Basecap,鸭舌帽
+u0298,Basic,基础
+u0299,Bat,球棒
+u0300,Beanie,毛线帽
+u0301,Beards,胡须
+u0302,Bed Cell,单人床铺
+u0303,Bed Frame,床架
+u0304,Beer,啤酒
+u0305,Beginner,初学者
+u0306,Bench,长椅
+u0307,Bench 1,长椅 1
+u0308,Bench 2,长椅 2
+u0309,Bench 3,长椅 3
+u0310,Bench 4,长椅 4
+u0311,Bench Concrete 1,混凝土长椅 1
+u0312,Bench Concrete 2,混凝土长椅 2
+u0313,Bench Concrete 3,混凝土长椅 3
+u0314,Bench Modern,现代长椅
+u0315,Bench Press,卧推架
+u0316,Beret,贝雷帽
+u0317,Beretta,Beretta
+u0318,Beretta 93R,Beretta 93R
+u0319,Beretta FS 92,Beretta FS 92
+u0320,Big Crate,大板条箱
+u0321,Big Servers - extra chaotic experience - 32 players max,大型服务器 - 更混乱的体验 - 最多 32 名玩家
+u0322,Bin,垃圾桶
+u0323,Bin 2,垃圾桶 2
+u0324,"BitField
+","位域
+"
+u0325,Bleeding,流血
+u0326,Blender,搅拌机
+u0327,Block,方块
+u0328,Blood,血液
+u0329,Blood & Violence,血液与暴力
+u0330,Blood Fog,血雾
+u0331,Blood textures ever-so-slightly,血液纹理微调
+u0332,"Blood, Gore, and Violence",血液、血腥与暴力
+u0333,Bloodlust,嗜血
+u0334,bloom,泛光
+u0335,bloom intensity - 25%,泛光强度 - 25%
+u0336,Blue Sugar,蓝糖
+u0337,Blueprint,蓝图
+u0338,Blurred Plasma Field,模糊等离子场
+u0339,Body,身体
+u0340,body inspector,身体检查器
+u0341,Bollard,防撞柱
+u0342,Booth Seat 1,卡座座椅 1
+u0343,Booth Seat 2,卡座座椅 2
+u0344,Booth Wall Seat,卡座靠墙座椅
+u0345,Booth Wall Seat Double,卡座靠墙双人座椅
+u0346,Boots,靴子
+u0347,Borderless,无边框
+u0348,Boulder,巨石
+u0349,Bouncy Ball,弹力球
+u0350,Box Stack,箱子堆
+u0351,Box Stack 1,箱子堆 1
+u0352,Box Stack 2,箱子堆 2
+u0353,Box Stack 3,箱子堆 3
+u0354,Box Stack 4,箱子堆 4
+u0355,Boxing Bag,拳击沙袋
+u0356,Boxing Glove,拳击手套
+u0357,Brake,刹车
+u0358,"Brand new voicelines for GoreDolls, replacing previous voice actor Snonk",为 GoreDoll 推出全新语音，取代此前配音演员 Snonk
+u0359,Brave Doll,勇敢玩偶
+u0360,Breacher,破门者
+u0361,Brick Stack 1,砖块堆 1
+u0362,Brick Stack 2,砖块堆 2
+u0363,Brick Stack 3,砖块堆 3
+u0364,Briefcase,公文包
+u0365,Briefcase 2,公文包 2
+u0366,Bring it on. Nothing can stop me!,放马过来。没有什么能阻止我！
+u0367,Brush,刷子
+u0368,Bucket,水桶
+u0369,Buff,增益
+u0370,Building,建筑
+u0371,Buildings,建筑群
+u0372,Bullet Tracers,子弹曳光
+u0373,Bullet Tracers setting,子弹曳光设置
+u0374,Buoy,浮标
+u0375,Burger,汉堡
+u0376,Burger Box,盒装汉堡
+u0377,Burger Wrapped,包装汉堡
+u0378,Bus Stop,公交车站
+u0379,Bushy Tree 1,茂密树 1
+u0380,Bushy Tree 2,茂密树 2
+u0381,Button,按钮
+u0382,"Button
+","按钮
+"
+u0383,Cabinets,橱柜
+u0384,Cafe Machine,咖啡机
+u0385,Cafe Parasol 1,咖啡遮阳伞 1
+u0386,Cafe Parasol 2,咖啡遮阳伞 2
+u0387,Cafe Parasol 3,咖啡遮阳伞 3
+u0388,Cafe Sign,咖啡馆招牌
+u0389,Caiden,凯登
+u0390,Cake,蛋糕
+u0391,Calculator,计算器
+u0392,Call Bell,服务铃
+u0393,Call function,调用函数
+u0394,Camera Field of View,镜头视野
+u0395,Camera Icon,摄像机图标
+u0396,Camera position,摄像机位置
+u0397,Can Drop Weapons,允许丢弃武器
+u0398,Cancel,取消
+u0399,Cancel and Exit,取消并退出
+u0400,Canvas,画布
+u0401,Canvas map having improper NavMesh,Canvas 地图的导航网格不正确
+u0402,Car Radio,车载收音机
+u0403,Cardboard Box,纸板箱
+u0404,Cardboard Box 2,纸板箱 2
+u0405,Cardboard Box 3,纸板箱 3
+u0406,Cardboard Box Slim,细长纸板箱
+u0407,Cardboard Box Small,小纸板箱
+u0408,Carpet,地毯
+u0409,Cart Metal,金属推车
+u0410,Cart Stall,摊位推车
+u0411,Cart Tray,托盘推车
+u0412,Cash,现金
+u0413,Cash Register,收银机
+u0414,Cash Register 2,收银机 2
+u0415,Cave 1,洞穴 1
+u0416,Cave 2,洞穴 2
+u0417,Ceiling Bar 1,天花板横梁 1
+u0418,Ceiling Bar 2,天花板横梁 2
+u0419,Ceiling Bar 3,天花板横梁 3
+u0420,Ceiling Bar 4,天花板横梁 4
+u0421,Ceiling Bar 5,天花板横梁 5
+u0422,Ceiling Bar 6,天花板横梁 6
+u0423,Cellphone,手机
+u0424,Cellphone Old,老式手机
+u0425,Certain clearly outdated UIs (prominently controls UI),部分明显过时的界面（尤其是控制界面）
+u0426,Certain doors not working on Desert Bridge,沙漠大桥上的部分门无法使用
+u0427,Certificate,证书
+u0428,Chair,椅子
+u0429,Chair Luxury,豪华椅
+u0430,Chair Office,办公椅
+u0431,Chair Office 2,办公椅 2
+u0432,Chair Office 3,办公椅 3
+u0433,Chair Old,旧椅子
+u0434,Chair Wooden,木椅
+u0435,Change Display Name,更改显示名称
+u0436,Change Perspective,切换视角
+u0437,"Changed ""Weapon Switch"" button on mobile to instead toggle the Underbarrel Weapon (single tap) and bring up the Weapon Wheel (hold)",将移动端的“切换武器”按钮改为：单击切换下挂武器，长按呼出武器轮盘
+u0438,Changed / Updated,变更 / 更新
+u0439,Chaos Helmet,混沌头盔
+u0440,Chaos Quest,混沌任务
+u0441,Character Customization,角色自定义
+u0442,Characteristics,特征
+u0443,Chat,聊天
+u0444,Chat / Voice Chat Spam,聊天 / 语音刷屏
+u0445,Chat Filter & Muted VC,聊天过滤与静音语音
+u0446,Chat Logs,聊天记录
+u0447,Checkout Shelf 1,收银台货架 1
+u0448,Checkout Shelf 2,收银台货架 2
+u0449,Checkout Shelf 3,收银台货架 3
+u0450,Checkout Shelf 4,收银台货架 4
+u0451,Checkout Shelf 5,收银台货架 5
+u0452,Checkout Shelf 6,收银台货架 6
+u0453,Checkout Shelf 7,收银台货架 7
+u0454,Cheer,欢呼
+u0455,Chef's Hat,厨师帽
+u0456,Chemical,化学品
+u0457,Chest,胸部
+u0458,Chicken,鸡
+u0459,Chicken Breast,鸡胸肉
+u0460,Chicken Cooked,熟鸡
+u0461,Chicken Coop,鸡舍
+u0462,Chicken Dance,小鸡舞
+u0463,Chicken_Wing,鸡翅
+u0464,Chimney,烟囱
+u0465,Chin,下巴
+u0466,Choose a player to report.,选择要举报的玩家。
+u0467,Choose server hosting region,选择服务器托管区域
+u0468,Chopping Board,砧板
+u0469,Chopping Board 2,砧板 2
+u0470,Christmas Hat,圣诞帽
+u0471,Cicken Leg,鸡腿
+u0472,Cigarettes,香烟
+u0473,Cinderblock Wall,煤渣砖墙
+u0474,Citizen Doll,市民玩偶
+u0475,City Outskirts,城郊
+u0476,Clapping,鼓掌
+u0477,Classic,经典
+u0478,Classic Car,老爷车
+u0479,Clean-Up,清理
+u0480,Clear & Repair All,全部清除并修复
+u0481,Clear All,全部清除
+u0482,Clear Blood,清除血迹
+u0483,Clear Color,清除颜色
+u0484,Clear Dolls,清除玩偶
+u0485,Clear Dropped Weapons,清除掉落的武器
+u0486,Clear Inventory,清空背包
+u0487,Clear Logs,清除日志
+u0488,Clear My Dolls,清除我的玩偶
+u0489,Clear Wanted,清除通缉
+u0490,Click to confirm...,点击确认...
+u0491,Clipboard,剪贴板
+u0492,Clock,时钟
+u0493,Clock Big,大时钟
+u0494,close,关闭
+u0495,Close,关闭
+u0496,Close Editor,关闭编辑器
+u0497,"Close Saves
+","关闭存档
+"
+u0498,Close Server On Disconnect,断开连接时关闭服务器
+u0499,Clothes Present,服装展示
+u0500,Clothing,服装
+u0501,Cloudy,多云
+u0502,Coffee Cup,咖啡杯
+u0503,Coffee Cup 2,咖啡杯 2
+u0504,Coffee Jug,咖啡壶
+u0505,Coffee Tray,咖啡托盘
+u0506,Cold Blooded Murder,冷血谋杀
+u0507,Cold Night,寒夜
+u0508,Cold Sunrise,寒冷日出
+u0509,Collider issues on maps,地图碰撞体问题
+u0510,Collisions,碰撞
+u0511,"Color
+","颜色
+"
+u0512,color grading,色彩分级
+u0513,Color Picker,颜色选择器
+u0514,Color Presets,颜色预设
+u0515,colorable hats being white on GoreDolls,GoreDoll 上可染色帽子显示为白色
+u0516,Combat Knife,战斗刀
+u0517,Comments,评论
+u0518,Community,社区
+u0519,community name,社区名称
+u0520,Completely rewrote GoreDoll skin randomization & gore code,完全重写了 GoreDoll 皮肤随机化与血腥代码
+u0521,Completely wrapped the Physics module for Lua,为 Lua 完整封装了物理模块
+u0522,Compressor,压缩机
+u0523,Computer,电脑
+u0524,Computer Black,黑色电脑
+u0525,Computer Keyboard,电脑键盘
+u0526,Computer Keyboard 2,电脑键盘 2
+u0527,Computer Modern,现代电脑
+u0528,Computer Mouse,电脑鼠标
+u0529,Concrete,混凝土
+u0530,Concrete Mixer,混凝土搅拌机
+u0531,Concrete Pillar,混凝土柱
+u0532,Concrete Pillar Big,大混凝土柱
+u0533,Concrete Pillar Small,小混凝土柱
+u0534,Concrete Plate,混凝土板
+u0535,Concrete Plate Big,大混凝土板
+u0536,Concrete Plate Wide,宽混凝土板
+u0537,Concrete Wall,混凝土墙
+u0538,Condition,条件
+u0539,Config,配置
+u0540,Config Mission,配置任务
+u0541,Confirm,确认
+u0542,Confirm & Return,确认并返回
+u0543,connecting to multiplayer,正在连接多人游戏
+u0544,Console,控制台
+u0545,Conspiracy,阴谋
+u0546,Conspiracy Map; This change renders most of old saves of the map unusable.,阴谋地图；此改动会导致该地图的大多数旧存档无法使用。
+u0547,Construction Blocks,建筑积木
+u0548,Container 1,集装箱 1
+u0549,Container 1 Small,小型集装箱 1
+u0550,Container 2,集装箱 2
+u0551,Container Stack 1,集装箱堆 1
+u0552,Container Stack 2,集装箱堆 2
+u0553,Container Stack 3,集装箱堆 3
+u0554,Container Stack 4,集装箱堆 4
+u0555,Container Stack 5,集装箱堆 5
+u0556,Container Stack 6,集装箱堆 6
+u0557,Container Stack 7,集装箱堆 7
+u0558,Container Stack 8,集装箱堆 8
+u0559,Content,内容
+u0560,Continue with reduced violence,以降低暴力程度继续
+u0561,Contrast,对比度
+u0562,Controls,控制
+u0563,"CONTROLS
+
+
+run - shift
+crouch - control
+slow motion - t
+
+Spawn menu - Q
+Interact - Hold E
+Spawn w Toolgun - middle mouse button
+Change Vehicle perspective - V
+Drop item - X
+Reload - R
+NoClip - V
+Delete (Toolgun) - Right mouse button
+Rotate (Toolgun) - hold r and move the mouse
+
+Switch weapon - mouse wheel
+
+Helicopter - WASD and Arrow keys for sway","操作说明
+
+
+奔跑 - shift
+蹲下 - control
+慢动作 - t
+
+生成菜单 - Q
+交互 - 按住 E
+用工具枪生成 - 鼠标中键
+切换载具视角 - V
+丢弃物品 - X
+装填 - R
+穿墙模式 - V
+删除（工具枪）- 鼠标右键
+旋转（工具枪）- 按住 r 并移动鼠标
+
+切换武器 - 滚轮
+
+直升机 - WASD 与方向键控制摆动"
+u0564,Cookie,曲奇
+u0565,Copy Info,复制信息
+u0566,Corrupt Breacher,腐化破门者
+u0567,Corrupt Forces,腐化部队
+u0568,Corrupt Mod,腐化模组
+u0569,Corrupt Officer,腐化警官
+u0570,Corrupt Project,腐化项目
+u0571,Couch,沙发
+u0572,Couch Black,黑色沙发
+u0573,Couch Blue,蓝色沙发
+u0574,Couch Luxus,奢华沙发
+u0575,Counter,柜台
+u0576,Counter 2,柜台 2
+u0577,Coward Doll,胆小鬼玩偶
+u0578,Cowboy Hat,牛仔帽
+u0579,Crafting,合成
+u0580,Crafting System,合成系统
+u0581,Crafting Table,合成台
+u0582,Crafting table(work in progress),合成台（制作中）
+u0583,Crate,板条箱
+u0584,Crate 2,板条箱 2
+u0585,Crate Pile 1,板条箱堆 1
+u0586,Crate Pile 2,板条箱堆 2
+u0587,Craze Powder,狂热粉末
+u0588,Create,创建
+u0589,Create Community,创建社区
+u0590,Create function,创建函数
+u0591,Create Server,创建服务器
+u0592,Creator Mode,创作者模式
+u0593,Credits,制作人员
+u0594,Crickets At Night,夜间蟋蟀
+u0595,Crime,犯罪
+u0596,Croissant,牛角包
+u0597,Cross Trainer,椭圆机
+u0598,Crouch,蹲下
+u0599,Crowbar,撬棍
+u0600,Crown,皇冠
+u0601,Crypt Horder,墓穴囤积者
+u0602,Cube,立方体
+u0603,Cupcake,纸杯蛋糕
+u0604,Curb Straight 1,直路缘石 1
+u0605,Curb Straight 2,直路缘石 2
+u0606,CurPage,当前页
+u0607,Cursor being hidden & locked when exiting playmode in MMCG,在 MMCG 中退出播放模式时光标被隐藏并锁定
+u0608,Custom Color,自定义颜色
+u0609,Custom Map,自定义地图
+u0610,Cyan Misty,青色薄雾
+u0611,Damage,伤害
+u0612,Dark,暗色
+u0613,Darkness,黑暗
+u0614,Date,日期
+u0615,Day / Night Cycle,昼夜循环
+u0616,Day / Night cycle (resource-intensive),昼夜循环（资源消耗大）
+u0617,Deagle,Deagle
+u0618,Deal With It,接受现实吧
+u0619,Death from paralysis now has its own exclusive death messages,瘫痪致死现在拥有专属死亡消息
+u0620,Death Logs,死亡记录
+u0621,Debug text,调试文本
+u0622,Decline (N),拒绝 (N)
+u0623,Decoration,装饰
+u0624,Decorative,装饰品
+u0625,Deep Fryer,油炸锅
+u0626,Default,默认
+u0627,Default Option,默认选项
+u0628,Delete,删除
+u0629,Delete Mod?,删除模组？
+u0630,Delete Object,删除对象
+u0631,Delete project?,删除项目？
+u0632,Deli Fridge 1,熟食冷柜 1
+u0633,Deli Fridge 2,熟食冷柜 2
+u0634,Deli Fridge 3,熟食冷柜 3
+u0635,Deli Fridge 4,熟食冷柜 4
+u0636,Delux,豪华
+u0637,Description,描述
+u0638,Deselect,取消选择
+u0639,Desert,沙漠
+u0640,Desert Bridge,沙漠大桥
+u0641,Desk,书桌
+u0642,Desk Hollow,中空书桌
+u0643,Desk Hollow Corner,中空转角书桌
+u0644,Desk Lamp,台灯
+u0645,Desk Lamp 2,台灯 2
+u0646,Desk Rounded,圆角书桌
+u0647,Desk Toy,桌面玩具
+u0648,Despawn Distance - 35,消失距离 - 35
+u0649,Destroy,销毁
+u0650,Destructable Crates,可破坏板条箱
+u0651,Detailed view,详细视图
+u0652,Deutsch,Deutsch
+u0653,Developer Console,开发者控制台
+u0654,Devil Horns,恶魔角
+u0655,Dirt,泥土
+u0656,Disable,禁用
+u0657,Disable AI,禁用 AI
+u0658,Disable Fists,禁用拳头
+u0659,Disable Kicking,禁用踢击
+u0660,Discord,Discord
+u0661,Discord Link (Optional),Discord 链接（可选）
+u0662,Discs,光盘
+u0663,Display,显示
+u0664,Display Mode,显示模式
+u0665,Display Name : Unavailable,显示名称：不可用
+u0666,"Display settings for PC (Display Mode, Resolution, Vsync toggle)",PC 显示设置（显示模式、分辨率、垂直同步开关）
+u0667,Distance,距离
+u0668,Divine GoreDoll,神圣 GoreDoll
+u0669,"Divine mode, No Reload cheat, Work-out stats, etc. still being enabled after entering Observer Boss",进入观察者 Boss 后，神圣模式、无装填作弊、锻炼属性等仍保持启用
+u0670,Divine Voicelines,神圣语音
+u0671,"Divines, Prisoner, Special Forces & Breacher NPCs visually",神圣者、囚犯、特种部队与破门者 NPC 外观
+u0672,Dizzyness,眩晕
+u0673,DJ Booth,DJ 台
+u0674,DJ Booth - Properties,DJ 台 - 属性
+u0675,DJ Booth - Song Selector,DJ 台 - 选歌
+u0676,"DJ Booth is playing SongName
+[ 0:00 / 1:00 ]","DJ 台正在播放 SongName
+[ 0:00 / 1:00 ]"
+u0677,"Doesn't regenerate after respawning.
+You have to buy it again at the shop","重生后不会自动补充。
+你需要在商店重新购买"
+u0678,Dojo Valh,Dojo Valh
+u0679,Doll:,玩偶：
+u0680,Doorway,门口
+u0681,"Down
+","向下
+"
+u0682,Download Manager,下载管理器
+u0683,Downloads,下载
+u0684,DP-12,DP-12
+u0685,Dragunov SVD,Dragunov SVD
+u0686,Drawers,抽屉
+u0687,Drinks Machine,饮料机
+u0688,Drive Thru Menu 1,得来速菜单 1
+u0689,Drive Thru Menu 2,得来速菜单 2
+u0690,Drive-by,飞车射击
+u0691,Drop,丢弃
+u0692,Drop All,全部丢弃
+u0693,Drop all inventory on player die,玩家死亡时丢弃所有背包物品
+u0694,Drop GB$,丢弃 GB$
+u0695,Drop Item,丢弃物品
+u0696,Dropkick,飞踢
+u0697,Dropped empty weapons now have their slide pulled back (where applicable),丢弃的空武器现在会将枪栓拉回（如适用）
+u0698,Drums Kit,架子鼓
+u0699,Duels,决斗
+u0700,Dumbbell,哑铃
+u0701,Dumbbell 2,哑铃 2
+u0702,Dumbbell Rack,哑铃架
+u0703,Duplicate,复制
+u0704,Dust,尘土
+u0705,Dusty Day,沙尘天
+u0706,DXT - 1,DXT - 1
+u0707,"Dynamic Animations for GoreDolls (Falling, Tumbling, Burning, Drowning / Choking, Idle)",GoreDoll 动态动画（坠落、翻滚、燃烧、溺水/窒息、待机）
+u0708,Dynamic Environment & Time,动态环境与时间
+u0709,early testing & unstable,早期测试且不稳定
+u0710,Egg,鸡蛋
+u0711,Elec Delay 0.1,电流延迟 0.1
+u0712,Elec Delay 0.5,电流延迟 0.5
+u0713,Elec Delay 10,电流延迟 10
+u0714,Elec Delay 2.5,电流延迟 2.5
+u0715,Elec Delay 60,电流延迟 60
+u0716,Elec Splitter,电流分流器
+u0717,Electronics Shelf 1,电子产品货架 1
+u0718,Electronics Shelf 2,电子产品货架 2
+u0719,Else,否则
+u0720,Email,电子邮箱
+u0721,Emotes & Animations,表情与动画
+u0722,Enable,启用
+u0723,Enable AI,启用 AI
+u0724,END - 1,END - 1
+u0725,End Drive-by,结束飞车射击
+u0726,End For,结束循环
+u0727,End If,结束如果
+u0728,Endotoxins 1,内毒素 1
+u0729,Enemies (1 Default),敌人（默认 1）
+u0730,Enemy Strength,敌人强度
+u0731,Energetic Day,活力白天
+u0732,Energy Cannon,能量炮
+u0733,Energy Drink,能量饮料
+u0734,English,English
+u0735,Enlargen,放大
+u0736,"enter a discord link here for server content downloads, feedback, or similar.
+only use the last letters of your invite. (e.g. <u>https://discord.gg/<b><color=red>y8bAzveW9s</color></b></u>)","在此输入 Discord 链接，用于服务器内容下载、反馈等。
+只需填写邀请码的最后几位。（例如 <u>https://discord.gg/<b><color=red>y8bAzveW9s</color></b></u>）"
+u0737,enter a name,输入名称
+u0738,enter a password which is required to join this server. leave empty to allow anyone to join.,输入加入此服务器所需的密码。留空则允许任何人加入。
+u0739,Enter A value,输入 A 值
+u0740,Enter Account ID,输入账号 ID
+u0741,Enter B value,输入 B 值
+u0742,enter cash to spawn,输入要生成的现金
+u0743,Enter Code...,输入代码...
+u0744,Enter comment,输入评论
+u0745,Enter Community Name,输入社区名称
+u0746,Enter current var name,输入当前变量名
+u0747,Enter Email Address...,输入电子邮箱地址...
+u0748,enter fog end (Default = 400),输入雾结束距离（默认 = 400）
+u0749,enter fog start (Default = 50),输入雾起始距离（默认 = 50）
+u0750,Enter func name,输入函数名
+u0751,Enter in value,输入数值
+u0752,Enter Map,输入地图
+u0753,enter map description...,输入地图描述...
+u0754,enter map name...,输入地图名称...
+u0755,Enter max value,输入最大值
+u0756,Enter min value,输入最小值
+u0757,enter mod description...,输入模组描述...
+u0758,enter mod name...,输入模组名称...
+u0759,Enter name,输入名称
+u0760,Enter New Display Name,输入新的显示名称
+u0761,Enter object name,输入对象名称
+u0762,Enter out var,输入输出变量
+u0763,"Enter out var
+","输入输出变量
+"
+u0764,Enter outfit name,输入套装名称
+u0765,Enter path,输入路径
+u0766,Enter Photon PUN App ID,输入 Photon PUN App ID
+u0767,enter save name,输入存档名称
+u0768,Enter spawnable...,输入可生成物品...
+u0769,Enter step value,输入步长
+u0770,enter target amount,输入目标数量
+u0771,Enter text,输入文本
+u0772,enter the server description,输入服务器描述
+u0773,enter title,输入标题
+u0774,Enter Username...,输入用户名...
+u0775,Enter value,输入数值
+u0776,Enter value...,输入数值...
+u0777,Enter var name,输入变量名
+u0778,"Enter X var
+","输入 X 变量
+"
+u0779,"Enter Y var
+","输入 Y 变量
+"
+u0780,"Enter your email into the first field and press ""Send Code"". Then enter the code sent to your email address into the second field and press ""Submit Code"".",在第一个输入框填入你的电子邮箱并点击“发送验证码”。然后将发送到邮箱的验证码填入第二个输入框并点击“提交验证码”。
+u0781,"Enter Z var
+","输入 Z 变量
+"
+u0782,Entities,实体
+u0783,Entities - Clothing,实体 - 服装
+u0784,Entities - Explosive,实体 - 爆炸物
+u0785,Entities - Main,实体 - 主要
+u0786,Entities - Wiring,实体 - 电路
+u0787,Entities -Items / Special,实体 - 物品 / 特殊
+u0788,Enum,枚举
+u0789,Environment,环境
+u0790,Environment Calculation Budget,环境计算预算
+u0791,EPILEPSY WARNING,癫痫警告
+u0792,Español,Español
+u0793,Europa II,欧罗巴 II
+u0794,Evening,傍晚
+u0795,EVENLY RATED,评价中等
+u0796,Everything hurts. I don’t know how much longer I can take this.,全身都在疼。我不知道自己还能撑多久。
+u0797,Everything’s going cold. My veins are running dry.,身体渐渐变冷，血管快要干涸了。
+u0798,Everything’s perfect. No doubt. No fear. Uncontrallably craving violence.,一切都完美无缺。没有疑惑，没有恐惧，只有无法抑制的暴力渴望。
+u0799,"Excessive bullying, Hate speech, or similar",过度霸凌、仇恨言论或类似行为
+u0800,Exit Camera,退出镜头
+u0801,Exit DJ Booth,离开 DJ 台
+u0802,Exit Mission Mode,退出任务模式
+u0803,Exit Vehicle,离开载具
+u0804,expansive map backgrounds,开阔的地图背景
+u0805,Experimental,实验性
+u0806,Experimental Settings,实验性设置
+u0807,Explode,爆炸
+u0808,Exploiting / Hacking,利用漏洞 / 作弊
+u0809,Exploration,探索
+u0810,"Exploration map, replacing previously removed Sanctuary map",探索地图，替代此前移除的庇护所地图
+u0811,Explosive,爆炸物
+u0812,Explosive Barrel,爆炸桶
+u0813,Export as .gbmap,导出为 .gbmap
+u0814,Extra Pink,樱粉
+u0815,Extreme Overcast,极端阴天
+u0816,Eye Color,眼睛颜色
+u0817,Eyes,眼睛
+u0818,f.e.: When going forward and you let go of the key you won't immediately stop,例如：向前走时松开按键，你不会立刻停下
+u0819,F2Square,F2Square
+u0820,F2Square Crowbar,F2Square 撬棍
+u0821,Face,脸部
+u0822,Face Proportions,脸部比例
+u0823,Facility,设施
+u0824,FAIRLY RATED,评价较好
+u0825,Fallen Soldier,阵亡士兵
+u0826,Falvin,Falvin
+u0827,FAMAS,FAMAS
+u0828,Fan,风扇
+u0829,Fancy Hat,花哨帽子
+u0830,fancy particle effects,花哨粒子特效
+u0831,Far,远
+u0832,Fasnhaim,Fasnhaim
+u0833,Fatman Explosive,胖子核弹
+u0834,Favorites,收藏夹
+u0835,Fear,恐惧
+u0836,Fence,围栏
+u0837,Fence 2,围栏 2
+u0838,Fence Concrete,混凝土围栏
+u0839,Fence Concrete Pillar,混凝土围栏柱
+u0840,Fence Gate,围栏门
+u0841,Fence Ornate 1,华丽围栏 1
+u0842,Fence Ornate 2,华丽围栏 2
+u0843,Fence Sheet,铁皮围栏
+u0844,Fence Sheet 2,铁皮围栏 2
+u0845,Fence Sheet 3,铁皮围栏 3
+u0846,Fence Wire,铁丝网
+u0847,Fence Wire 1,铁丝网 1
+u0848,Fence Wire 2,铁丝网 2
+u0849,Fence Wood 1,木围栏 1
+u0850,Fence Wood 2,木围栏 2
+u0851,Fence Wood 3,木围栏 3
+u0852,Fence Wood 4,木围栏 4
+u0853,few weapon models,少量武器模型
+u0854,Few weapons not having an animation for using the Bayonet,少数武器没有使用刺刀的动画
+u0855,FFA PVP,FFA PVP
+u0856,"fight people, score points, be the top player",与人战斗、赢取积分、成为最强的玩家
+u0857,file.txt​,file.txt​
+u0858,FileName.txt,FileName.txt
+u0859,Film,胶片
+u0860,Find something,找点东西
+u0861,Fire Axe,消防斧
+u0862,Fire Extinguisher,灭火器
+u0863,Fire-mode selector (where applicable),射击模式选择器（如适用）
+u0864,First,第一人称
+u0865,First Person Death,第一人称死亡
+u0866,First Person Legs,第一人称双腿
+u0867,Fish,鱼
+u0868,Fish Skinned,处理过的鱼
+u0869,Fishing Rod Rack,鱼竿架
+u0870,Fixed,已修复
+u0871,Flag AS,旗帜 AS
+u0872,Flag AU,旗帜 AU
+u0873,Flag B,旗帜 B
+u0874,Flag BG,旗帜 BG
+u0875,Flag Black,旗帜 黑色
+u0876,Flag BR,旗帜 BR
+u0877,Flag CA,旗帜 CA
+u0878,Flag CH,旗帜 CH
+u0879,Flag Chaos,旗帜 混沌
+u0880,Flag CN,旗帜 CN
+u0881,Flag CZ,旗帜 CZ
+u0882,Flag DE,旗帜 DE
+u0883,Flag DK,旗帜 DK
+u0884,Flag ES,旗帜 ES
+u0885,Flag F 2,旗帜 F 2
+u0886,Flag FI,旗帜 FI
+u0887,Flag FR,旗帜 FR
+u0888,Flag G,旗帜 G
+u0889,Flag GB,旗帜 GB
+u0890,Flag GE,旗帜 GE
+u0891,Flag GR,旗帜 GR
+u0892,Flag GS,旗帜 GS
+u0893,Flag HU,旗帜 HU
+u0894,Flag IE,旗帜 IE
+u0895,Flag IN,旗帜 IN
+u0896,Flag IR,旗帜 IR
+u0897,Flag IT,旗帜 IT
+u0898,Flag JP,旗帜 JP
+u0899,Flag KR,旗帜 KR
+u0900,Flag NL,旗帜 NL
+u0901,Flag NO,旗帜 NO
+u0902,Flag OS,旗帜 OS
+u0903,Flag P,旗帜 P
+u0904,Flag PIRATE,旗帜 海盗
+u0905,Flag PL,旗帜 PL
+u0906,Flag PT,旗帜 PT
+u0907,Flag R,旗帜 R
+u0908,Flag RACE,旗帜 RACE
+u0909,Flag RU,旗帜 RU
+u0910,Flag SA,旗帜 SA
+u0911,Flag SE,旗帜 SE
+u0912,Flag SL,旗帜 SL
+u0913,Flag TH,旗帜 TH
+u0914,Flag TR,旗帜 TR
+u0915,Flag UA,旗帜 UA
+u0916,Flag US,旗帜 US
+u0917,Flag USSR,旗帜 苏联
+u0918,Flag VN,旗帜 VN
+u0919,Flag White,旗帜 白色
+u0920,Flag Y,旗帜 Y
+u0921,Flak,高射炮
+u0922,Flamethrower,火焰喷射器
+u0923,Flaregun,信号枪
+u0924,Flash Drive,U 盘
+u0925,Flashback,闪回
+u0926,Flat Cap,鸭舌帽
+u0927,Flat Pack Cardboard Boxes,平板包装纸板箱
+u0928,Floor Search,地板搜索
+u0929,Fog,雾
+u0930,Foggy Day,雾天
+u0931,Foggy Night,雾夜
+u0932,Folded Paper,折叠纸张
+u0933,Folder,文件夹
+u0934,Folder Holder,文件架
+u0935,Foldout,折叠面板
+u0936,"Foldout
+","折叠面板
+"
+u0937,Follow,跟随
+u0938,Following,跟随中
+u0939,Following 1,跟随 1
+u0940,Food,食物
+u0941,Food Present,食物展示
+u0942,Food Trailer,餐车
+u0943,For,循环
+u0944,Forest Daytime 1,森林白天 1
+u0945,Forest Daytime 2,森林白天 2
+u0946,Forest Night Time,森林夜晚
+u0947,Forward Gear,前进挡
+u0948,FOV - 70,视野 - 70
+u0949,FPS & Ping display,FPS 与延迟显示
+u0950,Framed Record,装框唱片
+u0951,Français,Français
+u0952,Freecam,自由视角
+u0953,Freeze,冻结
+u0954,Freeze Object,冻结对象
+u0955,Fridge,冰箱
+u0956,Friend Request,好友请求
+u0957,Fries,薯条
+u0958,Fries Station,薯条台
+u0959,Full,完全
+u0960,Full Cover,全掩体
+u0961,Full Vest,全身防弹衣
+u0962,Fullscreen,全屏
+u0963,Fully integrated scene management,完全集成场景管理
+u0964,Fun & Misc,趣味与杂项
+u0965,F²Games Discord,F²Games Discord
+u0966,G,G
+u0967,G3,G3
+u0968,G36C,G36C
+u0969,G36E,G36E
+u0970,Gabochto,Gabochto
+u0971,Game,游戏
+u0972,GameMode,游戏模式
+u0973,Gamemode Editor,游戏模式编辑器
+u0974,Gamepad XBOX 360 Controller at slot 2 has been disconnected. (This is only a test).,插槽 2 的 XBOX 360 手柄已断开连接。（这只是测试）。
+u0975,Gameplay,玩法
+u0976,Gaming Console,游戏主机
+u0977,Gaming Console 2,游戏主机 2
+u0978,Gantry Round,圆形龙门架
+u0979,Gantry Support,龙门架支撑
+u0980,Gas Can,汽油桶
+u0981,Gaspump,加油泵
+u0982,Gaspump 2,加油泵 2
+u0983,Gastank,储气罐
+u0984,Gastrodin,天麻素
+u0985,Gazebo,凉亭
+u0986,GBPVP,GBPVP
+u0987,GBRP,GBRP
+u0988,Gender - Male,性别 - 男性
+u0989,General,通用
+u0990,General Settings,通用设置
+u0991,"Generally few smaller & bigger bugs, most prominently though:",总体来说有一些大小 bug，最突出的包括：
+u0992,"Generally few smaller bugs, most prominently though: GoreDoll resizing, Player Limb breaking, few weapon models, GoreDolls not getting blinded behaviour enabled after losing their eyesight, colorable hats being white on GoreDolls, Canvas map having improper NavMesh and Volumetric fog not working",总体来说有一些较小的 bug，最突出的包括：GoreDoll 缩放、玩家肢体断裂、少量武器模型、GoreDoll 失去视力后未启用失明行为、GoreDoll 上可染色帽子显示为白色、Canvas 地图导航网格不正确，以及体积雾不生效
+u0993,Generate accurate quality,生成高精度质量
+u0994,Generate low quality,生成低质量
+u0995,Generate Navigation Mesh,生成导航网格
+u0996,Generate NavMesh,生成导航网格
+u0997,"Generating A Navigation Mesh Can Take A While Depending On Your Map Size, Are You Sure You Want To Continue?",生成导航网格可能需要一些时间，具体取决于地图大小。确定要继续吗？
+u0998,Get DeltaTime,获取 DeltaTime
+u0999,Get Em,上啊
+u1000,Get Transform params,获取变换参数
+u1001,Ghost,幽灵
+u1002,Gibs,碎肉块
+u1003,Give Reality Crusher,给予现实粉碎器
+u1004,give up,放弃
+u1005,Global Knockback Multiplier <color=red>(Effects Hitscan Shots & Explosions)<color=white> - 100%,全局击退倍率 <color=red>（影响即时命中射击与爆炸）<color=white> - 100%
+u1006,Glock 18,Glock 18
+u1007,Gloom,阴郁
+u1008,Gloves,手套
+u1009,Gloves Color,手套颜色
+u1010,Glowing Iris - Off,发光虹膜 - 关
+u1011,Go Back,返回
+u1012,Golden Age,黄金年代
+u1013,Golf Drive,高尔夫球车
+u1014,"GoreBox can sometimes contain flashing lights and rapidly changing images which may trigger seizures in people with photosensitive epilepsy.
+
+If you have a history of epilepsy or seizures, it is advised not to continue.","GoreBox 有时会包含闪烁灯光和快速变化的画面，可能诱发光敏性癫痫患者发作。
+
+如果你有癫痫或抽搐病史，建议不要继续游玩。"
+u1015,GoreBox features extreme violence and graphic depictions of blood and dismemberment. It is not suitable for all audiences and may be disturbing to some players. Play at your own discretion.,GoreBox 包含极端暴力以及血液和肢解的血腥画面，不适合所有受众，部分玩家可能会感到不适。请自行决定是否游玩。
+u1016,"GoreBox has features like Proximity Voice Chat, Saves, Custom Maps and others that require certain permissions on Android to work correctly. You will have to accept following permissions for the game to function.",GoreBox 的近距离语音聊天、存档、自定义地图等功能需要 Android 上的特定权限才能正常运行。你必须接受以下权限，游戏才能正常工作。
+u1017,"GoreBox is a sandbox game that features extreme violence, dismemberment, and graphic content intended solely for fictional entertainment. It is not suitable for children or sensitive players.
+
+GoreBox does not promote or glorify real-world violence. All in-game actions occur in a chaotic, fictional environment meant for creative expression and dark humor — not as a guide for real-life behavior.
+
+If you're struggling with violent thoughts or emotional distress, please seek help. You are not alone.","GoreBox 是一款沙盒游戏，包含极端暴力、肢解和血腥内容，仅用于虚构娱乐，不适合儿童或敏感人群。
+
+GoreBox 不宣扬或美化现实世界中的暴力。游戏中的所有行为都发生在一个混沌的虚构环境中，旨在创意表达和黑色幽默，而非现实行为的指南。
+
+如果你正被暴力念头或情绪困扰所折磨，请寻求帮助。你并不孤单。"
+u1018,"GoreBox wasn't closed properly last time.
+Would you like to enable low-end settings for better performance this session?","GoreBox 上次未正常关闭。
+是否为此会话启用低配置设置以提升性能？"
+u1019,"GoreBox's multiplayer mode features both voice chat and text chat functionalities.  Players may encounter offensive, inappropriate, or hurtful language and behavior.",GoreBox 的多人模式同时提供语音聊天和文字聊天功能。玩家可能会遇到冒犯性、不当或伤人的言论与行为。
+u1020,GoreDoll,GoreDoll
+u1021,GoreDoll freezing,GoreDoll 冻结
+u1022,GoreDoll Poser / Editor (WIP),GoreDoll 摆姿 / 编辑器（开发中）
+u1023,GoreDoll resizing,GoreDoll 缩放
+u1024,GoreDoll Voicelines,GoreDoll 语音
+u1025,GoreDolls,GoreDolls
+u1026,"GoreDolls ""spazzing out"" / attemping to walk away when grabbed by the RCV2 on ground level",GoreDoll 在地面被 RCV2 抓住时“抽搐”/试图走开
+u1027,GoreDolls & AI,GoreDoll 与 AI
+u1028,GoreDolls Can Grab <color=red>(Defines if a goredoll can grab onto surfaces),GoreDoll 可抓取 <color=red>（决定 GoreDoll 是否能抓住表面）
+u1029,GoreDolls not getting blinded behaviour enabled after losing their eyesight,GoreDoll 失去视力后未启用失明行为
+u1030,GoreDolls Sprint,GoreDoll 冲刺
+u1031,Gramophone,留声机
+u1032,Grandfather Clock,落地钟
+u1033,Graphics,图形
+u1034,Grass,草地
+u1035,Gravity,重力
+u1036,Grayscale,灰度
+u1037,Grayscale Contrast,灰度对比
+u1038,Green Matrix,绿色矩阵
+u1039,Greenscreen,绿幕
+u1040,Grenade,手雷
+u1041,Grenade Launcher Ammo (+ its spawnable),榴弹发射器弹药（及其可生成物）
+u1042,Ground,地面
+u1043,Guard Tower,瞭望塔
+u1044,Guitar,吉他
+u1045,Gun Name,枪械名称
+u1046,Guns Wall,枪械墙
+u1047,Guts Goremodel,内脏血腥模型
+u1048,H.a. GoreDoll,H.a. GoreDoll
+u1049,Hacksaw,钢锯
+u1050,Hair,头发
+u1051,Hair Color,头发颜色
+u1052,Hair Style,发型
+u1053,Hammer,锤子
+u1054,Hanging Light,吊灯
+u1055,Hat worldmodels to use new & updated models instead of old pre-revamp ones (this may break saves with them),帽子世界模型改用新的更新模型，替代旧版改版前模型（可能导致使用它们的存档损坏）
+u1056,Head GoreModels for optimization & logic purposes,头部血腥模型（用于优化与逻辑判定）
+u1057,Health / Inv,生命 / 背包
+u1058,HealthInspect,生命检查
+u1059,Heavy,重型
+u1060,Heavy & Powerful,重型与强力
+u1061,Heavy Rain,大雨
+u1062,Hedge Bush,树篱灌木
+u1063,Height - 1.66m,身高 - 1.66 米
+u1064,Helicopter,直升机
+u1065,Helmet,头盔
+u1066,Helmet Overlay setting,头盔叠加层设置
+u1067,Helmets Overlay,头盔叠加层
+u1068,Help / Info,帮助 / 信息
+u1069,Hide UI,隐藏界面
+u1070,High Framerate Replay,高帧率回放
+u1071,High loss of blood made me feel fragile. I need a blood transfusion.,大量失血让我感觉很虚弱。我需要输血。
+u1072,HIGHLY RATED,评价很高
+u1073,HipHop Dancing,嘻哈舞
+u1074,Hitman,杀手
+u1075,Horn,喇叭
+u1076,Horn / Siren,喇叭 / 警笛
+u1077,Horror,恐怖
+u1078,Host Badge,房主徽章
+u1079,Host Sandbox,房主沙盒
+u1080,Host Server,托管服务器
+u1081,Host Switch Feed,房主切换信息流
+u1082,Hotdog,热狗
+u1083,House Red Balcony,红色房屋阳台
+u1084,House Red Ladder,红色房屋梯子
+u1085,House Red Low,红色房屋低矮段
+u1086,House Red Slim,红色房屋细长段
+u1087,How do I add custom textures to my map?,如何给我的地图添加自定义纹理？
+u1088,How to create a mod?,如何创建模组？
+u1089,Hunting Shelf 1,狩猎架 1
+u1090,Hunting Shelf 2,狩猎架 2
+u1091,I CANT BREATHE!,我喘不过气了！
+u1092,I dont feel so good. The pain is wearing me down.,我感觉不太妙。疼痛正在拖垮我。
+u1093,I don’t hide from the law. The law hides from me.,我不躲法律，法律躲我。
+u1094,I feel fine. Everything is in order.,我感觉良好。一切正常。
+u1095,I feel intoxicated. I should drink water or relax a bit.,我感觉醉了。我应该喝点水或放松一下。
+u1096,I feel like I'm being watched.,我觉得有人在监视我。
+u1097,I feel sick… it’s getting worse.,我觉得恶心……越来越严重了。
+u1098,I feel unstoppable. Too strong to care.,我感觉势不可挡，强大到无所顾忌。
+u1099,I Understand and Agree,我理解并同意
+u1100,I'm paranoid. I feel like i did something i shouldnt have.,我多疑了。我觉得自己做了不该做的事。
+u1101,Ice Cream Machine,冰淇淋机
+u1102,Icecream,冰淇淋
+u1103,Icons & Banners of Maps,地标图标与横幅
+u1104,Idle Animations,待机动画
+u1105,If,如果
+u1106,"If you’ve opened this page, you’re probably interested in  <b>creating your own mod</b>.  So, let’s start with the basics:
+
+       You’ll need <b>any text editor</b>
+       A <b>file explorer</b>
+       Access to the game’s <b>mods folder</b>:
+       On Android: <color=#00ff00>Android/data/com.F2Games.GBDE/files/Mods</color>
+       On Windows: <color=#00ff00>C:\Users\YOUR_USERNAME\AppData\LocalLow\F2Games\GoreBox\Mods</color>
+
+For more information and the  <b>modding documentation</b>,  check out the following 
+","如果你打开了这个页面，你大概对 <b>制作自己的模组</b> 感兴趣。那么，先从基础开始吧：
+
+       你需要 <b>任意文本编辑器</b>
+       一个 <b>文件管理器</b>
+       以及游戏 <b>模组文件夹</b> 的访问权限：
+       Android：<color=#00ff00>Android/data/com.F2Games.GBDE/files/Mods</color>
+       Windows：<color=#00ff00>C:\Users\YOUR_USERNAME\AppData\LocalLow\F2Games\GoreBox\Mods</color>
+
+更多信息与 <b>模组制作文档</b>，请查看以下内容 
+"
+u1107,Ignored by AI,被 AI 忽略
+u1108,impact effects,撞击特效
+u1109,Improved reflection,改进的反射
+u1110,"In my server we do rp and other sorts of stuff. no spam spawning allowed, thanks!",在我的服务器里我们会玩角色扮演之类的。不允许刷屏生成，谢谢！
+u1111,Infinite Ammo,无限弹药
+u1112,Infinite Inventory Space,无限背包空间
+u1113,Infinite Inventory Space toggle in Spawn Menu,在生成菜单中新增无限背包空间开关
+u1114,Infinite Stamina,无限体力
+u1115,input,输入
+u1116,Input Chat Message,输入聊天消息
+u1117,Instatiate,实例化
+u1118,Intensity : 0.5,强度：0.5
+u1119,Inter-Team PVP / Friendly Fire,队伍间 PVP / 友伤
+u1120,Interact,交互
+u1121,Interior,室内
+u1122,Inventory,背包
+u1123,Inverted,反色
+u1124,Invincibility,无敌
+u1125,Iris & Glowing Iris Toggles in Eyes Customization,在眼睛自定义中新增虹膜与发光虹膜开关
+u1126,Iris - On,虹膜 - 开
+u1127,IsPlugin,是插件
+u1128,Item name,物品名称
+u1129,Items,物品
+u1130,Items / Special,物品 / 特殊
+u1131,I’m bleeding badly. I need to stop this now.,我流血很严重。必须马上止血。
+u1132,I’m bleeding out. I need help now.,我快流血而死了。现在需要帮助。
+u1133,I’m here to bring order by any means necessary.,我来这里是为了不惜一切手段恢复秩序。
+u1134,"Jan 12, 2026",2026 年 1 月 12 日
+u1135,Join,加入
+u1136,Join Logs,加入记录
+u1137,Joining / Creating Community...,正在加入/创建社区...
+u1138,joining game,正在加入游戏
+u1139,Jug,壶
+u1140,Jump,跳跃
+u1141,Jumping Jacks,开合跳
+u1142,Just darkness. I’m lost.,只有黑暗。我迷路了。
+u1143,Kebab,烤肉串
+u1144,Kebab Rotisserie,旋转烤肉架
+u1145,Keep Inventory,保留背包
+u1146,Keybinds,按键绑定
+u1147,Kick,踢击
+u1148,Kick + Jump,踢 + 跳
+u1149,"Kicks now come from the left side of the screen (only visual change, no impact on gameplay)",踢击现在从屏幕左侧出现（仅视觉变化，不影响玩法）
+u1150,Kill All Players,击杀所有玩家
+u1151,Kill Feed,击杀信息
+u1152,Kiosk,售货亭
+u1153,Kiosk Desk,售货亭柜台
+u1154,Kiss,亲吻
+u1155,Kitchen Cabinet,厨房橱柜
+u1156,Kitchen Cabinet 2,厨房橱柜 2
+u1157,Kitchen Counter 1,厨房台面 1
+u1158,Kitchen Counter 2,厨房台面 2
+u1159,Kitchen Counter 3,厨房台面 3
+u1160,Kitchen Counter 4,厨房台面 4
+u1161,Kitchen Counter 5,厨房台面 5
+u1162,Kitchen Grill,厨房烤架
+u1163,Kitchen Knife,厨房刀
+u1164,Kitchen Monitor,厨房显示器
+u1165,Kitchen Screen,厨房屏幕
+u1166,Kitchen Sink,厨房水槽
+u1167,Kiwi,猕猴桃
+u1168,Knife Holder,刀架
+u1169,L.a. GoreDoll,L.a. GoreDoll
+u1170,L115A3,L115A3
+u1171,Lab Machine Panel 1,实验室机器面板 1
+u1172,Lab Machine Panel 2,实验室机器面板 2
+u1173,Lab Machine Panel 3,实验室机器面板 3
+u1174,Lab Tank 1,实验室罐体 1
+u1175,Lab Tank 2,实验室罐体 2
+u1176,Lab Tank 3,实验室罐体 3
+u1177,Label,标签
+u1178,Ladder,梯子
+u1179,Lagoon,泻湖
+u1180,Landmine,地雷
+u1181,Landscape,风景
+u1182,Language,语言
+u1183,Lantern,灯笼
+u1184,Laptop,笔记本电脑
+u1185,Large Missile,大型导弹
+u1186,Last,最后
+u1187,Latest,最新
+u1188,Launch,启动
+u1189,Learn,学习
+u1190,Learning,学习
+u1191,Leave Logs,离开记录
+u1192,Leg Armor,腿部护甲
+u1193,Leg Curl,腿弯举
+u1194,Leg Press,腿举
+u1195,Legacy,旧版
+u1196,Legacy Ash,旧版灰烬
+u1197,Legacy Ember,旧版余烬
+u1198,Legacy Gold,旧版黄金
+u1199,Legacy Ice,旧版冰蓝
+u1200,Legacy Lime,旧版青柠
+u1201,Legacy Stats,旧版统计
+u1202,Letter &,字母 &
+u1203,Letter A,字母 A
+u1204,Letter B,字母 B
+u1205,Letter C,字母 C
+u1206,Letter D,字母 D
+u1207,Letter E,字母 E
+u1208,Letter F,字母 F
+u1209,Letter G,字母 G
+u1210,Letter H,字母 H
+u1211,Letter I,字母 I
+u1212,Letter J,字母 J
+u1213,Letter K,字母 K
+u1214,Letter L,字母 L
+u1215,Letter M,字母 M
+u1216,Letter N,字母 N
+u1217,Letter O,字母 O
+u1218,Letter P,字母 P
+u1219,Letter Q,字母 Q
+u1220,Letter R,字母 R
+u1221,Letter S,字母 S
+u1222,Letter T,字母 T
+u1223,Letter U,字母 U
+u1224,Letter V,字母 V
+u1225,Letter W,字母 W
+u1226,Letter X,字母 X
+u1227,Letter Y,字母 Y
+u1228,Letter Z,字母 Z
+u1229,Level Settings,关卡设置
+u1230,Level Settings - Clean-Up,关卡设置 - 清理
+u1231,Level Settings - Console,关卡设置 - 控制台
+u1232,Level Settings - Fun & Misc,关卡设置 - 趣味与杂项
+u1233,Level Settings - Misc,关卡设置 - 杂项
+u1234,Level Settings - Misc & Fun,关卡设置 - 杂项与趣味
+u1235,Level Settings - Optimisation,关卡设置 - 优化
+u1236,Level Settings - Replay,关卡设置 - 回放
+u1237,Level Settings - Save / Load,关卡设置 - 存档 / 读档
+u1238,Light,轻型
+u1239,Light Portable,便携灯
+u1240,Light prop not being able to be toggled,轻型道具无法切换
+u1241,Light Wind,微风
+u1242,Lightmapping artifacts,光照贴图伪影
+u1243,Limb Health Multiplier <color=red>(How Hard It Is To Destroy Limbs)<color=white> - 100%,肢体生命倍率 <color=red>（肢体被摧毁的难度）<color=white> - 100%
+u1244,Limbmower,肢体切割器
+u1245,"Limbs in Body Inspector Preview now highlight upon taking damage, breaking, etc.",身体检查器预览中的肢体现在受到伤害、断裂等时会高亮。
+u1246,Lime,青柠
+u1247,Limit of dropped weapons,掉落武器数量上限
+u1248,Limit of max 9 penetrations by a single bullet,单发子弹最多穿透 9 次
+u1249,Linear Movemeant <color=red>(Lets You Strafe At The Same Speed As Going Forwards),线性移动 <color=red>（让你横移与前进速度相同）
+u1250,Link,链接
+u1251,link,链接
+u1252,"Link your GoreBox PC / Mobile account!
+
+To link accounts, copy your main Account ID and paste it on your other account. Then copy the secondary Account ID and paste it here, otherwise the accounts won't be synced if the IDs don't match.","关联你的 GoreBox PC / 移动端账号！
+
+要关联账号，请复制你的主账号 ID 并粘贴到另一个账号上。然后复制副账号 ID 并粘贴到这里，否则 ID 不匹配时账号不会同步。"
+u1253,Load,读取
+u1254,Load / Save,读档 / 存档
+u1255,loading,加载中
+u1256,Loading Addons...,正在加载附加内容...
+u1257,Loading Advertisement,正在加载广告
+u1258,"loading mod : unknown
+","正在加载模组：未知
+"
+u1259,Loading Models,正在加载模型
+u1260,loading project,正在加载项目
+u1261,Loading...,加载中...
+u1262,Loadout,装备配置
+u1263,Local,本地
+u1264,Lock Save Permanently (Multiplayer),永久锁定存档（多人游戏）
+u1265,Log,对数
+u1266,Log Pile 1,原木堆 1
+u1267,Log Pile 2,原木堆 2
+u1268,Login to Install,登录以安装
+u1269,"Login to Install
+","登录以安装
+"
+u1270,Lolcat,Lolcat
+u1271,Long,长
+u1272,Look Sensitivity,视角灵敏度
+u1273,Looks,外观
+u1274,Loss of blood made me feel weak. I need to eat something.,失血让我感觉虚弱。我得吃点东西。
+u1275,Lost Theme,失落主题
+u1276,Lovely,可爱
+u1277,Lower Beard Style,下胡须样式
+u1278,Lucky Present,幸运礼物
+u1279,Lush Waves,葱郁波浪
+u1280,M.a GoreDoll,M.a GoreDoll
+u1281,M16,M16
+u1282,M1911,M1911
+u1283,M202A1,M202A1
+u1284,M249,M249
+u1285,M249 visually (proper reload animation + belt depletion),M249 外观（正确的装填动画 + 弹链消耗）
+u1286,Mac-10,Mac-10
+u1287,Machete,砍刀
+u1288,Made Backdrop forests look slightly bit better on PC,让背景森林在 PC 上看起来稍微好了一点
+u1289,Made Barret M82's backsight get disabled when a scope is attached,安装瞄准镜时，Barret M82 的后瞄准具现在会被禁用
+u1290,"Made certain dropped melees able to cause ""cut"" damage to GoreDolls and damageable props",掉落的近战武器现在能对 GoreDoll 和可破坏道具造成“切割”伤害
+u1291,"Made Combat Arms, Chaos Claws, Grappling hook and Armor visible in viewmodels",战斗手臂、混沌利爪、抓钩和护甲现在可在第一人称模型中看到
+u1292,Made Dropped Weapons save in saves,掉落的武器现在会保存在存档中
+u1293,Made melee weapons have directional impact force instead of only forward one,近战武器现在具有方向性冲击力，而不再只有向前的力
+u1294,Made rounds in AA-12's 20rd Magazine visually deplete,AA-12 的 20 发弹匣现在会显示子弹逐渐减少
+u1295,"Made setsta, setdxt, setend commands take decimal values",让 setsta、setdxt、setend 命令支持小数值
+u1296,Made Terminal Velocity deaths (Your blood starts to boil.) only possible without Creator Mode,终端速度死亡（血液开始沸腾）现在只能在未开启创作者模式时触发
+u1297,Made volumetric grass... grassier.,让体积草…更茂密了。
+u1298,Magnum,Magnum
+u1299,Mailbox,邮箱
+u1300,Main,主要
+u1301,Main Menu,主菜单
+u1302,Makarov,Makarov
+u1303,"Makes all the weapons you spawn with have skin you acquired
+Has to be repurchased  every round","使你生成的所有武器都使用你已获得的皮肤
+每回合都需要重新购买"
+u1304,Mall Cabinet 1,商场柜子 1
+u1305,Maniac,疯子
+u1306,Many small fixes,大量小修复
+u1307,Map,地图
+u1308,Map Name by Map Creator,地图名称（由地图作者设定）
+u1309,MapCG,MapCG
+u1310,Maps,地图
+u1311,Masks,面具
+u1312,Master Volume,主音量
+u1313,Math,数学
+u1314,Matress,床垫
+u1315,Max GoreDolls - 5,最大 GoreDoll 数 - 5
+u1316,Max Players (2 - 16),最大玩家数（2 - 16）
+u1317,Max Replay Size - 0 minutes,最大回放大小 - 0 分钟
+u1318,Medical Box,医疗箱
+u1319,Medium,中型
+u1320,Medium Missile,中型导弹
+u1321,"meet people, rob places, work jobs, get rich",结识他人、抢劫、打工、发财
+u1322,Melee,近战
+u1323,Memories,回忆
+u1324,Menu,菜单
+u1325,Menu Card,菜单卡片
+u1326,Mesh Electronics,网状电子设备
+u1327,"Message text
+","消息文本
+"
+u1328,Metal,金属
+u1329,Metal Detector,金属探测器
+u1330,Metal Fence 1,金属围栏 1
+u1331,Metal Fence 2,金属围栏 2
+u1332,Microphone Input,麦克风输入
+u1333,Microphone Stand,麦克风支架
+u1334,Midnight,午夜
+u1335,Military Crate,军用板条箱
+u1336,Military Laptop,军用笔记本
+u1337,Military Radio,军用无线电
+u1338,Military Table,军用桌
+u1339,Military Table 1,军用桌 1
+u1340,Military Table 2,军用桌 2
+u1341,Military Table 3,军用桌 3
+u1342,Milk,牛奶
+u1343,Mini Fridge,小冰箱
+u1344,Minor bleeding. Should treat it if it keeps going.,轻微流血。如果持续不止就处理一下。
+u1345,Misc,杂项
+u1346,Misc.,杂项
+u1347,Miscellaneous,杂项
+u1348,Mission,任务
+u1349,Mission FAILED,任务失败
+u1350,Mission Passed,任务完成
+u1351,Mission Preset,任务预设
+u1352,Missions,任务
+u1353,Mod,模组
+u1354,Mod editor,模组编辑器
+u1355,Mod Title,模组标题
+u1356,Modding Changes,模组改动
+u1357,Modding Console (Affects Mod Performance),模组控制台（影响模组性能）
+u1358,Modding Tools,模组制作工具
+u1359,Model 11,Model 11
+u1360,Model 627,Model 627
+u1361,Models of Magnum & Thrusters,Magnum 与推进器的模型
+u1362,Modern,现代
+u1363,Modes,模式
+u1364,Mods,模组
+u1365,Money Stack,钞票堆
+u1366,Monitor 2,显示器 2
+u1367,Monitor Old,旧显示器
+u1368,Mop Bucket,拖把桶
+u1369,Morphine,吗啡
+u1370,Mossberg 500,Mossberg 500
+u1371,Most of GoreDoll related models such as long hair or body types,GoreDoll 相关的大部分模型，如长发或体型
+u1372,Most of the NPC icons to use newer models,大部分 NPC 图标改用更新的模型
+u1373,motion blur,动态模糊
+u1374,Mouse ScrollWheel,鼠标滚轮
+u1375,Mouse Scrollwheel,鼠标滚轮
+u1376,Moustaches,小胡子
+u1377,Moved Ammo Counters to Loadout tab,弹药计数器移至装备配置标签页
+u1378,Movement Smoothing,移动平滑
+u1379,Movement Speed,移动速度
+u1380,MP-27,MP-27
+u1381,MP5,MP5
+u1382,MP7,MP7
+u1383,MULTIPLAYER,多人游戏
+u1384,Multiplayer,多人游戏
+u1385,Multiplayer Communication Warning,多人通信警告
+u1386,Multiplayer Gameplay Notice,多人游戏玩法须知
+u1387,"Multiplayer-related & some of ""generic"" Achievements (like Player kills or ""Nerfed"" / ""Crippled"")",多人相关以及部分“通用”成就（例如玩家击杀或“Nerfed”/“Crippled”）
+u1388,Multiselection mode for RCV2,RCV2 多选模式
+u1389,Muscle Car,肌肉车
+u1390,Mushroom,蘑菇
+u1391,Music Key Board,音乐键盘
+u1392,Music Speaker,音箱
+u1393,Music Turntable,音乐唱机
+u1394,Mutant,变异体
+u1395,Mutants,变种人
+u1396,Mute main menu music,静音主菜单音乐
+u1397,Mute VC,静音语音
+u1398,My Cool Amazing Map,我的酷炫地图
+u1399,"My hands are shaking, I’m sweating.",我的手在颤抖，我在冒汗。
+u1400,My heart is racing. I can’t slow down.,我的心跳得很快。我停不下来。
+u1401,My speech is slurred and vision is blurred.,我说话含糊不清，视线模糊。
+u1402,Nagant,Nagant
+u1403,Nails,钉子
+u1404,Nature,自然
+u1405,Nav Mesh,导航网格
+u1406,"Neckshot effect to have a ""pulse"" to the blood bursts",爆头效果新增血液喷溅的“脉动”
+u1407,Negative,负面
+u1408,Neon Cactus,霓虹仙人掌
+u1409,Nerve Agent Syringe,神经毒剂注射器
+u1410,Neutral,中立
+u1411,Neutron Bottle,中子瓶
+u1412,Neutron Thruster,中子推进器
+u1413,New Head Goremodel (Face off),新头部血腥模型（面部脱落）
+u1414,New Message,新消息
+u1415,New Project,新建项目
+u1416,New Text,新建文本
+u1417,News,新闻
+u1418,Newspaper 1,报纸 1
+u1419,Newspaper 2,报纸 2
+u1420,Night,夜晚
+u1421,No,否
+u1422,No Blood & Lower Violence,无血液与降低暴力
+u1423,No Group,无分组
+u1424,No Navmesh found,未找到导航网格
+u1425,"no navmesh has been generated for this map yet. 
+Navmeshs are required for AI to move and function properly. generating a navmesh can take a long time depending on the map size and hardware
+
+would you like to generate a navmesh for this map?","这张地图尚未生成导航网格。 
+导航网格是 AI 移动和正常运作所必需的。生成导航网格可能需要很长时间，取决于地图大小和硬件配置
+
+要为这张地图生成导航网格吗？"
+u1426,No Reloading,无装填
+u1427,No Tag,无标签
+u1428,"No, Thanks",不了，谢谢
+u1429,No-Clip Toggle,穿墙模式开关
+u1430,Noclip,穿墙
+u1431,NoClip,穿墙
+u1432,Node,节点
+u1433,None,无
+u1434,Normal,普通
+u1435,Nose,鼻子
+u1436,Notepad,记事本
+u1437,Notice,通知
+u1438,NPCs - Agressive,NPC - 敌对
+u1439,NPCs - Fun & Misc,NPC - 趣味与杂项
+u1440,NPCs - GoreDolls,NPC - GoreDoll
+u1441,NPCs - Neutral,NPC - 中立
+u1442,NPCs / AI,NPC / AI
+u1443,Null,空值
+u1444,Object Grabbing,物体抓取
+u1445,Oboomer,Oboomer
+u1446,Occasional voice lines for when a GoreDoll loses its eyesight,GoreDoll 失去视力时偶尔播放的语音台词
+u1447,Ocean,海洋
+u1448,Off,关
+u1449,Officer,警官
+u1450,Official,官方
+u1451,Old Organ,旧风琴
+u1452,Oldschool Car's black variant having lit up lights,老式汽车的黑色版本车灯会亮起
+u1453,Oliver,Oliver
+u1454,On,开
+u1455,One-time Purchase,一次性购买
+u1456,"OnStart
+","OnStart
+"
+u1457,OnUpdate,OnUpdate
+u1458,Open Color Picker,打开颜色选择器
+u1459,Open Directory,打开目录
+u1460,Optimisation,优化
+u1461,Optimization,优化
+u1462,Optimize Save / Freeze All Objects,优化存档 / 冻结所有对象
+u1463,Optimized mods by nearly twice,模组优化近两倍
+u1464,Option A,选项 A
+u1465,Option B,选项 B
+u1466,Option C,选项 C
+u1467,Orbiter,轨道飞行器
+u1468,Other,其他
+u1469,Outdoor Trashbin,户外垃圾桶
+u1470,Outfit failed to load,套装加载失败
+u1471,Outfits,套装
+u1472,output,输出
+u1473,Overcast,阴天
+u1474,"Overhauled Existing Melees (Animations, Attacks, Models)",重制现有近战武器（动画、攻击、模型）
+u1475,"Overhauled Military Truck, Humvee, Tank and Quadbike (Military Truck can spawn with randomized beds, Humvee has a 5th seat where hatch used to previously be, and Tank spawns with randomized camos)",重制军用卡车、悍马、坦克与四轮摩托（军用卡车可随机生成货斗，悍马原先舱盖位置新增第 5 个座位，坦克会随机生成迷彩）
+u1476,Overrides,覆盖
+u1477,P90,P90
+u1478,Packages 1,包裹 1
+u1479,Packages 2,包裹 2
+u1480,Packet Stack,包裹堆
+u1481,Page: 1,页码：1
+u1482,Pain,疼痛
+u1483,Pallet,托盘
+u1484,Pallet Loaded,载货托盘
+u1485,Pallet Loaded 2,载货托盘 2
+u1486,Pallet Loaded 3,载货托盘 3
+u1487,Palm 1,棕榈树 1
+u1488,Palm 2,棕榈树 2
+u1489,Palm 3,棕榈树 3
+u1490,Palm Small 1,小棕榈树 1
+u1491,Palm Small 2,小棕榈树 2
+u1492,Panel Title,面板标题
+u1493,Panorama,全景
+u1494,Pants,裤子
+u1495,Pants Color,裤子颜色
+u1496,Park Bench,公园长椅
+u1497,Parking Meter,停车计时器
+u1498,Partial,部分
+u1499,Particle Blood <color=red>(Uses particles for blood),粒子血液 <color=red>（使用粒子表现血液）
+u1500,Password (Optional),密码（可选）
+u1501,Password...,密码...
+u1502,Pastel,柔和粉彩
+u1503,Path-Traced Audio,路径追踪音频
+u1504,Path-traced Audio,路径追踪音频
+u1505,Pear,梨
+u1506,Peck Deck,蝴蝶机
+u1507,Pedicure Chair,美甲椅
+u1508,Pen Cup,笔筒
+u1509,Pencil,铅笔
+u1510,Per-Round Purchase,每回合购买
+u1511,Permanent Server Save,永久服务器存档
+u1512,Perspective,视角
+u1513,Phones,手机
+u1514,Physics,物理
+u1515,Physics iterations <color=red>(Higher Is More Expensive)<color=white> - 16,物理迭代次数 <color=red>（越高越耗性能）<color=white> - 16
+u1516,"Physics Settings (Physics & Velocity iterations, ""GoreDolls Can Grab"" toggle, Global knockback, GoreDoll limb health multipliers, and Physical Blood)",物理设置（物理与速度迭代次数、“GoreDoll 可抓取”开关、全局击退、GoreDoll 肢体生命倍率，以及物理血液）
+u1517,Piano,钢琴
+u1518,Pick Up,拾取
+u1519,Pickaxe,镐
+u1520,Picket Fence,尖桩篱笆
+u1521,Pickle,腌黄瓜
+u1522,Picnic Table,野餐桌
+u1523,Pie,派
+u1524,Pillars,柱子
+u1525,Pills,药片
+u1526,Pills Large,大药片
+u1527,Pineapple,菠萝
+u1528,"Ping: 0ms
+<size=30>60 FPS","延迟：0ms
+<size=30>60 FPS"
+u1529,Pirate,海盗
+u1530,Pistol Ammo,手枪弹药
+u1531,Pit Valley,坑谷
+u1532,Pizza,披萨
+u1533,Pizza Oven 1,披萨烤炉 1
+u1534,Pizza Oven 2,披萨烤炉 2
+u1535,PKM,PKM
+u1536,Place Spawner / Grab Object,放置生成器 / 抓取物体
+u1537,Placement,放置
+u1538,Plant,植物
+u1539,Plant 1,植物 1
+u1540,Plant 2,植物 2
+u1541,Planter,花盆
+u1542,Planter Box Wood 1,木质种植箱 1
+u1543,Planter Box Wood 2,木质种植箱 2
+u1544,Planter Plant,花盆植物
+u1545,Plasma Bottle,等离子瓶
+u1546,Plasma Field,等离子场
+u1547,Plasma Thruster,等离子推进器
+u1548,Plasma using the old shader,等离子使用旧着色器
+u1549,Plastic Ball,塑料球
+u1550,Plastic Linked,塑料连接件
+u1551,Play,开始
+u1552,Play / Pause,播放 / 暂停
+u1553,Play unfiltered,无过滤游玩
+u1554,Play with Chat Filter,带聊天过滤游玩
+u1555,Playback,回放
+u1556,Player,玩家
+u1557,Player Connection Feed,玩家连接信息流
+u1558,Player Criminality,玩家犯罪度
+u1559,Player Limb breaking,玩家肢体断裂
+u1560,Player Movement enabled,允许玩家移动
+u1561,Player Name,玩家名称
+u1562,Player name,玩家名称
+u1563,Player Outfits,玩家套装
+u1564,Player Perms (Others),玩家权限（其他）
+u1565,Player sent a friend request!,玩家发送了好友请求！
+u1566,Player Settings,玩家设置
+u1567,"PlayerName - #PlayerID
+2354 / 3000 server budget occupied","PlayerName - #PlayerID
+已占用 2354 / 3000 服务器预算"
+u1568,Players,玩家
+u1569,Point,点数
+u1570,Poison,中毒
+u1571,Polar-6,Polar-6
+u1572,Police Car,警车
+u1573,Polski,Polski
+u1574,Pool Table,台球桌
+u1575,Popular,热门
+u1576,Populating Page...,正在加载页面...
+u1577,Portaloo,移动厕所
+u1578,Português,Português
+u1579,Position,位置
+u1580,Positive,正面
+u1581,Post Processing,后处理
+u1582,Poster 1,海报 1
+u1583,Poster 2,海报 2
+u1584,Pot Plant,盆栽
+u1585,Pot Plant 2,盆栽 2
+u1586,Potassium Chloride,氯化钾
+u1587,Power Pole Thin,细电线杆
+u1588,Powerpole,电线杆
+u1589,PP-19 Bizon,PP-19 Bizon
+u1590,PPSh-41,PPSh-41
+u1591,Pray,祈祷
+u1592,Praying Knees,跪地祈祷
+u1593,Preload Objects,预加载对象
+u1594,Prep Table 1,备餐台 1
+u1595,Prep Table 2,备餐台 2
+u1596,Prep Table 3,备餐台 3
+u1597,Prep Table 4,备餐台 4
+u1598,press any button...,请按任意键...
+u1599,press here to enter text.,点击此处输入文本。
+u1600,Primary Color,主色
+u1601,Primary Weapon,主武器
+u1602,Prisoner,囚犯
+u1603,Project Settings,项目设置
+u1604,Project Tree,项目树
+u1605,Propane Bomb,丙烷炸弹
+u1606,Propane Rod,丙烷棒
+u1607,Propane Tank,丙烷罐
+u1608,Properties,属性
+u1609,Propofol,丙泊酚
+u1610,Props,道具
+u1611,Props - Banners,道具 - 横幅
+u1612,Props - Building,道具 - 建筑
+u1613,Props - Decoration,道具 - 装饰
+u1614,Provide a reason for the report.,请提供举报原因。
+u1615,Punching Bag,拳击沙袋
+u1616,Pupils - On,瞳孔 - 开
+u1617,Puzzle Cube,解谜方块
+u1618,PvP FFA,PvP 自由混战
+u1619,QB1M8T,QB1M8T
+u1620,QR Code,二维码
+u1621,Quality Rendering & Post Processing,画质渲染与后处理
+u1622,Quit,退出
+u1623,Quit Game,退出游戏
+u1624,R,R
+u1625,R.C. Mode,R.C. 模式
+u1626,Radiant,光芒
+u1627,Radio,收音机
+u1628,Radio Tower,无线电塔
+u1629,Radioactive Barrel,放射性桶
+u1630,Ragdoll,布娃娃
+u1631,Rail Straight,直轨
+u1632,Rainy,雨天
+u1633,Random,随机
+u1634,Random Mission,随机任务
+u1635,Randomized,随机化
+u1636,Range,射击场
+u1637,Range Door,射击场门
+u1638,Range Wall,射击场墙
+u1639,Range Wall 2,射击场墙 2
+u1640,Range Wall 3,射击场墙 3
+u1641,Range Wall Half,半高射击场墙
+u1642,Range Wall Post,射击场墙柱
+u1643,Range Wall Window,射击场墙窗
+u1644,RCV2 Modes Icons,RCV2 模式图标
+u1645,Read Later,稍后阅读
+u1646,Readded Freecam,重新加入自由视角
+u1647,realtime shadows,实时阴影
+u1648,Reanimated M1911 & M16,重制 M1911 与 M16 动画
+u1649,Rebar,钢筋
+u1650,Recategorized all the Weapons,重新分类所有武器
+u1651,Recompile,重新编译
+u1652,Redo,重做
+u1653,Redone Magnum & Winchester fire animations,重做 Magnum 与 Winchester 的开火动画
+u1654,Regular,普通
+u1655,Regular Kick,普通踢击
+u1656,Regular Servers - Intended Experience - 16 Players Max,普通服务器 - 预期体验 - 最多 16 名玩家
+u1657,Reload,装填
+u1658,Reload Level,重新加载关卡
+u1659,Remade procedural recoil system,重做程序化后坐力系统
+u1660,Remade the Intro,重制开场动画
+u1661,Remington 700,Remington 700
+u1662,Reminiscence,追忆
+u1663,Remodeled M16 & a lot of older hats,重制 M16 与大量旧帽子模型
+u1664,Remove Friend,删除好友
+u1665,Removed,已移除
+u1666,Render Distance,渲染距离
+u1667,Render Hands,渲染手部
+u1668,Render Legs,渲染双腿
+u1669,render resolution - 0.8,渲染分辨率 - 0.8
+u1670,Repair Doors,修复门
+u1671,"Replaced randomized melee attacks with attack patterns (most common: Swing 1, Swing 2, Stab / Straight Hit)",将近战随机攻击替换为攻击模式（最常见：挥砍 1、挥砍 2、刺击 / 直击）
+u1672,Replay,回放
+u1673,Replay Manager,回放管理器
+u1674,Replay Name...,回放名称...
+u1675,Replay tab in Level Settings,关卡设置中的回放标签页
+u1676,Report,举报
+u1677,Report Player,举报玩家
+u1678,Reset,重置
+u1679,Resolution,分辨率
+u1680,Respawn All Players,重生所有玩家
+u1681,Respawn at will,随意重生
+u1682,Respawn Logs,重生记录
+u1683,Respawn Penalty : 0 Seconds,重生惩罚：0 秒
+u1684,retreiving data from server,正在从服务器获取数据
+u1685,Return,返回
+u1686,Return to Hub,返回大厅
+u1687,Return to menu,返回菜单
+u1688,Return to Menu,返回菜单
+u1689,Returning to Menu...,正在返回菜单...
+u1690,Revolver,左轮手枪
+u1691,RGP-40,RGP-40
+u1692,Rifle Ammo,步枪弹药
+u1693,River,河流
+u1694,Road Barrier,道路护栏
+u1695,Roadblock,路障
+u1696,Roar,咆哮
+u1697,Robotic,机械
+u1698,Robotic - Off,机械 - 关
+u1699,Romantic,浪漫
+u1700,Rope,绳索
+u1701,Rotate,旋转
+u1702,Rotation,旋转
+u1703,Rotator,旋转器
+u1704,Rotator Large,大型旋转器
+u1705,Rotator R,旋转器 R
+u1706,Rotator R Large,大型旋转器 R
+u1707,Rotator R Small,小型旋转器 R
+u1708,Rotator Small,小型旋转器
+u1709,Round,回合
+u1710,RPG,RPG
+u1711,Rubbish Bin,垃圾桶
+u1712,Rusted Barrel,锈蚀桶
+u1713,S,S
+u1714,Sad,悲伤
+u1715,Safe Mode,安全模式
+u1716,Salsa Dancing,萨尔萨舞
+u1717,Samba Dancing,桑巴舞
+u1718,samllea1,samllea1
+u1719,Sample Text,示例文本
+u1720,Sand,沙子
+u1721,Sandbox,沙盒
+u1722,Sandwich,三明治
+u1723,Sandwich Big,大三明治
+u1724,Sandwich Half,半份三明治
+u1725,Santa,圣诞老人
+u1726,Sat Dish,卫星天线
+u1727,Saturated,高饱和
+u1728,Saturated Contrast,高饱和对比
+u1729,Sausage,香肠
+u1730,Save,保存
+u1731,"Save & Load
+","保存与读取
+"
+u1732,Save / Load,保存 / 读取
+u1733,Save Failed To load,存档加载失败
+u1734,Save Game,保存游戏
+u1735,Save Outfit,保存套装
+u1736,Save Project,保存项目
+u1737,Saves,存档
+u1738,Saw Launcher,锯片发射器
+u1739,Scaffold,脚手架
+u1740,Scaffold 2,脚手架 2
+u1741,Scaffold 3,脚手架 3
+u1742,Scale,缩放
+u1743,SCAR,SCAR
+u1744,Scarletforest,猩红森林
+u1745,Scenic,风光
+u1746,SciFy,科幻
+u1747,screen shake,屏幕震动
+u1748,Screenshots save path,截图保存路径
+u1749,Screenshots save path:,截图保存路径：
+u1750,Sculpture,雕塑
+u1751,Sculpture 2,雕塑 2
+u1752,Sea,海洋
+u1753,Search,搜索
+u1754,Search For Keywords...,搜索关键词...
+u1755,Search...,搜索...
+u1756,search...,搜索...
+u1757,Searchlight,探照灯
+u1758,Secondary Color,副色
+u1759,Secondary Weapon,副武器
+u1760,Security Camera,监控摄像头
+u1761,Security Camera 2,监控摄像头 2
+u1762,Security Monitors,监控显示器
+u1763,Select,选择
+u1764,select a node,选择一个节点
+u1765,Select an official server to the left and press play to enter.,在左侧选择一个官方服务器，然后按开始进入。
+u1766,Select color,选择颜色
+u1767,Select Model,选择模型
+u1768,Select object properties,选择对象属性
+u1769,select target limb,选择目标肢体
+u1770,Selected Limb : None,已选肢体：无
+u1771,selection outlines,选中轮廓
+u1772,Self Serve Machine 1,自助售货机 1
+u1773,Self Serve Machine 2,自助售货机 2
+u1774,Self Serve Machine 3,自助售货机 3
+u1775,send,发送
+u1776,Send,发送
+u1777,Send Code,发送验证码
+u1778,Send Comment,发送评论
+u1779,Send Report,发送举报
+u1780,Sentinels,哨兵
+u1781,Serenity,宁静
+u1782,Server (Forced),服务器（强制）
+u1783,Server Cabinet,服务器机柜
+u1784,Server description,服务器描述
+u1785,Server Map,服务器地图
+u1786,Server name,服务器名称
+u1787,Server Name,服务器名称
+u1788,Server name by Server Creator,服务器名称（由服务器创建者设定）
+u1789,Server name by Server Host,服务器名称（由服务器房主设定）
+u1790,Server Panel,服务器面板
+u1791,"Server Panel - Activity Log
+","服务器面板 - 活动日志
+"
+u1792,Server Panel - Gamemode Editor,服务器面板 - 游戏模式编辑器
+u1793,Server Panel - Players,服务器面板 - 玩家
+u1794,Server Panel - Report,服务器面板 - 举报
+u1795,Server Panel - Settings & Misc,服务器面板 - 设置与杂项
+u1796,Servers are ,服务器为 
+u1797,Serving Shelf,供餐架
+u1798,Set Time & Environment,设置时间与环境
+u1799,Set Transform params,设置变换参数
+u1800,Set variable,设置变量
+u1801,Set Weather & Environment,设置天气与环境
+u1802,"Setting Up Your Own Community
+
+1. Create a PUN Application.
+2. In the Photon dashboard, open your application, select Manage, then go to Authentication.
+3. Set the authentication type to Custom, and enter this URL:
+https://D4EDA.playfabapi.com/photon/authenticate
+4. enter the Photon PUN App id in the field, select a region and confirm!
+","设置你自己的社区
+
+1. 创建一个 PUN 应用。
+2. 在 Photon 控制台中打开你的应用，选择“管理”，然后进入“认证”。
+3. 将认证类型设为 Custom，并填入以下 URL：
+https://D4EDA.playfabapi.com/photon/authenticate
+4. 在输入框中填入 Photon PUN App ID，选择区域并确认！
+"
+u1803,Settings,设置
+u1804,Settings & Misc,设置与杂项
+u1805,Shadow Mutant,暗影变异体
+u1806,Shadows,阴影
+u1807,Shed 1,棚屋 1
+u1808,Shed 2,棚屋 2
+u1809,Shelf,货架
+u1810,Shelf 2,货架 2
+u1811,Shelf 3,货架 3
+u1812,Shelf Full,满载货架
+u1813,Shelf Medical,医疗货架
+u1814,Shelves,货架组
+u1815,Shirt,衬衫
+u1816,Shirt Color,衬衫颜色
+u1817,Shoe Box,鞋盒
+u1818,Shoes,鞋子
+u1819,Shoot,射击
+u1820,Shop Desk 1,商店柜台 1
+u1821,Shop Desk 2,商店柜台 2
+u1822,Shop Desk 3,商店柜台 3
+u1823,Shop Desk 4,商店柜台 4
+u1824,Shop Desk 5,商店柜台 5
+u1825,Shop Interior Cafe,商店室内咖啡馆
+u1826,Shop Interior Shelf 1,商店室内货架 1
+u1827,Shop Interior Shelf 2,商店室内货架 2
+u1828,Shop Interior Shelf 3,商店室内货架 3
+u1829,Shop Interior Shelf 4,商店室内货架 4
+u1830,Shop Shelf Basic 1,商店货架基础款 1
+u1831,Shop Shelf Basic 2,商店货架基础款 2
+u1832,Shop Shelf Square,商店方形货架
+u1833,Shop Table 1,商店桌子 1
+u1834,Shop Table 2,商店桌子 2
+u1835,Shop Table 3,商店桌子 3
+u1836,Shop Table 4,商店桌子 4
+u1837,Shop Table 5,商店桌子 5
+u1838,Shop Table 6,商店桌子 6
+u1839,Short,短
+u1840,Short Shelf,短货架
+u1841,Shotgun Ammo,霰弹枪弹药
+u1842,Show Maps:,显示地图：
+u1843,Show Mods:,显示模组：
+u1844,Show Saves:,显示存档：
+u1845,Shrapnel from certain explosives,某些爆炸物产生的破片
+u1846,Shrink,缩小
+u1847,Shuffling,洗牌
+u1848,Sidewalk Post,人行道立柱
+u1849,Sign Arcade,招牌-街机
+u1850,Sign Arrow,招牌-箭头
+u1851,Sign Backing,招牌-背板
+u1852,Sign Bank,招牌-银行
+u1853,Sign Burger,招牌-汉堡
+u1854,Sign Busstop,招牌-公交站
+u1855,Sign Cafe,招牌-咖啡馆
+u1856,Sign Clothing,招牌-服装
+u1857,Sign Exit,招牌-出口
+u1858,Sign Exit 2,招牌-出口 2
+u1859,Sign Game,招牌-游戏
+u1860,Sign Give Way,招牌-让行
+u1861,Sign Give Way 2,招牌-让行 2
+u1862,Sign Give Way 3,招牌-让行 3
+u1863,Sign Gym,招牌-健身房
+u1864,Sign Hotel,招牌-酒店
+u1865,Sign Hunting,招牌-狩猎
+u1866,Sign In,招牌-签到
+u1867,Sign Mall,招牌-商场
+u1868,Sign Market,招牌-市场
+u1869,Sign Music,招牌-音乐
+u1870,Sign No Smoking,招牌-禁烟
+u1871,"Sign Out
+","招牌-签退
+"
+u1872,Sign Pacific,招牌-太平洋
+u1873,Sign Palm,招牌-棕榈
+u1874,Sign Parking,招牌-停车
+u1875,Sign Pay,招牌-付款
+u1876,Sign Queue,招牌-排队
+u1877,Sign Repair,招牌-维修
+u1878,Sign Rhythm,招牌-节奏
+u1879,Sign Stop,招牌-停止
+u1880,Sign Style,招牌-风格
+u1881,Sign Supermarket,招牌-超市
+u1882,Sign Tech,招牌-科技
+u1883,Sign Zone,招牌-区域
+u1884,Signed In Succesfully!,登录成功！
+u1885,Silencer Toggle,消音器开关
+u1886,Silo Grain 1,谷物筒仓 1
+u1887,Silo Grain 2,谷物筒仓 2
+u1888,Singleplayer,单人游戏
+u1889,Sink,水槽
+u1890,Sink Modern,现代水槽
+u1891,Sink Simple,简易水槽
+u1892,Situps,仰卧起坐
+u1893,size: 1.00Kb,大小：1.00Kb
+u1894,Skeleton,骷髅
+u1895,Skin,皮肤
+u1896,Skin & Clothes,皮肤与服装
+u1897,Skin Color,肤色
+u1898,Skip,跳过
+u1899,skip navmesh,跳过导航网格
+u1900,Skip Open,跳过开启
+u1901,Sky Light Intensity,天光强度
+u1902,Sky Light Rotation,天光旋转
+u1903,Skybox of Pillars map,柱子地图的天空盒
+u1904,Skyboxes,天空盒
+u1905,Skylight,天窗
+u1906,Slab Pile,石板堆
+u1907,Slab Pile 2,石板堆 2
+u1908,Slatbox,板条箱
+u1909,Slider - 0,滑块 - 0
+u1910,"Slightly changed & fixed Minigun model, at last",终于稍微修改并修复了加特林模型
+u1911,Slim,细长
+u1912,Slim Car,细长汽车
+u1913,SlowMo,慢动作
+u1914,SlowMotion,慢动作
+u1915,Small Bed,小床
+u1916,Small Camera,小型摄像机
+u1917,Small Missile,小型导弹
+u1918,Small Tree,小树
+u1919,Small Vest,小型防弹衣
+u1920,Smg Ammo,冲锋枪弹药
+u1921,Sniper Ammo,狙击枪弹药
+u1922,Snow,雪
+u1923,Snowman,雪人
+u1924,Snowy,下雪
+u1925,Snowy Day,雪天
+u1926,So if i connect the splitters to create endless loops..\n (explodes and dies),所以如果我把分流器接成无限循环..\n（会爆炸并死亡）
+u1927,So if i connect the splitters to create endless loops..\n(explodes and dies),所以如果我把分流器接成无限循环..\n（会爆炸并死亡）
+u1928,So tired… can’t keep going…,太累了……走不动了……
+u1929,Social Menu,社交菜单
+u1930,Social Menu entirely and moved display name management to Character Customization,完全移除社交菜单，并将显示名称管理移至角色自定义
+u1931,Soda,汽水
+u1932,Soft,柔和
+u1933,Sombrero,墨西哥草帽
+u1934,Some,一些
+u1935,Song Name,歌曲名称
+u1936,Songs / Playback,歌曲 / 播放
+u1937,Soul Spin,灵魂旋转
+u1938,Space,太空
+u1939,Space Helmet,太空头盔
+u1940,Spas-12,Spas-12
+u1941,SPAS-12,SPAS-12
+u1942,Spawn,生成
+u1943,Spawn as Infected,以感染者身份生成
+u1944,Spawn cash,生成现金
+u1945,Spawn Distance - 30,生成距离 - 30
+u1946,Spawn Point,生成点
+u1947,SPD - 1,SPD - 1
+u1948,Spear,长矛
+u1949,Special,特殊
+u1950,Special Forces,特种部队
+u1951,SpecialAction,特殊动作
+u1952,Spectate,观战
+u1953,Spectating Username,观战中用户名
+u1954,Speed - 100%,速度 - 100%
+u1955,Spike,尖刺
+u1956,Spiked Bat,钉刺球棒
+u1957,Spin Bike,动感单车
+u1958,Spin's Helmet,Spin 的头盔
+u1959,Spinmaster,旋转大师
+u1960,Spotlight,聚光灯
+u1961,Spotlight 1,聚光灯 1
+u1962,Spotlight 2,聚光灯 2
+u1963,Sprint,冲刺
+u1964,Sqrt,平方根
+u1965,STA - 1,STA - 1
+u1966,Stack Pipes,管子堆
+u1967,Stack Planks,木板堆
+u1968,Stairs 1,楼梯 1
+u1969,Stairs 2,楼梯 2
+u1970,Stairs 3,楼梯 3
+u1971,Start Freecam,启动自由视角
+u1972,Start Mission,开始任务
+u1973,Start Playback,开始播放
+u1974,Start Random Mission,开始随机任务
+u1975,Start Replay,开始回放
+u1976,Start Weapons (seperate using comma),初始武器（用逗号分隔）
+u1977,Starting cash,初始现金
+u1978,starting cash (default =  0),初始现金（默认 = 0）
+u1979,Static,静态
+u1980,Static - Building,静态 - 建筑
+u1981,Static - Environment,静态 - 环境
+u1982,Static - Interior,静态 - 室内
+u1983,Static - Misc,静态 - 杂项
+u1984,Static Environment & Time,静态环境与时间
+u1985,Stats & Achievements,统计与成就
+u1986,Status,状态
+u1987,Steele Helmet,斯蒂尔头盔
+u1988,Steele Soldier Greet & Surrender voicelines,Steele 士兵问候与投降语音
+u1989,Stone Wall,石墙
+u1990,Stop Playback,停止播放
+u1991,Stop Replay,停止回放
+u1992,Storm,暴风雨
+u1993,Stormy Cold Sunrise,风暴寒冷日出
+u1994,Stormy Warm Sunset,风暴温暖日落
+u1995,Stove Oven,炉灶烤箱
+u1996,Stretch,拉伸
+u1997,Style,样式
+u1998,Submit,提交
+u1999,Submit Code,提交验证码
+u2000,Subscribe,订阅
+u2001,Subscribed,已订阅
+u2002,Summery,摘要
+u2003,sun rays,阳光射线
+u2004,Sunny,晴天
+u2005,Sunset,日落
+u2006,Suprised,惊讶
+u2007,Surrender,投降
+u2008,"Surrender
+2","投降
+2"
+u2009,Survival comes first. Crime is just part of it.,生存第一。犯罪只是其中一部分。
+u2010,Sus Van,可疑面包车
+u2011,Swat Van,特警面包车
+u2012,Switch Mode,切换模式
+u2013,Tab,Tab
+u2014,Table,桌子
+u2015,Table Bedside,床头桌
+u2016,Table Chem 1,化学桌 1
+u2017,Table Chem 2,化学桌 2
+u2018,Table Chem 3,化学桌 3
+u2019,Table Chem 4,化学桌 4
+u2020,Table Chem 5,化学桌 5
+u2021,Table Chem 6,化学桌 6
+u2022,Table Football,桌上足球
+u2023,Table Outdoor,户外桌
+u2024,Table Tennis,乒乓球桌
+u2025,Table Wooden,木桌
+u2026,Tablet,平板电脑
+u2027,Take,拿取
+u2028,Talk,交谈
+u2029,Tampoline,蹦床
+u2030,"Tank Barrel Down
+","坦克炮管向下
+"
+u2031,"Tank Barrel Up
+","坦克炮管向上
+"
+u2032,Tank Fire,坦克开火
+u2033,Tank Trap,坦克陷阱
+u2034,Tank Turret Left,坦克炮塔向左
+u2035,Tank Turret Right,坦克炮塔向右
+u2036,Target,目标
+u2037,Target Microphone,目标麦克风
+u2038,Taser,电击枪
+u2039,Taunt,嘲讽
+u2040,Taxi,出租车
+u2041,Tec-9,Tec-9
+u2042,Teleport,传送
+u2043,Teleport All Players To You,传送所有玩家到你身边
+u2044,Tell us what happened:,告诉我们发生了什么：
+u2045,Tent 1,帐篷 1
+u2046,Tent 2,帐篷 2
+u2047,Terror,恐惧
+u2048,Test,测试
+u2049,TEST,测试
+u2050,Test Functions,测试函数
+u2051,TestGamemode,测试游戏模式
+u2052,text input​,文本输入​
+u2053,Texting,发短信
+u2054,Texting 2,发短信 2
+u2055,texture quality - high,纹理质量 - 高
+u2056,"Thank you for helping keep the game safe!
+Your report has been sent and will be reviewed soon.","感谢你帮助维护游戏安全！
+你的举报已发送，将很快被审核。"
+u2057,The dizziness won’t stop. Everything’s spinning.,眩晕停不下来。一切都在旋转。
+u2058,The FLAK Turrets on Desert Bridge being unable to be entered,沙漠大桥上的 FLAK 炮塔无法进入
+u2059,the mod or content description,模组或内容描述
+u2060,The pain is unbearable. when will my suffering end?,疼痛难以忍受。我的痛苦何时才能结束？
+u2061,There are missing files in this project. You may not open / edit it in MMCG until the issue is resolved,此项目中有缺失文件。问题解决前，你可能无法在 MMCG 中打开/编辑它
+u2062,They know my name. When they see me all they feel is fear.,他们知道我的名字。看到我时，他们感受到的只有恐惧。
+u2063,Third Person Ragdoll,第三人称布娃娃
+u2064,This addon is amazing because...,这个附加内容太棒了，因为……
+u2065,"This Addon requires dependencys and cant be used without them, would you like to subscribe to them aswell?",此附加内容需要依赖项，缺少依赖项时无法使用。是否也订阅它们？
+u2066,This is it. this is how I die.,就是这样。这就是我的死法。
+u2067,This is me,这就是我
+u2068,This is my cool comment!,这是我的酷炫评论！
+u2069,This life has come to an end.,这一生已经走到了尽头。
+u2070,"This Server is Password Protected
+<size=30>Enter Server Password","此服务器受密码保护
+<size=30>输入服务器密码"
+u2071,This very big and beautiful map was made for killing GoreDolls or RP. It has multiple spawn points aswell as many spots to destroy GoreDolls or just mess around. Have fun playing my map!,这张又大又漂亮的地图是为击杀 GoreDoll 或角色扮演而制作的。它有多个生成点，还有很多可以摧毁 GoreDoll 或随便玩闹的地方。祝你玩得开心！
+u2072,Thompson,Thompson
+u2073,Throne,王座
+u2074,Thruster,推进器
+u2075,Thumper,Thumper
+u2076,Thunderstorm,雷暴
+u2077,Time,时间
+u2078,Time-Shift,时间偏移
+u2079,Timeshift,时间偏移
+u2080,"TIP:
+Antidotes lower your Poison and Gastrodin lowers your Dizzyness","提示：
+解毒剂可降低中毒，天麻素可降低眩晕"
+u2081,Title,标题
+u2082,To Left,向左移
+u2083,To Map Editor,前往地图编辑器
+u2084,To Mod Editor,前往模组编辑器
+u2085,To Right,向右移
+u2086,Toast,吐司
+u2087,Toggle,开关
+u2088,Toggle Menu,切换菜单
+u2089,Toggle Underbarrel Gun,切换下挂枪
+u2090,Toggles ability to grab objects Main-Menu-style,切换“主菜单式”抓取物体的能力
+u2091,Toilet,马桶
+u2092,Toilet Paper,卫生纸
+u2093,Tooltips,提示
+u2094,Top,顶部
+u2095,Top Accessory,顶部配饰
+u2096,Tophat,礼帽
+u2097,Town,城镇
+u2098,Toxic,有毒
+u2099,TP Here,传送到此
+u2100,TP Visit,传送访问
+u2101,Trackers for enemies further than 50 meters away in Missions,任务中距离超过 50 米的敌人追踪器
+u2102,Traffic Cone,交通锥
+u2103,Transfer Host,转移房主
+u2104,Transfer Host to self,将房主转移给自己
+u2105,Transformer,变压器
+u2106,Trash Bag,垃圾袋
+u2107,Trash Bag Big,大垃圾袋
+u2108,Tredmill,跑步机
+u2109,Tree,树
+u2110,Tree 1,树 1
+u2111,Tree 2,树 2
+u2112,Tree 3,树 3
+u2113,Tree Dead 1,枯树 1
+u2114,Tree Dead 2,枯树 2
+u2115,Tree Dead 3,枯树 3
+u2116,Tree Dead 4,枯树 4
+u2117,Tree Destroyed 1,被摧毁的树 1
+u2118,Tree Destroyed 2,被摧毁的树 2
+u2119,Tree Destroyed 3,被摧毁的树 3
+u2120,Tree Large,大树
+u2121,Tree Snow 1,雪树 1
+u2122,Tree Snow 2,雪树 2
+u2123,Tree Snow 3,雪树 3
+u2124,Trending,热门趋势
+u2125,Tripod Camera,三脚架摄像机
+u2126,Trophy,奖杯
+u2127,Tropic,热带
+u2128,Turn Smoothing,转向平滑
+u2129,Turret,炮塔
+u2130,Turret Minigun,加特林炮塔
+u2131,Turret Rifle,步枪炮塔
+u2132,Turret Shotgun,霰弹枪炮塔
+u2133,Tutorial,教程
+u2134,Twerk,电臀舞
+u2135,Twist Dance,扭扭舞
+u2136,Tyre Bend,轮胎弯道
+u2137,Tyre Ring,轮胎阵
+u2138,Tyre Stack 1,轮胎堆 1
+u2139,Tyre Stack 2,轮胎堆 2
+u2140,UI,UI
+u2141,UI Scale - 5,界面缩放 - 5
+u2142,UI Scale slider to Settings in Main Menu,在主菜单设置中新增界面缩放滑块
+u2143,Ultra Clarity,极致清晰
+u2144,UMP45,UMP45
+u2145,unavailable,不可用
+u2146,Uncoha,Uncoha
+u2147,"Underbarrel Attachments (Shotguns, GLs, Taser, Horn, Pistol, SMG)",下挂配件（霰弹枪、榴弹发射器、电击枪、喇叭、手枪、冲锋枪）
+u2148,Undo,撤销
+u2149,Unhinged Present,疯狂礼物
+u2150,Unicorn,独角兽
+u2151,Unknown device connected : {0}.,已连接未知设备：{0}。
+u2152,Unknown Location,未知位置
+u2153,Unload On Error,出错时卸载
+u2154,Unmute VC,取消静音语音
+u2155,Unsubscribe,取消订阅
+u2156,Up,向上
+u2157,"Updated Editor UI to be more user-friendly and less ""eye-soring""",更新编辑器界面，使其更友好、不再“辣眼睛”
+u2158,Updated MapCG to version 5.2,将 MapCG 更新至 5.2 版
+u2159,Upper Beard Style,上胡须样式
+u2160,Urinal 1,小便池 1
+u2161,Urinal 2,小便池 2
+u2162,Use secondary color for facial hair,面部毛发使用副色
+u2163,v0.0.1,v0.0.1
+u2164,V1.16.4 Changelog,V1.16.4 更新日志
+u2165,V15.16 Playtest - Playtester Name: ,V15.16 测试 - 测试员名称： 
+u2166,V16.0 Experimental Public Beta Changelog,V16.0 实验性公开测试更新日志
+u2167,v5.1,v5.1
+u2168,V: 1.0.0,V: 1.0.0
+u2169,Vacant,空位
+u2170,Value,数值
+u2171,Van,面包车
+u2172,Vault Trolley,金库手推车
+u2173,"Vector2
+","Vector2
+"
+u2174,"Vector4
+","Vector4
+"
+u2175,VehAbility1,载具能力 1
+u2176,VehAbility2,载具能力 2
+u2177,VehAbility3,载具能力 3
+u2178,Vehicle Ability 1,载具能力 1
+u2179,Vehicle Ability 2,载具能力 2
+u2180,Vehicle Ability 3,载具能力 3
+u2181,Vehicles,载具
+u2182,Vehicles - Air,载具 - 空中
+u2183,Vehicles - Ground,载具 - 地面
+u2184,Vehicles - Miscellaneous,载具 - 其他
+u2185,Vehicles - Water,载具 - 水上
+u2186,Vehicles with more than 4 wheels having issues with brakes not applying on all of them,超过 4 个车轮的载具存在刹车未作用于所有车轮的问题
+u2187,Velocity iterations <color=red>(Higher Is More Expensive)<color=white> - 4,速度迭代次数 <color=red>（越高越耗性能）<color=white> - 4
+u2188,Vending Machine,自动售货机
+u2189,Verse Curse,诗句诅咒
+u2190,Viewmodel,第一人称模型
+u2191,Viking,维京人
+u2192,Violent Prisoner,暴力囚犯
+u2193,Visible,可见
+u2194,Vitals & Status,生命体征与状态
+u2195,Voice Chat,语音聊天
+u2196,Voice Chat & Microphone Audio Settings,语音聊天与麦克风音频设置
+u2197,volumetric fog,体积雾
+u2198,Volumetric fog not working,体积雾不生效
+u2199,volumetric grass,体积草
+u2200,VSS Vintorez,VSS Vintorez
+u2201,VSSK,VSSK
+u2202,Vsync,垂直同步
+u2203,W,W
+u2204,Wait,等待
+u2205,WAITING TO SPAWN,等待生成
+u2206,Walkie Talkie,对讲机
+u2207,Wall 1,墙 1
+u2208,Wall 2,墙 2
+u2209,Wall ATM,墙体 ATM
+u2210,Wall Fridge 1,壁挂冰箱 1
+u2211,Wall Fridge 2,壁挂冰箱 2
+u2212,Wall Fridge 3,壁挂冰箱 3
+u2213,Wall Vent,墙面通风口
+u2214,"Walls, Ceilings, Floors & Blockades",墙壁、天花板、地板与路障
+u2215,Wanted by AI,被 AI 通缉
+u2216,Warehouse,仓库
+u2217,Warm,温暖
+u2218,Warm Sunset,温暖日落
+u2219,WARNING,警告
+u2220,Warning : Submitting false / spam reports will get your account permanently banned.,警告：提交虚假 / 垃圾举报将导致你的账号被永久封禁。
+u2221,"Warning : Submitting false, or spam reports can get your account disabled.",警告：提交虚假或垃圾举报可能导致你的账号被停用。
+u2222,Washing Line 1,晾衣绳 1
+u2223,Washing Line 2,晾衣绳 2
+u2224,Washing Line 3,晾衣绳 3
+u2225,Watch Advertisement,观看广告
+u2226,Water,水
+u2227,Water Bottle,水瓶
+u2228,Water Cooler,饮水机
+u2229,Waterpark,水上乐园
+u2230,Watertower,水塔
+u2231,Watertower 2,水塔 2
+u2232,Way Point,路径点
+u2233,Weapon,武器
+u2234,Weapon Present,武器展示
+u2235,Weapon Skin Table,武器皮肤台
+u2236,"Weapon Wheel when holding Mouse4 (by default, can be binded in settings)",按住 Mouse4 打开武器轮盘（默认，可在设置中绑定）
+u2237,Weapons,武器
+u2238,Weapons - Heavy,武器 - 重型
+u2239,Weapons - Light,武器 - 轻型
+u2240,Weapons - Melee,武器 - 近战
+u2241,Weapons - Reality Crusher Modes,武器 - 现实粉碎器模式
+u2242,Weather,天气
+u2243,Western,西部
+u2244,Wet Floor Sign,小心地滑警示牌
+u2245,what an unfortunate end this is,多么不幸的结局
+u2246,what do you have to share?,你有什么想分享的？
+u2247,Where do i find my projects?,我在哪里能找到我的项目？
+u2248,Whisper,低语
+u2249,Who am I?,我是谁？
+u2250,why is the floor moving? I can’t tell where i am and what's happening...,为什么地板在移动？我分不清自己在哪里，也不知道发生了什么……
+u2251,wibble,wibble
+u2252,Winchester,Winchester
+u2253,Wind Storm,风暴
+u2254,Window 1,窗户 1
+u2255,Windowed,窗口化
+u2256,Winter,冬天
+u2257,Wire,电线
+u2258,Wire 1,电线 1
+u2259,Wire 2,电线 2
+u2260,Wirecutter,剪线钳
+u2261,Wiring,电路
+u2262,Wizzard Hat,巫师帽
+u2263,Wood,木材
+u2264,Wooden Shack,木棚
+u2265,Work in Progress Content,制作中的内容
+u2266,Workshop,创意工坊
+u2267,Workshop Settings,创意工坊设置
+u2268,Wounds,伤口
+u2269,Wrench,扳手
+u2270,X,X
+u2271,X Y Tiling,X Y 平铺
+u2272,x0,x0
+u2273,X:,X:
+u2274,Xmas Tree,圣诞树
+u2275,xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx,xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+u2276,Y,Y
+u2277,Y X Tiling,Y X 平铺
+u2278,Y:,Y:
+u2279,Yell,喊叫
+u2280,Yes,是
+u2281,You are currently in combat. Leaving now will wipe progress on this server,你当前正在战斗中。现在离开将清空你在此服务器上的进度
+u2282,"You are the new host.
+what will be the purpose of this server now?","你已成为新房主。
+现在这个服务器的用途是什么？"
+u2283,"You can add any image to a project's ""CustomTextures"" folder, reopen the project, and your custom texture will be at the bottom of the ""materials"" dropdown. Please don't name it after a surface that is already in the project. For example: if you call a texture ""grass"" it will not appear as ""grass"" is already a predefined texture. 
+
+The best way is to name textures with a custom letter at the start to differentiate them from default textures, for example: ""c_grass"" Also, make sure to use small textures up to a resolution of 256 x256, or it can drastically worsen the player's performance and overall playability of the map. 
+
+It is also recommended to use textures less than 1mb, as big maps take up more storage and take way longer to load. ","你可以把任意图片放入项目的 ""CustomTextures"" 文件夹，重新打开项目后，自定义纹理会出现在 ""materials"" 下拉列表的底部。请不要用项目中已有的表面名称命名。例如：如果纹理命名为 ""grass""，它不会显示，因为 ""grass"" 已经是预定义纹理。
+
+最好的做法是在纹理名称开头加一个自定义字母，以便与默认纹理区分，例如：""c_grass""。另外，请确保使用不超过 256 x256 分辨率的小纹理，否则可能大幅降低玩家性能以及地图的整体可玩性。
+
+还建议使用小于 1mb 的纹理，因为大地图会占用更多存储空间，加载时间也会长得多。 "
+u2284,"You can find your projects in GoreBox's persistent data folder, written on the top right of a Projects listing in the MMCG menu.
+To locate there, you will need a file explorer (on android, you will have to download one such as ""CX File Explorer"") to access this path.
+
+In the ""files"" folder, you will find many subfolders, such as ""MapProjects,"" ""MapsToMigrate"" and ""Maps""
+
+""MapProjects"" is where all your projects are stored, with map data, icons, banners, and custom textures.
+
+""MapsToMigrate"" is a directory for the "".gbr migrator"" where you can put .gbr maps from GoreBox Remastered (2021) and convert them to a project folder which will be placed in ""MapProjects"" and can be edited just like any other map.
+
+""Maps"" is the directory where all ""exported"" maps go. So when you export a project you've opened in MMCG, it will be placed in ""Maps"" as a .gmap file which will then always be playable from the main menu and can then be shared with others without sharing your entire project folder.","你可以在 GoreBox 的持久化数据文件夹中找到你的项目，路径显示在 MMCG 菜单中项目列表的右上角。
+要前往该位置，你需要一个文件管理器（在 Android 上，你需要下载例如 ""CX File Explorer"" 之类的应用）来访问此路径。
+
+在 ""files"" 文件夹中，你会看到许多子文件夹，例如 ""MapProjects""、""MapsToMigrate"" 和 ""Maps""
+
+""MapProjects"" 存放你所有的项目，包括地图数据、图标、横幅和自定义纹理。
+
+""MapsToMigrate"" 是 "".gbr 迁移器"" 使用的目录，你可以把 GoreBox Remastered (2021) 的 .gbr 地图放进去，并转换为项目文件夹，该文件夹会放入 ""MapProjects""，可以像其他地图一样编辑。
+
+""Maps"" 是所有 ""已导出"" 地图所在的目录。因此，当你导出在 MMCG 中打开的项目时，它会以 .gmap 文件的形式放入 ""Maps""，之后可随时从主菜单游玩，也可以分享给他人，而无需分享整个项目文件夹。"
+u2285,You feel like the end is near.,你感觉终点将近。
+u2286,You have active mods\nPress Space to enter Safe Mode,你有已启用的模组\n按空格键进入安全模式
+u2287,"Your alias is more than an identity, it's a reflection. Feel free to change it later, but remember:
+ <color=red>your name should not cause any animosity","你的昵称不只是一个身份，更是你的映射。之后随时可以更改，但请记住：
+ <color=red>你的名字不应引发任何敌意"
+u2288,YouTube,YouTube
+u2289,Z,Z
+u2290,Z-fighting,Z 轴闪烁
+u2291,Z:,Z:
+u2292,Zoundtrax,Zoundtrax
+u2293,{0} connected.,{0} 已连接。
+u2294,{0} gamepad activated at slot {1}.,插槽 {1} 的 {0} 手柄已激活。
+u2295,{0} gamepad at slot {1} disconncted.,插槽 {1} 的 {0} 手柄已断开连接。
+u2296,{0} gamepad disactivated at slot {1}.,插槽 {1} 的 {0} 手柄已停用。
+u2297,Русский,Русский
+u2298,​,​
